@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="banner1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00aeef"/>
+      <stop offset="60%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <pattern id="grid1" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg1)"/>
+  <rect width="1200" height="900" fill="url(#grid1)"/>
+
+  <!-- Building facade silhouette -->
+  <rect x="90" y="120" width="1020" height="620" rx="16" fill="#1e293b" stroke="#334155" stroke-width="3"/>
+  <rect x="120" y="500" width="220" height="240" rx="8" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="380" y="500" width="440" height="240" rx="8" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="860" y="500" width="220" height="240" rx="8" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+
+  <!-- Large Outdoor Banner Mockup -->
+  <g transform="translate(150, 175)">
+    <rect x="10" y="14" width="900" height="280" rx="8" fill="#000000" fill-opacity="0.35"/>
+    <rect width="900" height="280" rx="8" fill="url(#banner1)" stroke="#e0f2fe" stroke-width="4"/>
+    <!-- Decorative CMYK stripe -->
+    <rect x="0" y="252" width="225" height="28" rx="2" fill="#00aeef"/>
+    <rect x="225" y="252" width="225" height="28" fill="#ec008c"/>
+    <rect x="450" y="252" width="225" height="28" fill="#fff200"/>
+    <rect x="675" y="252" width="225" height="28" fill="#0f172a"/>
+    <!-- Metal grommets -->
+    <g fill="#0f172a" stroke="#e2e8f0" stroke-width="3">
+      <circle cx="24" cy="24" r="9"/><circle cx="237" cy="24" r="9"/><circle cx="450" cy="24" r="9"/><circle cx="663" cy="24" r="9"/><circle cx="876" cy="24" r="9"/>
+      <circle cx="24" cy="232" r="9"/><circle cx="237" cy="232" r="9"/><circle cx="450" cy="232" r="9"/><circle cx="663" cy="232" r="9"/><circle cx="876" cy="232" r="9"/>
+    </g>
+    <!-- Banner artwork typography -->
+    <text x="450" y="112" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="800" fill="#ffffff" letter-spacing="2">GRAN APERTURA</text>
+    <text x="450" y="168" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#fef08a">LONA BANNER 13 OZ · ALTA RESOLUCIÓN 1440 DPI</text>
+    <rect x="315" y="192" width="270" height="36" rx="18" fill="#0f172a" fill-opacity="0.35"/>
+    <text x="450" y="217" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">OJALES METÁLICOS + TERMOSELLADO</text>
+  </g>
+
+  <!-- Dimension guides -->
+  <g stroke="#38bdf8" stroke-width="2" fill="#38bdf8" font-family="Consolas, monospace" font-size="20">
+    <line x1="150" y1="145" x2="1050" y2="145" stroke-dasharray="8 6"/>
+    <line x1="150" y1="135" x2="150" y2="155"/>
+    <line x1="1050" y1="135" x2="1050" y2="155"/>
+    <rect x="520" y="128" width="160" height="32" rx="6" fill="#0f172a" stroke="#38bdf8"/>
+    <text x="600" y="150" text-anchor="middle" stroke="none">4.00 m ancho</text>
+  </g>
+
+  <!-- Placeholder metadata footer bar -->
+  <rect x="40" y="790" width="1120" height="72" rx="12" fill="#0f172a" fill-opacity="0.92" stroke="#334155" stroke-width="2"/>
+  <circle cx="80" cy="826" r="10" fill="#00aeef"/>
+  <text x="108" y="833" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">IMAGEN TEMPORAL · Lona Banner Fachada</text>
+  <text x="1130" y="833" text-anchor="end" font-family="Consolas, monospace" font-size="19" fill="#94a3b8">1200×900 px (4:3) · fotos/01-banner-fachada.svg</text>
+</svg>

@@ -1,0 +1,4243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IDEA GRÁFICA PERÚ | Tienda Online de Gigantografías, Viniles Adhesivos, Displays e Imprenta</title>
+  <link rel="icon" type="image/jpeg" href="fotos/logo-idea-grafica.jpg" />
+  <meta name="description" content="IDEA GRÁFICA PERÚ — Galería Wilson, Cercado de Lima. Impresión de gigantografías en alta resolución, banners, viniles adhesivos, roll screens, señalética e imprenta. Envíos a todo el Perú." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --green: #2D1B8E;
+      --green-mid: #3A23AD;
+      --green-dark: #1E1168;
+      --green-deep: #150B4E;
+      --green-soft: #EDE5FF;
+      --violet-bright: #9B4DFF;
+      --red-badge: #2D1B8E;
+      --white: #FFFFFF;
+      --bg-pastel: #FAF8FF;
+      --card-pastel: #D7C6F2;
+      --card-pastel-border: #C5B0EC;
+      --nav-bg: #FFFFFF;
+      --surface: #F4EEFF;
+      --chip-bg: rgba(255, 255, 255, 0.88);
+      --border: #E5DBFA;
+      --ink: #1B1045;
+      --ink-soft: #433478;
+      --muted: #5C4E8A;
+      --shadow-card: 0 4px 14px rgba(45, 27, 142, 0.08);
+      --shadow-hover: 0 10px 26px rgba(45, 27, 142, 0.16);
+      --shadow-lg: 0 18px 46px rgba(27, 16, 69, 0.26);
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 14px;
+      --font: 'Montserrat', Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      font-family: var(--font);
+      background: var(--bg-pastel);
+      color: var(--ink);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+    img, video { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font-family: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding-inline: 1rem;
+    }
+
+    /* ============================================================
+       1. BARRA SUPERIOR VERDE (IDÉNTICA A ORGANA)
+       ============================================================ */
+    .top-bar {
+      background: var(--green);
+      color: var(--white);
+      font-size: 0.78rem;
+      font-weight: 500;
+      text-align: center;
+      padding: 0.52rem 0.9rem;
+      line-height: 1.3;
+    }
+    .top-bar strong { font-weight: 700; }
+
+    /* ============================================================
+       2. ENCABEZADO STICKY 2 FILAS (IDÉNTICO A ORGANA)
+       ============================================================ */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: var(--white);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .header-main {
+      background: var(--white);
+      padding: 0.72rem 0;
+    }
+
+    .header-row {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 0.65rem 1rem;
+    }
+
+    .hamburger-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--white);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      min-width: 0;
+    }
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      overflow: hidden;
+      flex-shrink: 0;
+      border: 1.5px solid var(--green);
+      background: #16002b;
+    }
+    .brand-logo img { width: 100%; height: 100%; object-fit: cover; }
+    .brand-copy { display: flex; flex-direction: column; min-width: 0; line-height: 1.1; }
+    .brand-name {
+      font-size: 1.12rem;
+      font-weight: 900;
+      color: var(--green-mid);
+      letter-spacing: -0.025em;
+      white-space: nowrap;
+    }
+    .brand-tag {
+      font-size: 0.62rem;
+      font-weight: 600;
+      color: var(--green-dark);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Buscador estilo Organa: borde fino verde + botón lupa verde pegado */
+    .header-search-wrap {
+      grid-column: 1 / -1;
+      order: 4;
+    }
+    .search-box {
+      display: flex;
+      align-items: stretch;
+      height: 44px;
+      background: var(--white);
+      border: 1.5px solid #9677E0;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .search-box input {
+      flex: 1;
+      min-width: 0;
+      border: none;
+      background: transparent;
+      padding: 0 0.9rem;
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--ink);
+      outline: none;
+    }
+    .search-box input::placeholder { color: #8c8c8c; }
+    .search-clear {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 1.15rem;
+      cursor: pointer;
+    }
+    .search-clear.is-visible { display: inline-flex; }
+    .search-submit {
+      width: 54px;
+      flex-shrink: 0;
+      border: none;
+      background: var(--green);
+      color: var(--white);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+    .search-submit:hover { background: var(--green-dark); }
+
+    /* Bloques de confianza (WhatsApp + Envíos) estilo Organa */
+    .header-trust {
+      display: none;
+      align-items: center;
+      gap: 1.35rem;
+    }
+    .trust-mini {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.74rem;
+      line-height: 1.25;
+      color: var(--ink-soft);
+      white-space: nowrap;
+    }
+    .trust-mini svg { color: var(--green); flex-shrink: 0; }
+    .trust-mini strong { display: block; font-size: 0.8rem; font-weight: 800; color: var(--ink); }
+    .trust-mini span { display: block; font-size: 0.69rem; color: var(--muted); }
+
+    /* Íconos limpios de acción derecha (estilo Organa: contorno fino sin cajas) */
+    .header-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      justify-self: end;
+    }
+    .icon-action {
+      position: relative;
+      width: 38px;
+      height: 38px;
+      border: none;
+      background: transparent;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border-radius: 50%;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .icon-action:hover { background: var(--green-soft); color: var(--green-dark); }
+    .action-badge {
+      position: absolute;
+      top: 1px;
+      right: 1px;
+      min-width: 17px;
+      height: 17px;
+      padding: 0 4px;
+      border-radius: 999px;
+      background: var(--green);
+      color: var(--white);
+      font-size: 0.64rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+
+    /* Fila 2: Barra gris claro centrada con categorías + botón verde sólido PROMOS */
+    .cat-nav-bar {
+      background: var(--nav-bg);
+      border-top: 1px solid #f0eaff;
+      border-bottom: 1px solid #ece4fc;
+    }
+    .cat-nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 0.25rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 0.45rem 0;
+    }
+    .cat-nav-inner::-webkit-scrollbar { display: none; }
+
+    .cat-nav-btn {
+      flex-shrink: 0;
+      border: none;
+      background: transparent;
+      color: var(--ink);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.48rem 0.85rem;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .cat-nav-btn:hover,
+    .cat-nav-btn.is-active { color: var(--green); background: #EAE1FA; }
+    .cat-nav-btn svg { opacity: 0.65; }
+
+    .cat-nav-pill-green {
+      flex-shrink: 0;
+      background: var(--green);
+      color: var(--white);
+      border: none;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      padding: 0.55rem 1.35rem;
+      border-radius: 6px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+      margin-inline: 0.35rem;
+    }
+    .cat-nav-pill-green:hover { background: var(--green-dark); }
+
+    .cat-nav-upper {
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+
+    /* ============================================================
+       3. HERO SLIDER FULL-WIDTH (ESTILO BANNER PROMO ORGANA)
+       ============================================================ */
+    .hero-wrap {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      background: #2D1B8E;
+    }
+    .hero-track {
+      display: flex;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hero-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+      padding: 1.8rem 0 2.6rem;
+      color: var(--white);
+    }
+
+    /* Slide 1: Taller con degradado morado–magenta (exacto a tu referencia) */
+    .hero-slide--workshop {
+      background:
+        linear-gradient(105deg, rgba(45, 27, 142, 0.90) 0%, rgba(114, 31, 152, 0.80) 56%, rgba(162, 30, 158, 0.72) 100%),
+        url('fotos/fondo-taller-hero.jpg') center/cover no-repeat;
+    }
+    /* Slides de estudio con foto original suavemente difuminada (Roll Screen y X-Banner) */
+    .hero-slide--red {
+      --studio-bg: url('fotos/roll-screen-200x100.jpg');
+      background: #dcdcdc;
+      color: var(--ink);
+    }
+    .hero-slide--xbanner {
+      --studio-bg: url('fotos/x-banner-200x100.jpg');
+    }
+    .hero-slide--stickers {
+      --studio-bg: url('fotos/stickers-troquelados.jpg');
+    }
+    .hero-slide--modulo {
+      --studio-bg: url('fotos/modulo-publicitario.jpg');
+    }
+    .hero-slide--giganto {
+      --studio-bg: url('fotos/gigantografia-banner-12oz.jpg');
+    }
+    .hero-slide--modulo .hero-product-frame,
+    .hero-slide--giganto .hero-product-frame {
+      aspect-ratio: 1 / 1;
+    }
+    .hero-slide--red::before {
+      content: "";
+      position: absolute;
+      inset: -16px;
+      background-image: var(--studio-bg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      filter: blur(18px) saturate(1.06);
+      transform: scale(1.08);
+      z-index: 0;
+    }
+    .hero-slide--red::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(245, 245, 248, 0.42) 0%, rgba(235, 235, 240, 0.28) 55%, rgba(245, 245, 248, 0.58) 100%);
+      z-index: 1;
+    }
+    .hero-slide--red .hero-ribbon-top {
+      color: var(--ink);
+      text-shadow: 0 2px 14px rgba(255, 255, 255, 0.85);
+    }
+    .hero-slide--red .hero-green-ribbon {
+      background: var(--green);
+      color: var(--white);
+      box-shadow: 0 8px 20px rgba(45, 27, 142, 0.25);
+    }
+    .hero-slide--red .hero-brand-sub,
+    .hero-slide--red .hero-fine,
+    .hero-slide--red .hero-price-note {
+      color: var(--ink);
+      text-shadow: 0 1px 10px rgba(255, 255, 255, 0.9);
+    }
+    .hero-slide--red .hero-right-title {
+      color: var(--green);
+      text-shadow: 0 1px 10px rgba(255, 255, 255, 0.9);
+    }
+    .hero-slide--red .hero-product-frame {
+      width: min(355px, 94%);
+      max-width: 100%;
+      aspect-ratio: 1 / 1;
+      border: 2px solid rgba(255, 255, 255, 0.85);
+      border-radius: 16px;
+      box-shadow: 0 18px 42px rgba(27, 16, 69, 0.22);
+    }
+    .hero-slide--stickers .hero-product-frame img {
+      object-fit: cover;
+    }
+    .hero-slide--red .hero-round-seal {
+      top: 10px;
+      right: 10px;
+      width: 82px;
+      height: 82px;
+      background: var(--green);
+    }
+    .hero-slide--red .hero-round-seal strong { font-size: 1.2rem; }
+    .hero-slide--red .hero-round-seal span { font-size: 0.68rem; }
+    .hero-slide--red .hero-cta-pill {
+      background: var(--green);
+      color: var(--white);
+      border-color: var(--green);
+      box-shadow: 0 6px 18px rgba(45, 27, 142, 0.25);
+    }
+    .hero-slide--red .hero-cta-pill:hover {
+      background: var(--green-dark);
+      border-color: var(--green-dark);
+    }
+    /* Slide 3: Imprenta y Stickers en degradado violeta–magenta */
+    .hero-slide--green {
+      background:
+        repeating-conic-gradient(from 10deg at 55% 50%, rgba(255,255,255,0.06) 0deg 14deg, transparent 14deg 28deg),
+        linear-gradient(110deg, #2D1B8E 0%, #6D28B8 55%, #9C27B0 100%);
+    }
+
+    .hero-banner-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      align-items: center;
+      gap: 1.25rem;
+      position: relative;
+      z-index: 2;
+      min-height: 295px;
+    }
+
+    .hero-left {
+      text-align: center;
+    }
+    .hero-ribbon-top {
+      font-size: clamp(1.55rem, 4.4vw, 2.75rem);
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      text-shadow: 0 3px 14px rgba(0, 0, 0, 0.25);
+    }
+    .hero-green-ribbon {
+      display: inline-block;
+      margin: 0.45rem 0 0.65rem;
+      padding: 0.42rem 1.35rem;
+      background: var(--white);
+      color: var(--green);
+      font-size: clamp(1.3rem, 3.6vw, 2.25rem);
+      font-weight: 900;
+      text-transform: uppercase;
+      border-radius: 10px;
+      transform: rotate(-1.2deg);
+      box-shadow: 0 8px 22px rgba(21, 11, 78, 0.28);
+    }
+    .hero-brand-sub {
+      font-size: 0.9rem;
+      font-weight: 700;
+      opacity: 0.94;
+      margin-top: 0.35rem;
+    }
+    .hero-fine {
+      font-size: 0.7rem;
+      opacity: 0.85;
+      margin-top: 0.55rem;
+    }
+
+    /* Producto central del banner */
+    .hero-center {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-product-frame {
+      position: relative;
+      width: 220px;
+      max-width: 78%;
+      aspect-ratio: 3 / 4;
+      border-radius: 14px;
+      overflow: hidden;
+      background: linear-gradient(180deg, #cececd 0%, #dcdcdc 70%, #e4e4e3 100%);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.38);
+      border: 3px solid rgba(255, 255, 255, 0.9);
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+    .hero-product-frame.is-wide {
+      width: 300px;
+      aspect-ratio: 16 / 10;
+    }
+    .hero-product-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .hero-product-frame.is-wide img { object-fit: cover; }
+
+    .hero-round-seal {
+      position: absolute;
+      top: -10px;
+      right: -14px;
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      background: #9B26B6;
+      color: var(--white);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      line-height: 1;
+      text-align: center;
+      transform: rotate(10deg);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+      border: 2.5px solid var(--white);
+    }
+    .hero-round-seal strong { font-size: 1.15rem; }
+    .hero-round-seal span { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.04em; margin-top: 2px; }
+
+    /* Tarjeta blanca de precio a la derecha (firma exacta de Organa) */
+    .hero-right {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.65rem;
+      text-align: center;
+    }
+    .hero-right-title {
+      font-size: clamp(1.1rem, 2.5vw, 1.55rem);
+      font-weight: 800;
+      line-height: 1.18;
+    }
+    .hero-price-box {
+      background: var(--white);
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 0.75rem 1.35rem;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+      min-width: 215px;
+      text-align: left;
+    }
+    .hero-price-box small {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--green-mid);
+      margin-bottom: 0.1rem;
+    }
+    .hero-price-digits {
+      font-size: clamp(1.85rem, 4vw, 2.65rem);
+      font-weight: 900;
+      color: var(--green);
+      line-height: 1;
+      letter-spacing: -0.03em;
+    }
+    .hero-price-digits span { font-size: 1.15rem; vertical-align: super; margin-right: 2px; }
+    .hero-price-note {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.94);
+    }
+    .hero-cta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.58rem 1.2rem;
+      border-radius: 8px;
+      background: var(--white);
+      color: var(--green);
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      border: 1.5px solid var(--white);
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    .hero-cta-pill:hover { background: var(--green-soft); transform: translateY(-1px); }
+
+    /* Flechas del slider */
+    .slider-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 6;
+      width: 38px;
+      height: 38px;
+      border: none;
+      background: rgba(27, 16, 69, 0.48);
+      color: var(--white);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+    .slider-arrow:hover { background: rgba(255, 255, 255, 0.92); color: var(--green); }
+    .slider-arrow.prev { left: 0.6rem; }
+    .slider-arrow.next { right: 0.6rem; }
+
+    .slider-dots {
+      position: absolute;
+      left: 50%;
+      bottom: 0.7rem;
+      transform: translateX(-50%);
+      z-index: 6;
+      display: flex;
+      gap: 0.4rem;
+    }
+    .slider-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      border: none;
+      background: rgba(255, 255, 255, 0.55);
+      cursor: pointer;
+      transition: width 0.2s ease, background-color 0.2s ease;
+    }
+    .slider-dot.is-active { width: 22px; background: #C27BFF; }
+
+    /* ============================================================
+       4. SECCIÓN "⚡ APROVECHA NUESTRAS PROMOS" (FONDO SUAVE + TARJETAS PASTEL)
+       ============================================================ */
+    .promos-band {
+      background: var(--bg-pastel);
+      padding: 1.85rem 0 2.15rem;
+      color: var(--green);
+    }
+
+    .promos-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem 0.9rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .promos-head h2 {
+      font-size: clamp(1.15rem, 3vw, 1.55rem);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      color: var(--green);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .promo-limited-pill {
+      padding: 0.35rem 0.8rem;
+      border-radius: 8px;
+      background: #EAE1FA;
+      color: var(--green);
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .countdown-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+    }
+    .cd-box {
+      min-width: 44px;
+      padding: 0.32rem 0.42rem;
+      border-radius: 8px;
+      background: #EAE1FA;
+      text-align: center;
+      line-height: 1.12;
+    }
+    .cd-box strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 900;
+      color: var(--green);
+    }
+    .cd-box span {
+      font-size: 0.56rem;
+      font-weight: 700;
+      color: var(--ink-soft);
+    }
+
+    .btn-ver-mas {
+      background: var(--white);
+      color: var(--green);
+      border: 1.5px solid #D4C4F5;
+      border-radius: 8px;
+      padding: 0.5rem 1.05rem;
+      font-size: 0.78rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-ver-mas:hover { background: var(--green); color: var(--white); border-color: var(--green); transform: translateY(-1px); }
+
+    .promo-rail-wrap { position: relative; }
+    .promo-rail {
+      display: flex;
+      gap: 0.9rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      padding: 0.15rem 0.1rem 0.45rem;
+    }
+    .promo-rail::-webkit-scrollbar { display: none; }
+    .promo-rail .product-card {
+      flex: 0 0 218px;
+      max-width: 218px;
+      scroll-snap-align: start;
+    }
+
+    /* ============================================================
+       TARJETA DE PRODUCTO EN MORADO PASTEL SUAVE (EXACTA A TU REFERENCIA)
+       ============================================================ */
+    .product-card {
+      background: var(--card-pastel);
+      color: var(--ink);
+      border: 1px solid var(--card-pastel-border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .product-media {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      background: transparent;
+      padding: 0.58rem 0.58rem 0.25rem;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .product-media.is-studio {
+      background: transparent;
+      padding: 0.58rem 0.58rem 0.25rem;
+    }
+    .product-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+    .product-media.is-studio img {
+      object-fit: cover;
+      object-position: center;
+      border-radius: 10px;
+    }
+    .product-card:hover .product-media img { transform: scale(1.03); }
+
+    /* Etiqueta blanca limpia esquina superior izquierda (como tu referencia) */
+    .badge-red {
+      position: absolute;
+      top: 0.95rem;
+      left: 0.95rem;
+      z-index: 2;
+      padding: 0.26rem 0.62rem;
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--green);
+      font-size: 0.65rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      box-shadow: 0 3px 10px rgba(27, 16, 69, 0.14);
+    }
+
+    /* Corazón limpio esquina superior derecha */
+    .fav-btn {
+      position: absolute;
+      top: 0.85rem;
+      right: 0.85rem;
+      z-index: 2;
+      width: 32px;
+      height: 32px;
+      border: none;
+      background: rgba(255, 255, 255, 0.94);
+      border-radius: 50%;
+      color: #7c6ca8;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(27, 16, 69, 0.12);
+      transition: color 0.15s ease, transform 0.15s ease;
+    }
+    .fav-btn:hover { transform: scale(1.1); color: #e5005a; }
+    .fav-btn.is-fav { color: #e5005a; }
+
+    .product-body {
+      padding: 0.5rem 0.82rem 0.88rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.42rem;
+      flex: 1;
+    }
+
+    .product-brand {
+      font-size: 0.66rem;
+      font-weight: 700;
+      color: var(--ink-soft);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .product-title {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.3;
+      text-transform: uppercase;
+      min-height: 2.55em;
+    }
+
+    .variant-select {
+      width: 100%;
+      padding: 0.38rem 0.5rem;
+      border-radius: 8px;
+      border: 1px solid #BFA9E8;
+      background: var(--white);
+      color: var(--green);
+      font-size: 0.72rem;
+      font-weight: 600;
+      cursor: pointer;
+      outline: none;
+    }
+    .variant-select:focus { border-color: var(--green); }
+
+    .product-price-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.35rem;
+      margin-top: 0.1rem;
+    }
+    .product-price {
+      font-size: 1.14rem;
+      font-weight: 900;
+      color: var(--green);
+      line-height: 1.1;
+    }
+    .product-price-unit {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+
+    /* Etiquetas [📍 Delivery] [🏠 Recojo en tienda] blancas limpias sobre tarjeta pastel */
+    .fulfill-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.1rem;
+    }
+    .fulfill-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.24rem;
+      padding: 0.22rem 0.5rem;
+      border-radius: 6px;
+      background: var(--chip-bg);
+      color: var(--ink-soft);
+      font-size: 0.66rem;
+      font-weight: 700;
+    }
+    .fulfill-chip svg { color: var(--green); flex-shrink: 0; }
+
+    /* Botón morado índigo sólido "AGREGAR AL CARRITO" */
+    .product-cta {
+      margin-top: auto;
+      padding-top: 0.45rem;
+    }
+    .btn-add-cart {
+      width: 100%;
+      min-height: 40px;
+      border: none;
+      border-radius: 8px;
+      background: var(--green);
+      color: var(--white);
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      padding: 0.5rem 0.6rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      line-height: 1.15;
+      transition: background-color 0.15s ease, transform 0.12s ease;
+    }
+    .btn-add-cart:hover { background: var(--green-dark); }
+    .btn-add-cart:active { transform: scale(0.98); }
+
+    /* ============================================================
+       5. SECCIÓN "💚 EXPLORA POR CATEGORÍA 💚" (TARJETAS VERTICALES ORGANA)
+       ============================================================ */
+    .section { padding: 2.3rem 0; }
+    .sec-title-center {
+      text-align: center;
+      font-size: clamp(1.2rem, 3.2vw, 1.55rem);
+      font-weight: 900;
+      color: var(--green);
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+      margin-bottom: 1.35rem;
+    }
+    .sec-sub-center {
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin: -0.9rem auto 1.4rem;
+      max-width: 62ch;
+    }
+
+    .cat-modern-title {
+      text-transform: none;
+      letter-spacing: -0.02em;
+      font-size: clamp(1.38rem, 4.2vw, 1.85rem);
+      font-weight: 800;
+      color: #181B2C;
+      margin-bottom: 1.15rem;
+    }
+    .cat-dot {
+      color: #A6D608;
+      font-weight: 900;
+    }
+    .cat-carousel-wrap {
+      position: relative;
+    }
+    .cat-tiles-grid {
+      display: flex;
+      gap: 0.72rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      padding: 1.15rem 0.45rem 1.25rem;
+    }
+    .cat-tiles-grid::-webkit-scrollbar { display: none; }
+    .cat-tile {
+      position: relative;
+      flex: 0 0 45.5%;
+      aspect-ratio: 3 / 4.15;
+      border-radius: 8px;
+      overflow: hidden;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      background: #1b1b1b;
+      scroll-snap-align: start;
+      box-shadow: 0 4px 14px rgba(17, 17, 34, 0.10);
+      will-change: transform;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease;
+    }
+    .cat-tile.is-dragging {
+      transition: none;
+    }
+    .cat-tile:hover {
+      transform: translateY(-4px) scale(1.06);
+      box-shadow: var(--shadow-hover);
+      z-index: 3;
+    }
+    .cat-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      will-change: transform;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .cat-tile.is-studio {
+      background: linear-gradient(180deg, #cececd 0%, #dcdcdc 70%, #e4e4e3 100%);
+    }
+    .cat-tile.is-studio img { object-fit: cover; object-position: center top; padding-top: 0; }
+    .cat-tile:hover img { transform: scale(1.06); }
+    .cat-tile::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0) 48%, rgba(0, 0, 0, 0.80) 100%);
+      pointer-events: none;
+    }
+    .cat-tile-label {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0.85rem;
+      z-index: 2;
+      padding: 0 0.65rem;
+      color: var(--white);
+      font-size: clamp(0.84rem, 3.1vw, 1.06rem);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      line-height: 1.15;
+      text-align: center;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+    }
+    .cat-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 5;
+      width: 34px;
+      height: 54px;
+      border: none;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.96);
+      color: #222536;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16);
+      transition: background-color 0.16s ease, transform 0.16s ease;
+    }
+    .cat-arrow:hover { background: var(--white); transform: translateY(-50%) scale(1.04); }
+    .cat-arrow.prev { left: 4px; }
+    .cat-arrow.next { right: 4px; }
+
+    /* ============================================================
+       6. CATÁLOGO COMPLETO / TIENDA (5 COLUMNAS EN ESCRITORIO COMO ORGANA)
+       ============================================================ */
+    .store-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1.15rem;
+      padding: 0.7rem 0.85rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .store-tabs {
+      display: flex;
+      gap: 0.45rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+      max-width: 100%;
+    }
+    .store-tabs::-webkit-scrollbar { display: none; }
+
+    .store-tab {
+      flex-shrink: 0;
+      border: 1px solid #dadada;
+      background: var(--white);
+      color: var(--ink);
+      padding: 0.45rem 0.82rem;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: all 0.15s ease;
+    }
+    .store-tab.is-active {
+      background: var(--green);
+      border-color: var(--green);
+      color: var(--white);
+    }
+    .store-tab-count {
+      padding: 0.08rem 0.38rem;
+      border-radius: 999px;
+      background: #efefef;
+      color: var(--ink-soft);
+      font-size: 0.66rem;
+      font-weight: 800;
+    }
+    .store-tab.is-active .store-tab-count {
+      background: rgba(255, 255, 255, 0.26);
+      color: var(--white);
+    }
+
+    .store-meta-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+    .results-count { font-size: 0.78rem; font-weight: 600; color: var(--muted); }
+    .sort-select {
+      padding: 0.42rem 0.65rem;
+      border-radius: 6px;
+      border: 1px solid #d5d5d5;
+      background: var(--white);
+      color: var(--ink);
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .search-status-bar {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      padding: 0.65rem 0.95rem;
+      border-radius: 8px;
+      background: var(--green-soft);
+      border: 1px solid rgba(45, 27, 142, 0.25);
+      font-size: 0.82rem;
+      color: var(--ink);
+    }
+    .search-status-bar.is-visible { display: flex; }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 2.5rem 1.25rem;
+      border: 1.5px dashed #d0d0d0;
+      border-radius: 12px;
+      background: var(--surface);
+    }
+    .empty-state h3 { font-size: 1.05rem; font-weight: 800; margin-bottom: 0.4rem; }
+    .empty-state p { font-size: 0.86rem; color: var(--muted); margin-bottom: 1rem; }
+
+    /* ============================================================
+       7. BANNERS DIVIDIDOS ESTILO ORGANA ("ALTO EN FIBRA" / "BLACK FRIDAY")
+       ============================================================ */
+    .split-banners {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin-top: 2.1rem;
+    }
+    .split-banner {
+      border-radius: 14px;
+      overflow: hidden;
+      min-height: 210px;
+      padding: 1.6rem 1.5rem;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      align-items: center;
+      gap: 1rem;
+      position: relative;
+    }
+    .split-banner--pastel {
+      background: linear-gradient(125deg, #FBD6E3 0%, #F8E8F0 55%, #F2C9DA 100%);
+      color: #46174B;
+    }
+    .split-banner--dark {
+      background: linear-gradient(125deg, #161618 0%, #24262b 100%);
+      color: var(--white);
+    }
+    .split-banner h3 {
+      font-size: clamp(1.25rem, 2.8vw, 1.85rem);
+      font-weight: 900;
+      line-height: 1.08;
+      margin-bottom: 0.45rem;
+    }
+    .split-banner p {
+      font-size: 0.82rem;
+      font-weight: 600;
+      opacity: 0.9;
+      margin-bottom: 0.9rem;
+    }
+    .split-banner-img {
+      border-radius: 10px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+    }
+    .split-banner-img img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Videos del taller */
+    .videos-showcase {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin-top: 1.15rem;
+    }
+    .video-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+    .video-card video {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: #111;
+    }
+    .video-card-foot {
+      padding: 0.78rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    /* ============================================================
+       8. BARRA VERDE DE BENEFICIOS (IDÉNTICA A ORGANA)
+       ============================================================ */
+    .benefits-band {
+      background: linear-gradient(105deg, #2D1B8E 0%, #58239C 60%, #7C229E 100%);
+      color: var(--white);
+      padding: 2.2rem 0;
+    }
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.4rem 1rem;
+      text-align: center;
+    }
+    .benefit-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.25rem;
+    }
+    .benefit-item svg { stroke-width: 1.75; }
+    .benefit-item h3 {
+      font-size: 0.92rem;
+      font-weight: 800;
+    }
+    .benefit-item p {
+      font-size: 0.76rem;
+      color: rgba(255, 255, 255, 0.92);
+      max-width: 24ch;
+    }
+
+    /* ============================================================
+       9. "NUESTROS MATERIALES Y LÍNEAS" (CUADRADOS DE COLOR COMO ORGANA)
+       ============================================================ */
+    .materials-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.75rem;
+    }
+    .material-tile {
+      aspect-ratio: 1 / 1;
+      border-radius: 8px;
+      border: none;
+      padding: 1.15rem;
+      color: var(--white);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 0.45rem;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .material-tile:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
+    .material-tile strong {
+      font-size: 1.05rem;
+      font-weight: 900;
+      letter-spacing: 0.01em;
+      line-height: 1.15;
+    }
+    .material-tile span {
+      font-size: 0.72rem;
+      font-weight: 600;
+      opacity: 0.92;
+    }
+
+    /* ============================================================
+       10. PIE DE PÁGINA VERDE (IDÉNTICO A ORGANA)
+       ============================================================ */
+    .site-footer {
+      background: var(--green);
+      color: var(--white);
+    }
+    .footer-main {
+      padding: 2.5rem 0 2rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.8rem;
+    }
+    .footer-brand-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+    }
+    .footer-brand-logo img {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      border: 2px solid var(--white);
+    }
+    .footer-brand-logo span {
+      font-size: 1.35rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+    .footer-badge-card {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--white);
+      color: var(--ink);
+      padding: 0.65rem 0.95rem;
+      border-radius: 8px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      max-width: 240px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    }
+    .footer-col h4 {
+      font-size: 0.84rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.85rem;
+    }
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+    .footer-col a:hover { text-decoration: underline; }
+    .footer-socials {
+      display: flex;
+      gap: 0.55rem;
+      margin-bottom: 0.8rem;
+    }
+    .social-circle {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.18);
+      color: var(--white);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease;
+    }
+    .social-circle:hover { background: var(--white); color: var(--green-dark); }
+
+    .footer-bottom {
+      background: var(--green-dark);
+      padding: 0.95rem 0 4.5rem;
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    /* Pestaña lateral verde izquierda (como "Comentario" de Organa -> "Cotizar") */
+    .side-tab {
+      display: none;
+      position: fixed;
+      left: 0;
+      top: 68%;
+      transform: translateY(-50%);
+      z-index: 50;
+      background: var(--green);
+      color: var(--white);
+      border: none;
+      border-radius: 0 8px 8px 0;
+      padding: 0.85rem 0.42rem;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      box-shadow: 2px 4px 14px rgba(0, 0, 0, 0.18);
+      cursor: pointer;
+    }
+    .side-tab:hover { background: var(--green-dark); }
+
+    /* Botón flotante verde inferior derecho (como Organito + Mi Pedido) */
+    .floating-bar {
+      position: fixed;
+      right: 0.9rem;
+      bottom: 0.9rem;
+      z-index: 55;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.62rem 1.05rem;
+      border-radius: 999px;
+      background: var(--green-dark);
+      color: var(--white);
+      font-weight: 800;
+      font-size: 0.8rem;
+      border: 2px solid var(--white);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    .floating-bar:hover { background: var(--green-deep); transform: translateY(-2px); }
+
+    /* ============================================================
+       11. DRAWERS (CARRITO WHATSAPP, FAVORITOS, MENÚ MÓVIL) + LIGHTBOX
+       ============================================================ */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: rgba(20, 10, 54, 0.42);
+      backdrop-filter: blur(2px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+    }
+    .drawer-backdrop.is-open { opacity: 1; pointer-events: auto; }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 100;
+      width: min(390px, 88vw);
+      background: var(--white);
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+      transform: translateX(102%);
+      transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .drawer.is-left {
+      right: auto;
+      left: 0;
+      width: min(286px, 74vw);
+      border-radius: 0 18px 18px 0;
+      overflow: hidden;
+      transform: translateX(-102%);
+    }
+    .drawer.is-open { transform: translateX(0); }
+
+    .mob-menu-section {
+      font-size: 0.64rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      padding: 0.35rem 0.2rem 0.1rem;
+    }
+    .mob-nav-item {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.58rem 0.72rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-pastel);
+      color: var(--ink);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.14s ease, border-color 0.14s ease;
+    }
+    .mob-nav-item:hover,
+    .mob-nav-item:active { background: #EAE1FA; border-color: var(--green); }
+    .mob-nav-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      min-width: 0;
+    }
+    .mob-nav-ico {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: #EAE1FA;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+    .mob-nav-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: var(--muted);
+      font-size: 0.7rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .mob-nav-pill {
+      padding: 0.1rem 0.42rem;
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--green);
+      border: 1px solid #d9cbf6;
+      font-size: 0.66rem;
+    }
+    .mob-menu-foot {
+      padding: 0.75rem 0.95rem 0.9rem;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+    .mob-menu-hours {
+      font-size: 0.68rem;
+      color: var(--muted);
+      text-align: center;
+      font-weight: 600;
+    }
+
+    .drawer-head {
+      padding: 1rem 1.15rem;
+      background: var(--green);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .drawer-head h3 { font-size: 0.96rem; font-weight: 800; text-transform: uppercase; }
+    .drawer-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(255, 255, 255, 0.22);
+      color: var(--white);
+      font-size: 1.25rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .cart-item {
+      display: grid;
+      grid-template-columns: 62px 1fr;
+      gap: 0.75rem;
+      padding: 0.72rem;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--white);
+    }
+    .cart-item-img {
+      width: 62px;
+      height: 62px;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #f5f5f5;
+      border: 1px solid var(--border);
+    }
+    .cart-item-img img { width: 100%; height: 100%; object-fit: cover; }
+    .cart-item-img.is-studio img { object-fit: cover; }
+    .cart-item-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.4rem; }
+    .cart-item-title { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; line-height: 1.25; }
+    .cart-item-var { font-size: 0.7rem; color: var(--muted); margin-top: 0.15rem; }
+    .cart-item-remove { border: none; background: transparent; color: #999; font-size: 1.15rem; cursor: pointer; line-height: 1; }
+    .cart-item-remove:hover { color: var(--red-badge); }
+    .cart-item-bottom { display: flex; align-items: center; justify-content: space-between; margin-top: 0.5rem; gap: 0.5rem; }
+
+    .qty-mini {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid #d5d5d5;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .qty-mini button {
+      width: 28px;
+      height: 28px;
+      border: none;
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .qty-mini span { min-width: 28px; text-align: center; font-size: 0.8rem; font-weight: 800; }
+    .cart-item-price { font-size: 0.88rem; font-weight: 800; color: var(--green-mid); }
+
+    .drawer-foot {
+      padding: 1rem 1.15rem 1.15rem;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      gap: 0.68rem;
+    }
+    .delivery-options {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.35rem;
+    }
+    .delivery-opt {
+      padding: 0.44rem 0.3rem;
+      border-radius: 6px;
+      border: 1px solid #d5d5d5;
+      background: var(--white);
+      color: var(--ink);
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-align: center;
+      cursor: pointer;
+    }
+    .delivery-opt.is-active {
+      background: var(--green);
+      border-color: var(--green);
+      color: var(--white);
+    }
+    .cart-note {
+      width: 100%;
+      padding: 0.5rem 0.7rem;
+      border-radius: 6px;
+      border: 1px solid #d5d5d5;
+      background: var(--white);
+      font-size: 0.78rem;
+      outline: none;
+    }
+    .cart-note:focus { border-color: var(--green); }
+    .cart-total-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+    .cart-total-row strong { font-size: 1.3rem; font-weight: 900; color: var(--green-mid); }
+
+    .btn-wa-send {
+      width: 100%;
+      min-height: 48px;
+      border-radius: 8px;
+      background: var(--green);
+      color: var(--white);
+      font-size: 0.84rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1rem;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+    .btn-wa-send:hover { background: var(--green-dark); }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 4.5rem;
+      transform: translate(-50%, 16px);
+      z-index: 110;
+      background: var(--ink);
+      color: var(--white);
+      padding: 0.62rem 1.15rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      max-width: 92vw;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .toast.is-show { opacity: 1; transform: translate(-50%, 0); }
+
+    /* Modal completo de producto con todas sus opciones */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: rgba(18, 9, 52, 0.76);
+      backdrop-filter: blur(4px);
+      display: none;
+      place-items: center;
+      padding: 0.5rem;
+    }
+    .lightbox.is-open { display: grid; }
+    .lightbox-box {
+      width: min(940px, 100%);
+      max-height: 94dvh;
+      background: var(--white);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+    }
+    .lightbox-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.7rem 1.05rem;
+      background: var(--green);
+      color: var(--white);
+      flex-shrink: 0;
+    }
+    .lightbox-content {
+      display: grid;
+      grid-template-columns: 1fr;
+      overflow-y: auto;
+    }
+    .lightbox-img-wrap {
+      background: #f4f1fc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.5rem;
+    }
+    .lightbox-img-wrap img {
+      width: auto;
+      max-width: 100%;
+      height: auto;
+      max-height: min(56dvh, 460px);
+      object-fit: contain;
+      object-position: center;
+      border-radius: 10px;
+      display: block;
+    }
+    .lightbox-details {
+      padding: 1rem 1.15rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .lb-desc {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .lb-options-label {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--green);
+    }
+    .lb-options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.42rem;
+      max-height: 225px;
+      overflow-y: auto;
+      padding-right: 0.25rem;
+    }
+    .lb-opt {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+      padding: 0.56rem 0.75rem;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-pastel);
+      color: var(--ink);
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lb-opt:hover { border-color: #9e82e0; background: #f2ebff; }
+    .lb-opt.is-selected {
+      border-color: var(--green);
+      background: #EAE1FA;
+      box-shadow: 0 2px 10px rgba(45, 27, 142, 0.12);
+    }
+    .lb-opt-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-width: 0;
+    }
+    .lb-opt-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 2px solid #9c8bc7;
+      flex-shrink: 0;
+      display: inline-grid;
+      place-items: center;
+    }
+    .lb-opt.is-selected .lb-opt-dot {
+      border-color: var(--green);
+      background: var(--green);
+      box-shadow: inset 0 0 0 3px var(--white);
+    }
+    .lb-opt-price {
+      font-size: 0.84rem;
+      font-weight: 900;
+      color: var(--green);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .lb-summary-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.7rem 0.85rem;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .lb-total-price {
+      font-size: 1.32rem;
+      font-weight: 900;
+      color: var(--green);
+      line-height: 1;
+    }
+    .lb-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.5rem;
+    }
+    .btn-wa-direct {
+      width: 100%;
+      min-height: 42px;
+      border-radius: 8px;
+      background: #17B552;
+      color: var(--white);
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.55rem 0.9rem;
+      transition: background-color 0.15s ease;
+    }
+    .btn-wa-direct:hover { background: #129443; }
+    @media (min-width: 720px) {
+      .lightbox-content { grid-template-columns: 1.05fr 1fr; }
+      .lightbox-img-wrap { padding: 0.75rem; }
+      .lightbox-img-wrap img { max-height: 540px; }
+      .lb-actions { grid-template-columns: 1fr 1fr; }
+    }
+
+    /* ============================================================
+       RESPONSIVE (MÓVIL AJUSTADO, TABLET Y ESCRITORIO 5 COLUMNAS)
+       ============================================================ */
+    @media (max-width: 959px) {
+      .top-bar { padding: 0.36rem 0.65rem; font-size: 0.7rem; }
+      .header-main { padding: 0.45rem 0; }
+      .header-row { gap: 0.45rem 0.75rem; }
+      .brand-logo { width: 36px; height: 36px; }
+      .brand-name { font-size: 0.84rem; }
+      .header-actions { gap: 0.1rem; }
+      .icon-action { width: 34px; height: 34px; }
+      .search-box { height: 38px; }
+      .cat-nav-inner { padding: 0.3rem 0; }
+      .cat-nav-btn { padding: 0.36rem 0.65rem; font-size: 0.74rem; }
+
+      .hero-slide { padding: 0.5rem 0 1.55rem; }
+      .hero-banner-grid { gap: 0.48rem; min-height: 0; }
+      .hero-ribbon-top { font-size: 1.3rem; }
+      .hero-green-ribbon { font-size: 1.05rem; margin: 0.25rem 0 0.3rem; padding: 0.28rem 0.9rem; }
+      .hero-brand-sub { font-size: 0.76rem; margin-top: 0.15rem; }
+      .hero-fine { display: none; }
+      .hero-product-frame.is-wide { width: 220px; }
+      .hero-price-box { padding: 0.48rem 0.85rem; min-width: 0; }
+      .hero-price-digits { font-size: 1.45rem; }
+      .hero-right { gap: 0.35rem; }
+      .hero-right-title { font-size: 0.92rem; }
+      .hero-price-note { font-size: 0.68rem; }
+      .hero-cta-pill { padding: 0.46rem 0.95rem; font-size: 0.72rem; }
+
+      /* Slides en móvil: foto cuadrada y tarjeta inferior alineadas exactamente del mismo ancho y tamaño */
+      .hero-slide--red {
+        --hero-box-w: min(100%, 370px, 49svh);
+      }
+      .hero-slide--red .hero-left { display: none; }
+      .hero-slide--red .hero-center {
+        width: 100%;
+      }
+      .hero-slide--red .hero-product-frame,
+      .hero-slide--xbanner .hero-product-frame,
+      .hero-slide--modulo .hero-product-frame,
+      .hero-slide--giganto .hero-product-frame {
+        width: var(--hero-box-w);
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        margin: 0 auto;
+        box-sizing: border-box;
+      }
+      .hero-slide--red .hero-round-seal {
+        width: 72px;
+        height: 72px;
+        top: 10px;
+        right: 10px;
+      }
+      .hero-slide--red .hero-round-seal strong { font-size: 1.05rem; }
+      .hero-slide--red .hero-round-seal span { font-size: 0.62rem; }
+
+      .hero-slide--red .hero-right {
+        width: var(--hero-box-w);
+        max-width: 100%;
+        min-height: 102px;
+        margin: 0 auto;
+        box-sizing: border-box;
+        background: rgba(255, 255, 255, 0.96);
+        backdrop-filter: blur(8px);
+        border: 1px solid rgba(45, 27, 142, 0.14);
+        border-radius: 16px;
+        padding: 0.72rem 0.85rem;
+        box-shadow: 0 10px 26px rgba(27, 16, 69, 0.16);
+        display: grid;
+        grid-template-columns: 1fr auto;
+        grid-template-areas:
+          "title price"
+          "note  cta";
+        align-items: center;
+        gap: 0.3rem 0.7rem;
+        text-align: left;
+      }
+      .hero-slide--red .hero-right-title {
+        grid-area: title;
+        font-size: 1.08rem;
+        font-weight: 900;
+        color: var(--green);
+        text-shadow: none;
+        line-height: 1.12;
+      }
+      .hero-slide--red .hero-right-title br { display: none; }
+      .hero-slide--red .hero-price-note {
+        grid-area: note;
+        font-size: 0.66rem;
+        color: var(--muted);
+        text-shadow: none;
+        line-height: 1.25;
+      }
+      .hero-slide--red .hero-price-box {
+        grid-area: price;
+        background: transparent;
+        box-shadow: none;
+        padding: 0;
+        text-align: right;
+      }
+      .hero-slide--red .hero-price-box small {
+        font-size: 0.58rem;
+        margin-bottom: 0;
+        text-align: right;
+      }
+      .hero-slide--red .hero-price-digits {
+        font-size: 1.38rem;
+      }
+      .hero-slide--red .hero-price-digits span { font-size: 0.78rem; }
+      .hero-slide--red .hero-cta-pill {
+        grid-area: cta;
+        padding: 0.42rem 0.72rem;
+        font-size: 0.66rem;
+        white-space: nowrap;
+        justify-self: end;
+      }
+      .slider-arrow { width: 32px; height: 32px; }
+      .slider-arrow.prev { left: 0.3rem; }
+      .slider-arrow.next { right: 0.3rem; }
+    }
+
+    @media (max-width: 639px) {
+      .product-body { padding: 0.55rem 0.58rem 0.72rem; gap: 0.34rem; }
+      .product-title { font-size: 0.74rem; }
+      .product-price { font-size: 1rem; }
+      .variant-select { font-size: 0.69rem; padding: 0.34rem 0.4rem; }
+      .fulfill-chip { font-size: 0.6rem; padding: 0.16rem 0.36rem; }
+      .btn-add-cart { font-size: 0.66rem; min-height: 36px; padding: 0.42rem 0.4rem; }
+      .floating-bar { padding: 0.52rem 0.85rem; font-size: 0.74rem; right: 0.65rem; bottom: 0.65rem; }
+      .split-banner { grid-template-columns: 1fr; text-align: center; }
+    }
+
+    @media (min-width: 640px) {
+      .container { padding-inline: 1.5rem; }
+      .cat-tile { flex: 0 0 calc((100% - 1.2rem) / 3.15); }
+      .catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.95rem; }
+      .split-banners { grid-template-columns: repeat(2, 1fr); }
+      .videos-showcase { grid-template-columns: repeat(2, 1fr); }
+      .benefits-grid { grid-template-columns: repeat(4, 1fr); }
+      .materials-grid { grid-template-columns: repeat(3, 1fr); }
+      .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 960px) {
+      .hamburger-btn { display: none; }
+      .header-row {
+        grid-template-columns: auto minmax(280px, 1fr) auto auto;
+        gap: 1.25rem;
+      }
+      .header-search-wrap { grid-column: auto; order: 0; }
+      .header-trust { display: inline-flex; }
+      .cat-nav-inner { justify-content: center; gap: 0.35rem; }
+      .hero-slide { padding: 1.65rem 0 2.3rem; }
+      .hero-slide .container { padding-inline: 3.4rem; }
+      .hero-banner-grid {
+        grid-template-columns: 1.05fr 0.9fr 0.95fr;
+        gap: 1.5rem;
+      }
+      .hero-slide--red .hero-banner-grid {
+        grid-template-columns: 0.85fr 1.25fr 0.85fr;
+        gap: 1.25rem;
+      }
+      .hero-slide--red .hero-product-frame,
+      .hero-slide--xbanner .hero-product-frame {
+        width: 375px;
+        aspect-ratio: 1 / 1;
+      }
+      .hero-left { text-align: left; }
+      .hero-right { align-items: flex-start; text-align: left; }
+      .cat-tile { flex: 0 0 calc((100% - 2.4rem) / 4.6); }
+      .catalog-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+      .materials-grid { grid-template-columns: repeat(5, 1fr); }
+      .footer-grid { grid-template-columns: 1.3fr 1fr 1.15fr 1.15fr; }
+      .footer-bottom { padding-bottom: 1.1rem; }
+      .side-tab { display: inline-block; }
+    }
+
+    @media (min-width: 1180px) {
+      .catalog-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.95rem; }
+      .promo-rail .product-card { flex: 0 0 calc((100% - 3.6rem) / 5); max-width: calc((100% - 3.6rem) / 5); }
+    }
+  </style>
+</head>
+<body>
+  <!-- 1. BARRA SUPERIOR VERDE (ORGANA) -->
+  <div class="top-bar">
+    🚚✨ <strong>Envíos a todo el Perú</strong> · Entregas en <strong>24h en Lima</strong> · Galería Wilson, Stands 100, 115, 206 y 211 💚
+  </div>
+
+  <!-- 2. ENCABEZADO STICKY 2 FILAS (ORGANA) -->
+  <header class="site-header">
+    <div class="header-main">
+      <div class="container header-row">
+        <button id="mobileMenuBtn" type="button" class="hamburger-btn" aria-label="Abrir menú">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+
+        <a href="#inicio" class="brand" aria-label="Inicio IDEA GRÁFICA PERÚ">
+          <span class="brand-logo">
+            <img src="fotos/logo-idea-grafica.jpg" alt="Logo IDEA GRÁFICA PERÚ" />
+          </span>
+          <span class="brand-copy">
+            <span class="brand-name">IDEA GRÁFICA PERÚ</span>
+            <span class="brand-tag">Gigantografías e Imprenta</span>
+          </span>
+        </a>
+
+        <div class="header-search-wrap">
+          <form id="headerSearchForm" class="search-box" role="search">
+            <input id="searchInput" type="search" placeholder="¿Qué estás buscando hoy?" autocomplete="off" aria-label="Buscar productos" />
+            <button id="searchClearBtn" type="button" class="search-clear" aria-label="Limpiar búsqueda">×</button>
+            <button type="submit" class="search-submit" aria-label="Buscar">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="7.5"/><line x1="20.5" y1="20.5" x2="16.4" y2="16.4"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+
+        <div class="header-trust">
+          <a id="headerWaLink" href="#" target="_blank" rel="noopener noreferrer" class="trust-mini">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            <div>
+              <strong>+51 930 547 850</strong>
+              <span>Solo WhatsApp</span>
+              <span>Atención 9AM-7PM</span>
+            </div>
+          </a>
+          <a href="#beneficios" class="trust-mini">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            <div>
+              <strong>Envíos</strong>
+              <span>Delivery para todo el Perú</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="header-actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Av.+Inca+Garcilaso+de+la+Vega+1282+Galeria+Wilson+Cercado+de+Lima" target="_blank" rel="noopener noreferrer" class="icon-action" aria-label="Cómo llegar en Google Maps" title="Cómo llegar en Google Maps — Galería Wilson">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </a>
+          <button id="openFavBtn" type="button" class="icon-action" aria-label="Mis favoritos">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <span id="favCountBadge" class="action-badge">0</span>
+          </button>
+          <button id="openCartBtn" type="button" class="icon-action" aria-label="Ver carrito de pedido">
+            <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            <span id="cartCountBadge" class="action-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fila 2: Barra gris claro de navegación -->
+    <nav class="cat-nav-bar" aria-label="Categorías de productos">
+      <div class="container cat-nav-inner" id="topCatNav">
+        <button type="button" class="cat-nav-btn is-active" data-nav-cat="TODOS">Inicio</button>
+        <button type="button" class="cat-nav-btn" data-nav-cat="Banners y Lonas">Banners y Lonas <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <button type="button" class="cat-nav-btn" data-nav-cat="Viniles Adhesivos">Viniles Adhesivos <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <button type="button" class="cat-nav-btn" data-nav-cat="Roll Screens y Displays">Displays <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <button type="button" class="cat-nav-btn" data-nav-cat="Rígidos y Señalética">Rígidos y Señalética <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <button type="button" class="cat-nav-btn" data-nav-cat="Imprenta">Imprenta <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <button type="button" class="cat-nav-btn" data-nav-cat="Instalaciones">Instalaciones <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <a href="#tienda" class="cat-nav-pill-green">CATÁLOGO</a>
+        <a href="#contacto" class="cat-nav-btn cat-nav-upper">CONTACTO</a>
+        <a href="#contacto" class="cat-nav-btn cat-nav-upper">LOCAL</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- 3. HERO SLIDER PROMOCIONAL FULL-WIDTH (ESTILO ORGANA) -->
+    <section class="hero-wrap" aria-label="Promociones principales">
+      <div class="hero-track" id="heroTrack">
+        <!-- Slide 1: Gigantografías en Alta Resolución con foto real de fachada y modelo -->
+        <article class="hero-slide hero-slide--red hero-slide--giganto">
+          <div class="container hero-banner-grid">
+            <div class="hero-left">
+              <div class="hero-ribbon-top">IMPRESIÓN DE<br />GIGANTOGRAFÍAS</div>
+              <div class="hero-green-ribbon">ALTA RESOLUCIÓN</div>
+              <div class="hero-brand-sub">Banners, viniles adhesivos y publicidad exterior con máxima nitidez.</div>
+              <p class="hero-fine"><strong>ENVÍOS A TODO EL PERÚ</strong> · Tintas ecosolventes HD.</p>
+            </div>
+            <div class="hero-center">
+              <div class="hero-product-frame">
+                <img src="fotos/gigantografia-banner-12oz.jpg" alt="Gigantografías y Banners en Alta Resolución IDEA GRÁFICA PERÚ" />
+              </div>
+              <div class="hero-round-seal">
+                <strong>HD</strong>
+                <span>12 OZ</span>
+              </div>
+            </div>
+            <div class="hero-right">
+              <div class="hero-right-title">BANNER GRUESO <br />12 oz. Full Color</div>
+              <div class="hero-price-box">
+                <small>Desde (2 a 10 m²)</small>
+                <div class="hero-price-digits"><span>S/</span>10.00</div>
+              </div>
+              <div class="hero-price-note">Por m² · Pedido mínimo 2 m² (S/ 30)</div>
+              <button type="button" class="hero-cta-pill" data-jump-cat="Banners y Lonas">Ver Banners →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 2: Roll Screen 2.00 x 1.00 m con tu foto real -->
+        <article class="hero-slide hero-slide--red">
+          <div class="container hero-banner-grid">
+            <div class="hero-left">
+              <div class="hero-ribbon-top">PROMOCIÓN</div>
+              <div class="hero-green-ribbon">DESTACADA</div>
+              <div class="hero-brand-sub">IDEA GRÁFICA PERÚ · Galería Wilson</div>
+              <p class="hero-fine">Entregas en 24h en Lima y envíos seguros a todo el Perú.</p>
+            </div>
+            <div class="hero-center">
+              <div class="hero-product-frame">
+                <img src="fotos/roll-screen-200x100.jpg" alt="Roll Screen 2.00 x 1.00 m IDEA GRÁFICA PERÚ" />
+              </div>
+              <div class="hero-round-seal">
+                <strong>24H</strong>
+                <span>ENTREGA</span>
+              </div>
+            </div>
+            <div class="hero-right">
+              <div class="hero-right-title">ROLL SCREEN <br />2.00 x 1.00 m.</div>
+              <div class="hero-price-box">
+                <small>Precio Directo</small>
+                <div class="hero-price-digits"><span>S/</span>110.00</div>
+              </div>
+              <div class="hero-price-note">Banner 12 oz. + estructura + estuche</div>
+              <button type="button" class="hero-cta-pill" data-quick-add="10">Agregar al carrito →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 3: X-Banner 2.00 x 1.00 m. con foto real de estudio -->
+        <article class="hero-slide hero-slide--red hero-slide--xbanner">
+          <div class="container hero-banner-grid">
+            <div class="hero-left">
+              <div class="hero-ribbon-top">PARANTE</div>
+              <div class="hero-green-ribbon">X-BANNER</div>
+              <div class="hero-brand-sub">IDEA GRÁFICA PERÚ · Galería Wilson</div>
+              <p class="hero-fine">Entregas en 24h en Lima y envíos seguros a todo el Perú.</p>
+            </div>
+            <div class="hero-center">
+              <div class="hero-product-frame">
+                <img src="fotos/x-banner-200x100.jpg" alt="X-Banner 2.00 x 1.00 m IDEA GRÁFICA PERÚ" />
+              </div>
+              <div class="hero-round-seal">
+                <strong>24H</strong>
+                <span>ENTREGA</span>
+              </div>
+            </div>
+            <div class="hero-right">
+              <div class="hero-right-title">X-BANNER <br />2.00 x 1.00 m.</div>
+              <div class="hero-price-box">
+                <small>Precio Directo</small>
+                <div class="hero-price-digits"><span>S/</span>110.00</div>
+              </div>
+              <div class="hero-price-note">Banner 13 oz. + estructura + estuche</div>
+              <button type="button" class="hero-cta-pill" data-quick-add="11">Agregar al carrito →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 4: Stickers y Etiquetas Troqueladas con foto real -->
+        <article class="hero-slide hero-slide--red hero-slide--stickers">
+          <div class="container hero-banner-grid">
+            <div class="hero-left">
+              <div class="hero-ribbon-top">STICKERS<br />TROQUELADOS</div>
+              <div class="hero-green-ribbon">POR MILLAR</div>
+              <div class="hero-brand-sub">Vinil adhesivo full color, estándar o laminado.</div>
+              <p class="hero-fine">Revisión gratuita de tu archivo antes de imprimir.</p>
+            </div>
+            <div class="hero-center">
+              <div class="hero-product-frame">
+                <img src="fotos/stickers-troquelados.jpg" alt="Stickers y etiquetas troqueladas en vinil adhesivo" />
+              </div>
+              <div class="hero-round-seal">
+                <strong>1,000</strong>
+                <span>UNID.</span>
+              </div>
+            </div>
+            <div class="hero-right">
+              <div class="hero-right-title">STICKERS <br />TROQUELADOS</div>
+              <div class="hero-price-box">
+                <small>Millar 3×3 cm desde</small>
+                <div class="hero-price-digits"><span>S/</span>40.00</div>
+              </div>
+              <div class="hero-price-note">Vinil adhesivo · Estándar o laminado</div>
+              <button type="button" class="hero-cta-pill" data-quick-add="23">Agregar al carrito →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 5: Módulo Publicitario (Counter Stand) con foto real -->
+        <article class="hero-slide hero-slide--red hero-slide--modulo">
+          <div class="container hero-banner-grid">
+            <div class="hero-left">
+              <div class="hero-ribbon-top">MÓDULO</div>
+              <div class="hero-green-ribbon">PUBLICITARIO</div>
+              <div class="hero-brand-sub">IDEA GRÁFICA PERÚ · Galería Wilson</div>
+              <p class="hero-fine">Counter desarmable con cenefa, vinil laminado y maletín.</p>
+            </div>
+            <div class="hero-center">
+              <div class="hero-product-frame">
+                <img src="fotos/modulo-publicitario.jpg" alt="Módulo Publicitario Counter Stand IDEA GRÁFICA PERÚ" />
+              </div>
+              <div class="hero-round-seal">
+                <strong>24H</strong>
+                <span>ENTREGA</span>
+              </div>
+            </div>
+            <div class="hero-right">
+              <div class="hero-right-title">MÓDULO <br />PUBLICITARIO</div>
+              <div class="hero-price-box">
+                <small>Precio Directo</small>
+                <div class="hero-price-digits"><span>S/</span>240.00</div>
+              </div>
+              <div class="hero-price-note">Counter desarmable + cenefa + maletín</div>
+              <button type="button" class="hero-cta-pill" data-quick-add="16">Agregar al carrito →</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <button id="heroPrev" type="button" class="slider-arrow prev" aria-label="Banner anterior">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button id="heroNext" type="button" class="slider-arrow next" aria-label="Siguiente banner">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+
+      <div class="slider-dots" id="heroDots" role="tablist" aria-label="Diapositivas">
+        <button type="button" class="slider-dot is-active" data-slide="0" aria-label="Banner 1"></button>
+        <button type="button" class="slider-dot" data-slide="1" aria-label="Banner 2"></button>
+        <button type="button" class="slider-dot" data-slide="2" aria-label="Banner 3"></button>
+        <button type="button" class="slider-dot" data-slide="3" aria-label="Banner 4"></button>
+        <button type="button" class="slider-dot" data-slide="4" aria-label="Banner 5"></button>
+      </div>
+    </section>
+
+    <!-- 4. BUSCA POR CATEGORÍA (CARRUSEL HORIZONTAL MODERNO) -->
+    <section id="categorias" class="section">
+      <div class="container">
+        <h2 class="sec-title-center cat-modern-title">Busca por categoría<span class="cat-dot">.</span></h2>
+        <div class="cat-carousel-wrap">
+          <button type="button" id="catPrev" class="cat-arrow prev" aria-label="Categoría anterior">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div id="catTrack" class="cat-tiles-grid">
+            <button type="button" class="cat-tile" data-jump-cat="Banners y Lonas">
+              <img src="fotos/gigantografia-banner-12oz.jpg" alt="Banners y Lonas" loading="lazy" />
+              <span class="cat-tile-label">BANNERS Y LONAS<span class="cat-dot">.</span></span>
+            </button>
+            <button type="button" class="cat-tile" data-jump-cat="Viniles Adhesivos">
+              <img src="fotos/vinilos-impresion.jpg" alt="Viniles Adhesivos" loading="lazy" />
+              <span class="cat-tile-label">VINILES ADHESIVOS<span class="cat-dot">.</span></span>
+            </button>
+            <button type="button" class="cat-tile is-studio" data-jump-cat="Roll Screens y Displays">
+              <img src="fotos/roll-screen-200x100.jpg" alt="Roll Screens y Displays" loading="lazy" />
+              <span class="cat-tile-label">DISPLAYS<span class="cat-dot">.</span></span>
+            </button>
+            <button type="button" class="cat-tile" data-jump-cat="Rígidos y Señalética">
+              <img src="fotos/senaletica-pvc-celtex.jpg" alt="Rígidos y Señalética" loading="lazy" style="object-position: 58% center;" />
+              <span class="cat-tile-label">SEÑALÉTICAS<span class="cat-dot">.</span></span>
+            </button>
+            <button type="button" class="cat-tile" data-jump-cat="Imprenta">
+              <img src="fotos/imprenta-categoria.jpg" alt="Imprenta" loading="lazy" />
+              <span class="cat-tile-label">IMPRENTA<span class="cat-dot">.</span></span>
+            </button>
+            <button type="button" class="cat-tile" data-jump-cat="Instalaciones">
+              <img src="fotos/instalaciones-mural.jpg" alt="Instalaciones" loading="lazy" style="object-position: center 20%;" />
+              <span class="cat-tile-label">INSTALACIONES<span class="cat-dot">.</span></span>
+            </button>
+          </div>
+          <button type="button" id="catNext" class="cat-arrow next" aria-label="Siguiente categoría">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. LO QUE IMPRIMIMOS PARA TI (CATÁLOGO COMPLETO ESTILO ORGANA) -->
+    <section id="tienda" class="section" style="padding-top: 0.4rem;">
+      <div class="container">
+        <h2 class="sec-title-center">LO QUE IMPRIMIMOS PARA TI</h2>
+        <p class="sec-sub-center">Elige la medida o escala en cada producto y agrégalo a tu carrito para cotizar todo junto por WhatsApp.</p>
+
+        <div class="store-toolbar">
+          <div id="storeTabs" class="store-tabs" role="tablist" aria-label="Filtrar catálogo"></div>
+          <div class="store-meta-right">
+            <span id="resultsCount" class="results-count">30 productos</span>
+            <select id="sortSelect" class="sort-select" aria-label="Ordenar productos">
+              <option value="featured">Destacados</option>
+              <option value="price-asc">Precio: menor a mayor</option>
+              <option value="price-desc">Precio: mayor a menor</option>
+              <option value="name-asc">Nombre A–Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="searchStatusBar" class="search-status-bar">
+          <span id="searchStatusText"></span>
+          <button id="clearSearchBannerBtn" type="button" class="store-tab" style="padding:0.3rem 0.7rem;">Ver todos ×</button>
+        </div>
+
+        <div id="catalogGrid" class="catalog-grid">
+          <!-- 30 productos generados por JS -->
+        </div>
+
+        <!-- Banners divididos estilo Organa -->
+        <div class="split-banners">
+          <article class="split-banner split-banner--pastel">
+            <div>
+              <h3>Impresión 4K<br />en 24 horas</h3>
+              <p>Banners, viniles adhesivos laminados, roll screens y etiquetas troqueladas listas al día siguiente.</p>
+              <a href="#tienda" class="btn-add-cart" style="width:auto;padding:0.55rem 1.15rem;display:inline-flex;">Ver catálogo completo →</a>
+            </div>
+            <div class="split-banner-img">
+              <img src="fotos/foto-vinil-vitrina.jpg" alt="Viniles adhesivos y rotulación comercial" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="split-banner split-banner--dark">
+            <div>
+              <h3>Combos para<br />Ferias y Negocios</h3>
+              <p>Roll Screen + Módulo Publicitario + Tarjetas. Envíos seguros a todo el Perú.</p>
+              <button type="button" class="btn-add-cart" data-jump-cat="Roll Screens y Displays" style="width:auto;padding:0.55rem 1.15rem;display:inline-flex;">Ver Displays →</button>
+            </div>
+            <div class="split-banner-img">
+              <img src="fotos/foto-display-wall.jpg" alt="Displays y módulos publicitarios" loading="lazy" />
+            </div>
+          </article>
+        </div>
+
+        <!-- Videos reales del taller -->
+        <div class="videos-showcase">
+          <div class="video-card">
+            <video src="fotos/video-hero.mp4" controls muted playsinline preload="metadata" poster="fotos/fondo-taller-hero.jpg"></video>
+            <div class="video-card-foot">
+              <span>🎬 Impresión de gran formato en vivo</span>
+              <span style="color:var(--green-mid);">Taller Wilson</span>
+            </div>
+          </div>
+          <div class="video-card">
+            <video src="fotos/video-hero-2.mp4" controls muted playsinline preload="metadata" poster="fotos/foto-banner-lona.jpg"></video>
+            <div class="video-card-foot">
+              <span>🎬 Acabados y control de calidad HD</span>
+              <span style="color:var(--green-mid);">Tintas Ecosolventes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. BARRA VERDE DE BENEFICIOS (IDÉNTICA A ORGANA) -->
+    <section id="beneficios" class="benefits-band" aria-label="Nuestros beneficios">
+      <div class="container">
+        <div class="benefits-grid">
+          <div class="benefit-item">
+            <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            <h3>Entregas Rápidas (24h / 48h)</h3>
+            <p>Delivery en Lima y envíos seguros a todo el Perú.</p>
+          </div>
+          <div class="benefit-item">
+            <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            <h3>Revisión Gratuita de Archivos</h3>
+            <p>Validamos tus medidas y resolución antes de imprimir.</p>
+          </div>
+          <div class="benefit-item">
+            <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            <h3>Tintas Ecosolventes HD</h3>
+            <p>Colores intensos de larga duración para exterior e interior.</p>
+          </div>
+          <div class="benefit-item">
+            <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            <h3>Servicio de Instalación en Sitio</h3>
+            <p>Instalamos viniles adhesivos, letreros y lonas en tu local.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. NUESTRAS LÍNEAS Y MATERIALES (CUADRADOS DE COLOR COMO "NUESTRAS MARCAS" EN ORGANA) -->
+    <section class="section">
+      <div class="container">
+        <h2 class="sec-title-center">NUESTROS MATERIALES Y ACABADOS</h2>
+        <p class="sec-sub-center">Trabajamos con insumos de primera calidad para ofrecerte impresiones duraderas y profesionales.</p>
+        <div class="materials-grid">
+          <button type="button" class="material-tile" style="background:#3B5998;" data-jump-cat="Banners y Lonas">
+            <strong>LONA 12 OZ &amp; 13 OZ</strong>
+            <span>Mate, Frontlit y Blackout</span>
+          </button>
+          <button type="button" class="material-tile" style="background:#0F4C29;" data-jump-cat="Viniles Adhesivos">
+            <strong>VINIL PREMIUM</strong>
+            <span>Laminado, Pavonado y Microperforado</span>
+          </button>
+          <button type="button" class="material-tile" style="background:#6CB229;" data-jump-cat="Roll Screens y Displays">
+            <strong>DISPLAYS PRO</strong>
+            <span>Roll Screen, X-Banner y Counters</span>
+          </button>
+          <button type="button" class="material-tile" style="background:#0B5FA5;" data-jump-cat="Rígidos y Señalética">
+            <strong>PVC &amp; CELTEX</strong>
+            <span>Señalética, Foam, MDF y Canvas</span>
+          </button>
+          <button type="button" class="material-tile" style="background:#D9262E;" data-jump-cat="Imprenta">
+            <strong>OFFSET FULL COLOR</strong>
+            <span>Tarjetas, Volantes y Stickers</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. PIE DE PÁGINA VERDE (IDÉNTICO A ORGANA) -->
+  <footer id="contacto" class="site-footer">
+    <div class="footer-main">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand-logo">
+            <img src="fotos/logo-idea-grafica.jpg" alt="IDEA GRÁFICA PERÚ" />
+            <span>IDEA GRÁFICA PERÚ</span>
+          </div>
+          <div class="footer-badge-card">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2D1B8E" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            <span>Taller Verificado · Galería Wilson, Cercado de Lima</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Información</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#categorias">Categorías</a></li>
+            <li><a href="#tienda">Catálogo completo</a></li>
+            <li><a href="#beneficios">Nuestros beneficios</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Dirección del Local</h4>
+          <ul>
+            <li>Av. Inca Garcilaso de la Vega 1282, Stands 100, 115, 206 y 211 — Galería Wilson, Cercado de Lima</li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Av.+Inca+Garcilaso+de+la+Vega+1282+Galeria+Wilson+Cercado+de+Lima" target="_blank" rel="noopener noreferrer"><strong>Ver en Google Maps →</strong></a></li>
+            <li>Lun a Vie: 9:00 a.m. – 7:00 p.m.</li>
+            <li>Sábados: 9:00 a.m. – 2:00 p.m.</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <div class="footer-socials">
+            <a class="social-circle" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a class="social-circle" href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8.2h2.7l.4-3.2h-3.1V7.5c0-.9.3-1.6 1.6-1.6h1.7V3c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V21h3.3Z"/></svg>
+            </a>
+            <a class="social-circle" href="https://tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298 0 .594.046.87.14V9.4a6.33 6.33 0 0 0-.87-.06A6.34 6.34 0 0 0 3.14 15.68 6.34 6.34 0 0 0 9.48 22a6.34 6.34 0 0 0 6.34-6.34V8.73a8.26 8.26 0 0 0 4.77 1.52V6.81a4.85 4.85 0 0 1-1-.12Z"/></svg>
+            </a>
+          </div>
+          <ul>
+            <li><a id="footerWaBtn" href="#" target="_blank" rel="noopener noreferrer"><strong>+51 930 547 850 (WhatsApp)</strong></a></li>
+            <li>Envíos a todo el Perú</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">IDEA GRÁFICA PERÚ 2026 | Todos los derechos reservados</div>
+    </div>
+  </footer>
+
+  <!-- Pestaña lateral verde estilo Organa -->
+  <button id="sideQuoteBtn" type="button" class="side-tab">Cotizar</button>
+
+  <!-- Botón flotante verde inferior derecho -->
+  <button id="floatingCartBtn" type="button" class="floating-bar" aria-label="Ver mi pedido">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.33.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.52-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.88 9.9Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+    <span id="floatingCartLabel">Mi Pedido (0)</span>
+  </button>
+
+  <!-- BACKDROP -->
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+
+  <!-- DRAWER: CARRITO DE COTIZACIÓN POR WHATSAPP -->
+  <aside id="cartDrawer" class="drawer" aria-label="Carrito de cotización">
+    <div class="drawer-head">
+      <h3>🛒 Tu Carrito (<span id="drawerCartCount">0</span>)</h3>
+      <button type="button" class="drawer-close" data-close-drawers aria-label="Cerrar carrito">×</button>
+    </div>
+    <div id="cartItemsWrap" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <div>
+        <div style="font-size:0.7rem;font-weight:700;text-transform:uppercase;color:var(--muted);margin-bottom:0.35rem;">Modalidad de entrega</div>
+        <div class="delivery-options" id="deliveryOpts">
+          <button type="button" class="delivery-opt is-active" data-deliv="Recojo en Galería Wilson">🏪 Tienda</button>
+          <button type="button" class="delivery-opt" data-deliv="Delivery en Lima">🛵 Delivery</button>
+          <button type="button" class="delivery-opt" data-deliv="Envío a Provincia">🚚 Provincia</button>
+        </div>
+      </div>
+      <input id="cartNoteInput" class="cart-note" type="text" placeholder="Nota opcional (ej: medidas, fecha de entrega...)" />
+      <div class="cart-total-row">
+        <span>Total estimado</span>
+        <strong id="cartTotalValue">S/ 0.00</strong>
+      </div>
+      <a id="cartSendWaBtn" class="btn-wa-send" href="#" target="_blank" rel="noopener noreferrer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.33.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.52-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.88 9.9Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+        <span>Enviar pedido por WhatsApp</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- DRAWER: FAVORITOS -->
+  <aside id="favDrawer" class="drawer" aria-label="Mis favoritos">
+    <div class="drawer-head">
+      <h3>♥ Mis Favoritos</h3>
+      <button type="button" class="drawer-close" data-close-drawers aria-label="Cerrar favoritos">×</button>
+    </div>
+    <div id="favItemsWrap" class="drawer-body"></div>
+  </aside>
+
+  <!-- DRAWER: MENÚ MÓVIL COMPACTO E INTUITIVO -->
+  <aside id="mobileDrawer" class="drawer is-left" aria-label="Menú principal">
+    <div class="drawer-head" style="padding:0.78rem 0.95rem;">
+      <div style="display:flex;align-items:center;gap:0.5rem;min-width:0;">
+        <img src="fotos/logo-idea-grafica.jpg" alt="" style="width:30px;height:30px;border-radius:7px;border:1.5px solid rgba(255,255,255,0.6);flex-shrink:0;" />
+        <h3 style="font-size:0.8rem;line-height:1.15;">IDEA GRÁFICA PERÚ</h3>
+      </div>
+      <button type="button" class="drawer-close" data-close-drawers aria-label="Cerrar menú" style="width:30px;height:30px;font-size:1.1rem;">×</button>
+    </div>
+    <div class="drawer-body" style="padding:0.8rem 0.85rem;gap:0.48rem;">
+      <button type="button" class="btn-add-cart" data-jump-cat="TODOS" style="min-height:38px;font-size:0.72rem;">🛍️ Ver toda la tienda</button>
+      <div class="mob-menu-section">Categorías</div>
+      <button type="button" class="mob-nav-item" data-jump-cat="Banners y Lonas">
+        <span class="mob-nav-left"><span class="mob-nav-ico">🖼️</span><span>Banners y Lonas</span></span>
+        <span class="mob-nav-right"><span>›</span></span>
+      </button>
+      <button type="button" class="mob-nav-item" data-jump-cat="Viniles Adhesivos">
+        <span class="mob-nav-left"><span class="mob-nav-ico">✨</span><span>Viniles Adhesivos</span></span>
+        <span class="mob-nav-right"><span>›</span></span>
+      </button>
+      <button type="button" class="mob-nav-item" data-jump-cat="Roll Screens y Displays">
+        <span class="mob-nav-left"><span class="mob-nav-ico">🪧</span><span>Roll Screens y Displays</span></span>
+        <span class="mob-nav-right"><span>›</span></span>
+      </button>
+      <button type="button" class="mob-nav-item" data-jump-cat="Rígidos y Señalética">
+        <span class="mob-nav-left"><span class="mob-nav-ico">🛡️</span><span>Rígidos y Señalética</span></span>
+        <span class="mob-nav-right"><span>›</span></span>
+      </button>
+      <button type="button" class="mob-nav-item" data-jump-cat="Imprenta">
+        <span class="mob-nav-left"><span class="mob-nav-ico">🖨️</span><span>Imprenta</span></span>
+        <span class="mob-nav-right"><span>›</span></span>
+      </button>
+      <button type="button" class="mob-nav-item" data-jump-cat="Instalaciones">
+        <span class="mob-nav-left"><span class="mob-nav-ico">🛠️</span><span>Instalaciones</span></span>
+        <span class="mob-nav-right"><span>›</span></span>
+      </button>
+      <div class="mob-menu-section">Ubicación</div>
+      <a href="#contacto" class="mob-nav-item" data-close-drawers>
+        <span class="mob-nav-left"><span class="mob-nav-ico">📍</span><span>Local Galería Wilson</span></span>
+        <span class="mob-nav-right"><span>›</span></span>
+      </a>
+    </div>
+    <div class="mob-menu-foot">
+      <a id="mobileWaBtn" class="btn-wa-direct" href="#" target="_blank" rel="noopener noreferrer" style="min-height:38px;font-size:0.72rem;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.33.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.52-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.88 9.9Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+        <span>Cotizar por WhatsApp</span>
+      </a>
+      <div class="mob-menu-hours">Lun–Vie 9am–7pm · Sáb 9am–2pm</div>
+    </div>
+  </aside>
+
+  <!-- MODAL DE DETALLE DE PRODUCTO Y OPCIONES -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lightbox-box">
+      <div class="lightbox-top">
+        <div>
+          <small id="lbCat" style="font-weight:700;text-transform:uppercase;font-size:0.68rem;opacity:0.9;"></small>
+          <h3 id="lbTitle" style="font-size:0.98rem;font-weight:800;text-transform:uppercase;"></h3>
+        </div>
+        <button id="lbClose" type="button" class="drawer-close" aria-label="Cerrar">×</button>
+      </div>
+      <div class="lightbox-content">
+        <div class="lightbox-img-wrap">
+          <img id="lbImg" src="" alt="" />
+        </div>
+        <div class="lightbox-details">
+          <p id="lbDesc" class="lb-desc"></p>
+          <div class="lb-options-label">Elige la medida / presentación:</div>
+          <div id="lbVariantsList" class="lb-options-list"></div>
+          <div class="lb-summary-bar">
+            <div style="display:flex;align-items:center;gap:0.55rem;">
+              <span style="font-size:0.74rem;font-weight:700;color:var(--muted);">Cantidad:</span>
+              <div class="qty-mini">
+                <button id="lbQtyMinus" type="button" aria-label="Restar">−</button>
+                <span id="lbQtyVal">1</span>
+                <button id="lbQtyPlus" type="button" aria-label="Sumar">+</button>
+              </div>
+            </div>
+            <div style="text-align:right;">
+              <div style="font-size:0.66rem;font-weight:700;color:var(--muted);text-transform:uppercase;">Precio</div>
+              <div id="lbTotal" class="lb-total-price">S/ 0.00</div>
+            </div>
+          </div>
+          <div class="lb-actions">
+            <button id="lbAddBtn" type="button" class="btn-add-cart" style="min-height:42px;">Agregar al carrito</button>
+            <a id="lbWaBtn" class="btn-wa-direct" href="#" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.33.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.52-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.88 9.9Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+              <span>Cotizar por WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const CONFIG = {
+      nombre: "IDEA GRÁFICA PERÚ",
+      whatsapp: "51930547850",
+      direccion: "Av. Inca Garcilaso de la Vega 1282, Stands 100, 115, 206 y 211 — Galería Wilson, Cercado de Lima"
+    };
+
+    const CATEGORIAS = [
+      "TODOS",
+      "Banners y Lonas",
+      "Viniles Adhesivos",
+      "Roll Screens y Displays",
+      "Rígidos y Señalética",
+      "Imprenta",
+      "Instalaciones"
+    ];
+
+    // Todos los costos provienen de Gigantografías 2026 (precio final directo)
+    const PRODUCTOS = [
+      {
+        id: 1,
+        categoria: "Banners y Lonas",
+        titulo: "BANNER BLACKOUT 13 OZ.",
+        badge: "EXTERIOR",
+        promo: false,
+        precioBase: 11.00,
+        unidad: "/ m²",
+        imagen: "fotos/banner-blackout-13oz.jpg",
+        descripcion: "Lona bloqueadora de luz de 13 oz con alma negra (cero trasluz). Impresión HD ideal para exteriores.",
+        variantes: [
+          { label: "Hasta 2 m² (pedido mínimo)", precio: 35.00 },
+          { label: "2 a 10 m² (por m²)", precio: 11.00 },
+          { label: "10 a 25 m² (por m²)", precio: 10.50 },
+          { label: "25 a 50 m² (por m²)", precio: 9.50 },
+          { label: "50 a 100 m² (por m²)", precio: 9.00 },
+          { label: "100+ m² (por m²)", precio: 8.50 }
+        ]
+      },
+      {
+        id: 2,
+        categoria: "Banners y Lonas",
+        titulo: "BANNER GRUESO 12 OZ.",
+        badge: "OFERTA",
+        promo: true,
+        precioBase: 10.00,
+        unidad: "/ m²",
+        imagen: "fotos/gigantografia-banner-12oz.jpg",
+        encuadre: "studio",
+        descripcion: "Lona Banner Mate 12 oz de alta resistencia al viento y sol. Ojalillos S/ 1 c/u, termosellado S/ 2/ml, tubos S/ 4/m.",
+        variantes: [
+          { label: "Hasta 2 m² (pedido mínimo)", precio: 30.00 },
+          { label: "2 a 10 m² (por m²)", precio: 10.00 },
+          { label: "10 a 25 m² (por m²)", precio: 9.50 },
+          { label: "25 a 50 m² (por m²)", precio: 9.00 },
+          { label: "50 a 100 m² (por m²)", precio: 8.50 },
+          { label: "100+ m² (por m²)", precio: 8.00 }
+        ]
+      },
+      {
+        id: 3,
+        categoria: "Banners y Lonas",
+        titulo: "BANNER DELGADO 7 OZ.",
+        badge: "ECONÓMICO",
+        promo: false,
+        precioBase: 9.00,
+        unidad: "/ m²",
+        imagen: "fotos/banner-delgado-7oz.jpg",
+        descripcion: "Lona Frontlit liviana de 7 oz full color. Ideal para promociones, campañas temporales y eventos.",
+        variantes: [
+          { label: "Hasta 2 m² (pedido mínimo)", precio: 25.00 },
+          { label: "2 a 10 m² (por m²)", precio: 9.00 },
+          { label: "10 a 25 m² (por m²)", precio: 8.50 },
+          { label: "25 a 50 m² (por m²)", precio: 7.00 },
+          { label: "50 a 100 m² (por m²)", precio: 6.00 },
+          { label: "100+ m² (por m²)", precio: 5.00 }
+        ]
+      },
+      {
+        id: 4,
+        categoria: "Viniles Adhesivos",
+        titulo: "VINIL ADHESIVO PREMIUM",
+        badge: "+ LAMINADO",
+        promo: true,
+        precioBase: 40.00,
+        unidad: "/ ml",
+        imagen: "fotos/foto-vinil-vitrina.jpg",
+        descripcion: "Vinil Adhesivo Premium + laminado (rollo 1.52 m / 1.48 m imprimible). Se cobra por metro lineal.",
+        variantes: [
+          { label: "1 ml (regular)", precio: 40.00 },
+          { label: "2 a 5 ml (por ml)", precio: 35.00 },
+          { label: "5 a 10 ml (por ml)", precio: 33.00 },
+          { label: "10 a 15 ml (por ml)", precio: 31.00 },
+          { label: "15+ ml (por ml)", precio: 28.00 }
+        ]
+      },
+      {
+        id: 5,
+        categoria: "Viniles Adhesivos",
+        titulo: "VINIL ALTO TRÁNSITO PISOS",
+        badge: "140G PISOS",
+        promo: false,
+        precioBase: 65.00,
+        unidad: "/ ml",
+        imagen: "fotos/vinil-alto-transito.jpg",
+        descripcion: "Vinil para pisos Alto Tránsito 140 g + laminado antideslizante (rollo 1.52 m).",
+        variantes: [
+          { label: "1 ml (regular)", precio: 65.00 },
+          { label: "2 a 5 ml (por ml)", precio: 55.00 },
+          { label: "5 a 10 ml (por ml)", precio: 50.00 },
+          { label: "10 a 15 ml (por ml)", precio: 45.00 },
+          { label: "15+ ml (por ml)", precio: 40.00 }
+        ]
+      },
+      {
+        id: 6,
+        categoria: "Viniles Adhesivos",
+        titulo: "VINIL TRANSPARENTE",
+        badge: "CRISTAL",
+        promo: false,
+        precioBase: 40.00,
+        unidad: "/ ml",
+        imagen: "fotos/vinil-transparente.jpg",
+        descripcion: "Vinil cristal transparente + laminado mate o brillante (rollo 1.52 m) para vidrios y mamparas.",
+        variantes: [
+          { label: "1 ml (regular)", precio: 40.00 },
+          { label: "2 a 5 ml (por ml)", precio: 35.00 },
+          { label: "5 a 10 ml (por ml)", precio: 33.00 },
+          { label: "10 a 15 ml (por ml)", precio: 31.00 },
+          { label: "15+ ml (por ml)", precio: 28.00 }
+        ]
+      },
+      {
+        id: 7,
+        categoria: "Viniles Adhesivos",
+        titulo: "VINIL MICROPERFORADO",
+        badge: "ONE WAY",
+        promo: true,
+        precioBase: 35.00,
+        unidad: "/ ml",
+        imagen: "fotos/vinil-microperforado.jpg",
+        descripcion: "Efecto One Way Vision (rollo 1.52 m): publicidad exterior full color manteniendo visibilidad desde dentro.",
+        variantes: [
+          { label: "1 ml (regular)", precio: 35.00 },
+          { label: "2 a 5 ml (por ml)", precio: 30.00 },
+          { label: "5 a 10 ml (por ml)", precio: 29.00 },
+          { label: "10 a 15 ml (por ml)", precio: 28.00 },
+          { label: "15+ ml (por ml)", precio: 25.00 }
+        ]
+      },
+      {
+        id: 8,
+        categoria: "Viniles Adhesivos",
+        titulo: "VINIL PAVONADO",
+        badge: "OFICINAS",
+        promo: false,
+        precioBase: 45.00,
+        unidad: "/ ml",
+        imagen: "fotos/foto-vinil-pavonado.jpg",
+        descripcion: "Efecto vidrio arenado/esmerilado para privacidad en oficinas, consultorios y mamparas.",
+        variantes: [
+          { label: "1 ml (regular)", precio: 45.00 },
+          { label: "2 a 5 ml (por ml)", precio: 40.00 },
+          { label: "5 a 10 ml (por ml)", precio: 37.00 },
+          { label: "15+ ml (por ml)", precio: 30.00 }
+        ]
+      },
+      {
+        id: 9,
+        categoria: "Viniles Adhesivos",
+        titulo: "VINIL BLACKOUT",
+        badge: "100% OPACO",
+        promo: false,
+        precioBase: 45.00,
+        unidad: "/ ml",
+        imagen: "fotos/v6-vinil-blackout.svg",
+        descripcion: "Vinil adhesivo con reverso negro 100% opaco que cubre gráficas previas sin traslucir.",
+        variantes: [
+          { label: "1 ml (regular)", precio: 45.00 },
+          { label: "2 a 5 ml (por ml)", precio: 40.00 },
+          { label: "15+ ml (por ml)", precio: 30.00 }
+        ]
+      },
+      {
+        id: 23,
+        categoria: "Viniles Adhesivos",
+        titulo: "STICKERS Y ETIQUETAS TROQUELADAS",
+        badge: "DESDE S/ 40",
+        promo: true,
+        precioBase: 40.00,
+        unidad: "/ millar",
+        imagen: "fotos/stickers-troquelados.jpg",
+        encuadre: "studio",
+        descripcion: "Etiquetas en vinil adhesivo troquelado por millar (Estándar o Laminadas) de 3×3 a 10×10 cm.",
+        variantes: [
+          { label: "3×3 cm Estándar (1,000 und)", precio: 40.00 },
+          { label: "3×3 cm Laminado (1,000 und)", precio: 50.00 },
+          { label: "4×4 cm Estándar (1,000 und)", precio: 50.00 },
+          { label: "4×4 cm Laminado (1,000 und)", precio: 60.00 },
+          { label: "5×5 cm Estándar (1,000 und)", precio: 62.00 },
+          { label: "5×5 cm Laminado (1,000 und)", precio: 75.00 },
+          { label: "6×6 cm Estándar (1,000 und)", precio: 77.00 },
+          { label: "6×6 cm Laminado (1,000 und)", precio: 105.00 },
+          { label: "7×7 cm Estándar (1,000 und)", precio: 105.00 },
+          { label: "7×7 cm Laminado (1,000 und)", precio: 135.00 },
+          { label: "8×8 cm Estándar (1,000 und)", precio: 123.00 },
+          { label: "8×8 cm Laminado (1,000 und)", precio: 155.00 },
+          { label: "9×9 cm Estándar (1,000 und)", precio: 157.00 },
+          { label: "9×9 cm Laminado (1,000 und)", precio: 195.00 },
+          { label: "10×10 cm Estándar (1,000 und)", precio: 180.00 },
+          { label: "10×10 cm Laminado (1,000 und)", precio: 225.00 }
+        ]
+      },
+      {
+        id: 10,
+        categoria: "Roll Screens y Displays",
+        titulo: "ROLL SCREEN 2.00 x 1.00 m.",
+        badge: "TOP VENTAS",
+        promo: true,
+        precioBase: 110.00,
+        unidad: "c/u",
+        imagen: "fotos/roll-screen-200x100.jpg",
+        encuadre: "studio",
+        descripcion: "Parante retráctil aluminio/PVC con impresión HD (Banner Mate 12 oz o PET Pro Liso) y maletín incluido.",
+        variantes: [
+          { label: "1.00 × 2.00 m (Banner 12 oz)", precio: 110.00 },
+          { label: "1.00 × 2.00 m (Banner PET Pro)", precio: 140.00 },
+          { label: "0.60 × 1.60 m (Banner 12 oz)", precio: 100.00 },
+          { label: "0.60 × 1.60 m (Banner PET Pro)", precio: 115.00 },
+          { label: "0.80 × 2.00 m (Banner 12 oz)", precio: 105.00 },
+          { label: "0.80 × 2.00 m (Banner PET Pro)", precio: 125.00 },
+          { label: "0.85 × 2.00 m (Banner 12 oz)", precio: 105.00 },
+          { label: "0.85 × 2.00 m (Banner PET Pro)", precio: 130.00 },
+          { label: "Base Ancha 2×1 (Banner 12 oz)", precio: 200.00 },
+          { label: "Base Ancha 2×1 (Banner PET Pro)", precio: 226.00 }
+        ]
+      },
+      {
+        id: 11,
+        categoria: "Roll Screens y Displays",
+        titulo: "X-BANNER 2.00 x 1.00 m.",
+        badge: "PROMO",
+        promo: true,
+        precioBase: 110.00,
+        unidad: "c/u",
+        imagen: "fotos/x-banner-200x100.jpg",
+        encuadre: "studio",
+        descripcion: "Parante araña X-Banner portátil con estructura aluminio/PVC, impresión full color y estuche.",
+        variantes: [
+          { label: "1.00 × 2.00 m (Banner 13 oz)", precio: 110.00 },
+          { label: "1.00 × 2.00 m (Banner PET)", precio: 140.00 },
+          { label: "1.20 × 2.00 m (Banner 12 oz)", precio: 125.00 }
+        ]
+      },
+      {
+        id: 12,
+        categoria: "Roll Screens y Displays",
+        titulo: "ROLL SCREEN 2.00 x 1.20 m.",
+        badge: "CON MALETÍN",
+        promo: false,
+        precioBase: 125.00,
+        unidad: "c/u",
+        imagen: "fotos/foto-roll-screen.jpg",
+        descripcion: "Formato amplio retráctil en aluminio con Banner Mate Premium 12 oz y maletín de transporte.",
+        variantes: [
+          { label: "1.20 × 2.00 m (Banner Mate 12 oz)", precio: 125.00 }
+        ]
+      },
+      {
+        id: 13,
+        categoria: "Roll Screens y Displays",
+        titulo: "ROLL SCREEN 2.00 x 1.50 m.",
+        badge: "DOBLE PARANTE",
+        promo: false,
+        precioBase: 160.00,
+        unidad: "c/u",
+        imagen: "fotos/foto-roll-screen.jpg",
+        descripcion: "Roll Screen de gran formato con Banner Mate Premium 12 oz, doble soporte trasero y maletín.",
+        variantes: [
+          { label: "1.50 × 2.00 m (Banner Mate 12 oz)", precio: 160.00 }
+        ]
+      },
+      {
+        id: 14,
+        categoria: "Roll Screens y Displays",
+        titulo: "ROLL SCREEN 2.00 x 2.40 m.",
+        badge: "EXTRA ANCHO",
+        promo: false,
+        precioBase: 600.00,
+        unidad: "c/u",
+        imagen: "fotos/roll-screen-200x240.jpg",
+        encuadre: "studio",
+        descripcion: "Roll Screen Base Ancha panorámico ideal como fondo de prensa, eventos y ferias.",
+        variantes: [
+          { label: "2.40 × 2.00 m (Banner Mate 12 oz)", precio: 600.00 },
+          { label: "2.40 × 2.00 m (Banner BlockOut)", precio: 600.00 }
+        ]
+      },
+      {
+        id: 15,
+        categoria: "Roll Screens y Displays",
+        titulo: "PARANTE DE FIERRO 2.00 x 1.00 m.",
+        badge: "A MEDIDA",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/parante-fierro-200x100.jpg",
+        encuadre: "studio",
+        descripcion: "Estructura metálica resistente de fierro con base estable para exteriores y veredas.",
+        variantes: [
+          { label: "2.00 × 1.00 m (Cotizar según acabado)", precio: null }
+        ]
+      },
+      {
+        id: 16,
+        categoria: "Roll Screens y Displays",
+        titulo: "MÓDULO PUBLICITARIO",
+        badge: "PROMO",
+        promo: true,
+        precioBase: 240.00,
+        unidad: "c/u",
+        imagen: "fotos/modulo-publicitario.jpg",
+        encuadre: "studio",
+        descripcion: "Counter Stand Promocional desarmable con cenefa superior, vinil adhesivo + laminado mate y maletín.",
+        variantes: [
+          { label: "Counter Stand Completo + Maletín", precio: 240.00 }
+        ]
+      },
+      {
+        id: 17,
+        categoria: "Roll Screens y Displays",
+        titulo: "DISPLAY WALL CURVO",
+        badge: "FERIAS",
+        promo: false,
+        precioBase: 1250.00,
+        unidad: "c/u",
+        imagen: "fotos/display-wall-curvo.jpg",
+        encuadre: "studio",
+        descripcion: "Backing curvo para stand en 3×3 y 4×3 con estructura completa y maletín de transporte.",
+        variantes: [
+          { label: "Curvo 3×3 (3.44 × 2.30 m)", precio: 1250.00 },
+          { label: "Curvo 4×3 (4.14 × 2.30 m)", precio: 1300.00 }
+        ]
+      },
+      {
+        id: 18,
+        categoria: "Roll Screens y Displays",
+        titulo: "DISPLAY WALL PLANO",
+        badge: "A MEDIDA",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/foto-display-wall.jpg",
+        descripcion: "Backing publicitario recto de superficie uniforme, perfecto para photocalls y escenarios.",
+        variantes: [
+          { label: "Medida personalizada (Cotizar)", precio: null }
+        ]
+      },
+      {
+        id: 19,
+        categoria: "Roll Screens y Displays",
+        titulo: "DISPLAY AJUSTABLE",
+        badge: "REGULABLE",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/d10-display-ajustable.svg",
+        descripcion: "Parante telescópico regulable en ancho y alto que se adapta a diferentes tamaños de banner.",
+        variantes: [
+          { label: "Telescópico regulable (Cotizar)", precio: null }
+        ]
+      },
+      {
+        id: 28,
+        categoria: "Rígidos y Señalética",
+        titulo: "SEÑALÉTICA PVC 3 mm Y CELTEX 5 mm",
+        badge: "POR LOTE",
+        promo: true,
+        precioBase: 40.00,
+        unidad: "lote",
+        imagen: "fotos/08-rotulacion-corporativa.svg",
+        descripcion: "Señaléticas de seguridad y señalización comercial en PVC 3 mm o Celtex 5 mm con vinil HD.",
+        variantes: [
+          { label: "20×30 cm · 12 und (PVC 3 mm)", precio: 40.00 },
+          { label: "20×30 cm · 12 und (Celtex 5 mm)", precio: 50.00 },
+          { label: "20×30 cm · 24 und (PVC 3 mm)", precio: 75.00 },
+          { label: "20×30 cm · 24 und (Celtex 5 mm)", precio: 90.00 },
+          { label: "20×30 cm · 48 und (PVC 3 mm)", precio: 130.00 },
+          { label: "20×30 cm · 48 und (Celtex 5 mm)", precio: 160.00 },
+          { label: "30×40 cm · 12 und (PVC 3 mm)", precio: 75.00 },
+          { label: "30×40 cm · 12 und (Celtex 5 mm)", precio: 90.00 },
+          { label: "30×60 cm · 4 und (PVC 3 mm)", precio: 40.00 },
+          { label: "30×60 cm · 4 und (Celtex 5 mm)", precio: 50.00 },
+          { label: "40×60 cm · 4 und (PVC 3 mm)", precio: 45.00 },
+          { label: "40×60 cm · 4 und (Celtex 5 mm)", precio: 55.00 },
+          { label: "60×80 cm · 2 und (PVC 3 mm)", precio: 45.00 },
+          { label: "60×80 cm · 2 und (Celtex 5 mm)", precio: 55.00 },
+          { label: "60×80 cm · 6 und (PVC 3 mm)", precio: 130.00 },
+          { label: "60×80 cm · 6 und (Celtex 5 mm)", precio: 160.00 }
+        ]
+      },
+      {
+        id: 29,
+        categoria: "Rígidos y Señalética",
+        titulo: "FIGURAS EN FOAM Y LETRAS EN MDF",
+        badge: "CORTE CNC",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/12-foam-mdf.svg",
+        descripcion: "Corte y troquelado en Foam 5 mm y MDF para marcos selfie, figuras promocionales y letras corpóreas.",
+        variantes: [
+          { label: "Diseño y medida a pedido (Cotizar)", precio: null }
+        ]
+      },
+      {
+        id: 30,
+        categoria: "Rígidos y Señalética",
+        titulo: "CUADROS CANVAS 380 g CON BASTIDOR",
+        badge: "BASTIDOR 2 CM",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/12-foam-mdf.svg",
+        descripcion: "Fotolienzos en Canvas 100% algodón 380 g tensados sobre bastidor interno de madera de 2 cm.",
+        variantes: [
+          { label: "Medida a elección (Cotizar)", precio: null }
+        ]
+      },
+      {
+        id: 20,
+        categoria: "Imprenta",
+        titulo: "TARJETAS PERSONALES (MILLAR)",
+        badge: "1,000 UND",
+        promo: true,
+        precioBase: 75.00,
+        unidad: "/ millar",
+        imagen: "fotos/tarjetas-personales.jpg",
+        encuadre: "studio",
+        descripcion: "Full color ambas caras (9×5.5 cm) en Couché 350 g. Opción de esquinas redondeadas (+S/ 15).",
+        variantes: [
+          { label: "1,000 und Couché 350 g", precio: 75.00 },
+          { label: "1,000 und + Esquinas redondeadas", precio: 90.00 }
+        ]
+      },
+      {
+        id: 21,
+        categoria: "Imprenta",
+        titulo: "VOLANTES PUBLICITARIOS (MILLAR)",
+        badge: "OFFSET",
+        promo: false,
+        precioBase: 75.00,
+        unidad: "/ millar",
+        imagen: "fotos/volantes-publicitarios.jpg",
+        encuadre: "studio",
+        descripcion: "Volantes full color ambas caras en papel Couché 115 g con nitidez offset.",
+        variantes: [
+          { label: "A6 (10.5×14.8 cm · mín. 4 mill.)", precio: 75.00 },
+          { label: "A5 (14.8×21 cm · 1,000 und)", precio: 110.00 },
+          { label: "1/3 de A4 (9.9×21 cm · 1,000 und)", precio: 110.00 },
+          { label: "A4 (21×29.7 cm · 1,000 und)", precio: 190.00 }
+        ]
+      },
+      {
+        id: 22,
+        categoria: "Imprenta",
+        titulo: "DÍPTICOS Y TRÍPTICOS A4 (MILLAR)",
+        badge: "AMBAS CARAS",
+        promo: false,
+        precioBase: 215.00,
+        unidad: "/ millar",
+        imagen: "fotos/foto-imprenta-offset.jpg",
+        descripcion: "Dípticos y trípticos A4 abierto impresos ambas caras en Couché 115 g calidad offset.",
+        variantes: [
+          { label: "Dípticos A4 abierto (1,000 und)", precio: 215.00 },
+          { label: "Trípticos A4 abierto (1,000 und)", precio: 225.00 }
+        ]
+      },
+      {
+        id: 24,
+        categoria: "Imprenta",
+        titulo: "CALENDARIOS DE PARED FULL COLOR",
+        badge: "PLASTIF. GRATIS",
+        promo: false,
+        precioBase: 340.00,
+        unidad: "/ lote",
+        imagen: "fotos/foto-imprenta-offset.jpg",
+        descripcion: "Calendarios de Pared en Foldcote C-12, C-14 y C-16 con plastificado y perforado gratis.",
+        variantes: [
+          { label: "C-12 · 25×35 cm (500 und)", precio: 340.00 },
+          { label: "C-12 · 25×35 cm (1,000 und)", precio: 415.00 },
+          { label: "C-12 · 50×35 cm (500 und)", precio: 440.00 },
+          { label: "C-12 · 50×35 cm (1,000 und)", precio: 630.00 },
+          { label: "C-12 · 50×70 cm (500 und)", precio: 630.00 },
+          { label: "C-12 · 50×70 cm (1,000 und)", precio: 940.00 },
+          { label: "C-14 · 25×35 cm (500 und)", precio: 380.00 },
+          { label: "C-14 · 25×35 cm (1,000 und)", precio: 480.00 },
+          { label: "C-14 · 50×35 cm (500 und)", precio: 500.00 },
+          { label: "C-14 · 50×35 cm (1,000 und)", precio: 695.00 },
+          { label: "C-14 · 50×70 cm (500 und)", precio: 694.00 },
+          { label: "C-14 · 50×70 cm (1,000 und)", precio: 1000.00 },
+          { label: "C-16 · 25×35 cm (500 und)", precio: 430.00 },
+          { label: "C-16 · 25×35 cm (1,000 und)", precio: 550.00 },
+          { label: "C-16 · 50×35 cm (500 und)", precio: 570.00 },
+          { label: "C-16 · 50×35 cm (1,000 und)", precio: 760.00 },
+          { label: "C-16 · 50×70 cm (500 und)", precio: 760.00 },
+          { label: "C-16 · 50×70 cm (1,000 und)", precio: 1000.00 }
+        ]
+      },
+      {
+        id: 26,
+        categoria: "Imprenta",
+        titulo: "BACKLIT FILM (CAJAS DE LUZ)",
+        badge: "ROLLO 1.52 M",
+        promo: false,
+        precioBase: 65.00,
+        unidad: "/ ml",
+        imagen: "fotos/foto-banner-lona.jpg",
+        descripcion: "Backlit Film translúcido de alta definición para cajas de luz (rollo 1.52 m / 1.48 m imprimible).",
+        variantes: [
+          { label: "Por metro lineal (rollo 1.52 m)", precio: 65.00 }
+        ]
+      },
+      {
+        id: 25,
+        categoria: "Imprenta",
+        titulo: "FOTOCHECKS PVC, CREDENCIALES E IMANTADOS",
+        badge: "CORPORATIVO",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/foto-imprenta-offset.jpg",
+        descripcion: "Fotochecks PVC CR80, credenciales enmicadas, lanyards/yoyos e imantados vehiculares.",
+        variantes: [
+          { label: "Según cantidad y modelo (Cotizar)", precio: null }
+        ]
+      },
+      {
+        id: 27,
+        categoria: "Imprenta",
+        titulo: "TAZAS PUBLICITARIAS 11 OZ AAA",
+        badge: "CON CAJA",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/foto-stickers-tazas.jpg",
+        descripcion: "Tazas blancas sublimadas full color calidad AAA de 11 oz con caja individual incluida.",
+        variantes: [
+          { label: "Mínimo 12 unidades (Cotizar)", precio: null }
+        ]
+      },
+      {
+        id: 31,
+        categoria: "Instalaciones",
+        titulo: "INSTALACIÓN DE VINILES Y VITRINAS",
+        badge: "EN LOCAL",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/foto-vinil-vitrina.jpg",
+        descripcion: "Instalación profesional de vinil adhesivo, pavonado, microperforado y alto tránsito en vitrinas, mamparas, paredes y pisos.",
+        variantes: [
+          { label: "Instalación en Lima Metropolitana (Cotizar)", precio: null }
+        ]
+      },
+      {
+        id: 32,
+        categoria: "Instalaciones",
+        titulo: "INSTALACIÓN DE BANNERS Y LETREROS",
+        badge: "FACHADAS",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/foto-banner-lona.jpg",
+        descripcion: "Montaje y tensado de gigantografías, letreros luminosos, cajas de luz, señalética PVC/Celtex y letras corpóreas.",
+        variantes: [
+          { label: "Evaluación y montaje en obra (Cotizar)", precio: null }
+        ]
+      },
+      {
+        id: 33,
+        categoria: "Instalaciones",
+        titulo: "ROTULACIÓN CORPORATIVA Y VEHICULAR",
+        badge: "A MEDIDA",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/fondo-taller-hero.jpg",
+        descripcion: "Brandeo integral de oficinas, stands, locales comerciales y flotas vehiculares con acabado limpio y duradero.",
+        variantes: [
+          { label: "Proyecto integral personalizado (Cotizar)", precio: null }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // ESTADO GLOBAL
+    // =========================================================================
+    let categoriaActiva = "TODOS";
+    let ordenActivo = "featured";
+    let busquedaActiva = "";
+    let modalidadEntrega = "Recojo en Galería Wilson";
+    let carrito = [];
+    let favoritos = new Set();
+
+    try {
+      const savedCart = JSON.parse(localStorage.getItem("igp_v2_cart") || "[]");
+      if (Array.isArray(savedCart)) carrito = savedCart;
+      const savedFavs = JSON.parse(localStorage.getItem("igp_v2_favs") || "[]");
+      if (Array.isArray(savedFavs)) favoritos = new Set(savedFavs);
+    } catch {}
+
+    function saveState() {
+      try {
+        localStorage.setItem("igp_v2_cart", JSON.stringify(carrito));
+        localStorage.setItem("igp_v2_favs", JSON.stringify([...favoritos]));
+      } catch {}
+    }
+
+    function fmtSoles(n) {
+      if (n === null || n === undefined || Number.isNaN(Number(n))) return "A cotizar";
+      return "S/ " + Number(n).toFixed(2);
+    }
+
+    function waUrl(msg) {
+      return `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
+    }
+
+    function normalizeText(str) {
+      return String(str || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    }
+
+    function escapeHtml(s) {
+      return String(s || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[m]));
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("is-show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("is-show"), 2300);
+    }
+
+    // =========================================================================
+    // TARJETA ESTILO ORGANA (PROMOS Y CATÁLOGO)
+    // =========================================================================
+    function buildProductCardHtml(p, contextPrefix) {
+      const isFav = favoritos.has(p.id);
+      const isStudio = p.encuadre === "studio";
+      const firstVar = p.variantes[0];
+      const hasMulti = p.variantes.length > 1;
+      const selectId = `${contextPrefix}-var-${p.id}`;
+      const priceId = `${contextPrefix}-price-${p.id}`;
+
+      const optionsHtml = p.variantes.map((v, idx) => {
+        const precioTxt = v.precio !== null ? ` — ${fmtSoles(v.precio)}` : "";
+        return `<option value="${idx}">${escapeHtml(v.label)}${precioTxt}</option>`;
+      }).join("");
+
+      return `
+        <article class="product-card" data-pid="${p.id}">
+          <div class="product-media ${isStudio ? "is-studio" : ""}" data-zoom-id="${p.id}" title="Click para ampliar">
+            <span class="badge-red">${escapeHtml(p.badge)}</span>
+            <button type="button" class="fav-btn ${isFav ? "is-fav" : ""}" data-fav-id="${p.id}" aria-label="Guardar en favoritos">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="${isFav ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </button>
+            <img src="${escapeHtml(p.imagen)}" alt="${escapeHtml(p.titulo)}" loading="lazy" />
+          </div>
+          <div class="product-body">
+            <div class="product-brand">${escapeHtml(p.categoria)}</div>
+            <h3 class="product-title">${escapeHtml(p.titulo)}</h3>
+            ${hasMulti ? `
+              <select id="${selectId}" class="variant-select" data-var-select="${p.id}" data-price-target="${priceId}" aria-label="Elegir medida o presentación">
+                ${optionsHtml}
+              </select>
+            ` : `
+              <div style="font-size:0.71rem;color:var(--muted);font-weight:500;">${escapeHtml(firstVar.label)}</div>
+            `}
+            <div class="product-price-row">
+              <span id="${priceId}" class="product-price">${fmtSoles(firstVar.precio)}</span>
+              ${firstVar.precio !== null && p.unidad ? `<span class="product-price-unit">${escapeHtml(p.unidad)}</span>` : ""}
+            </div>
+            <div class="fulfill-chips">
+              <span class="fulfill-chip">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Delivery
+              </span>
+              <span class="fulfill-chip">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                Recojo en tienda
+              </span>
+            </div>
+            <div class="product-cta">
+              <button type="button" class="btn-add-cart" data-add-id="${p.id}" data-select-id="${selectId}">
+                AGREGAR AL CARRITO
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderPromos() {
+      const rail = document.getElementById("promoRail");
+      if (!rail) return;
+      const promos = PRODUCTOS.filter(p => p.promo);
+      rail.innerHTML = promos.map(p => buildProductCardHtml(p, "promo")).join("");
+    }
+
+    function renderStoreTabs() {
+      const wrap = document.getElementById("storeTabs");
+      wrap.innerHTML = CATEGORIAS.map(cat => {
+        const active = cat === categoriaActiva;
+        return `
+          <button type="button" class="store-tab ${active ? "is-active" : ""}" data-tab-cat="${escapeHtml(cat)}">
+            <span>${escapeHtml(cat)}</span>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function getFilteredProducts() {
+      const q = normalizeText(busquedaActiva).trim();
+      let list = PRODUCTOS.filter(p => {
+        if (!q && categoriaActiva !== "TODOS" && p.categoria !== categoriaActiva) return false;
+        if (!q) return true;
+        const haystack = normalizeText(
+          `${p.titulo} ${p.categoria} ${p.badge} ${p.descripcion} ${p.variantes.map(v => v.label).join(" ")}`
+        );
+        return q.split(/\s+/).every(tok => haystack.includes(tok));
+      });
+
+      if (q) {
+        list.sort((a, b) => {
+          const aT = normalizeText(a.titulo).includes(q) ? 1 : 0;
+          const bT = normalizeText(b.titulo).includes(q) ? 1 : 0;
+          return bT - aT;
+        });
+      }
+
+      if (ordenActivo === "price-asc") {
+        list.sort((a, b) => (a.precioBase ?? 999999) - (b.precioBase ?? 999999));
+      } else if (ordenActivo === "price-desc") {
+        list.sort((a, b) => (b.precioBase ?? -1) - (a.precioBase ?? -1));
+      } else if (ordenActivo === "name-asc") {
+        list.sort((a, b) => a.titulo.localeCompare(b.titulo, "es"));
+      }
+      return list;
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById("catalogGrid");
+      const list = getFilteredProducts();
+      const countEl = document.getElementById("resultsCount");
+      const statusBar = document.getElementById("searchStatusBar");
+      const statusText = document.getElementById("searchStatusText");
+
+      countEl.textContent = `${list.length} ${list.length === 1 ? "producto" : "productos"}`;
+
+      if (busquedaActiva.trim()) {
+        statusBar.classList.add("is-visible");
+        statusText.innerHTML = `Resultados para <strong>"${escapeHtml(busquedaActiva.trim())}"</strong>: ${list.length} encontrado(s)`;
+      } else {
+        statusBar.classList.remove("is-visible");
+      }
+
+      if (list.length === 0) {
+        const msg = `Hola ${CONFIG.nombre}, estoy buscando "${busquedaActiva.trim()}" y me gustaría cotizar.`;
+        grid.innerHTML = `
+          <div class="empty-state">
+            <h3>No encontramos "${escapeHtml(busquedaActiva.trim())}" en el catálogo</h3>
+            <p>También fabricamos trabajos personalizados y medidas especiales bajo pedido.</p>
+            <a class="btn-wa-send" style="width:auto;display:inline-flex;padding:0.6rem 1.35rem;" href="${waUrl(msg)}" target="_blank" rel="noopener noreferrer">Cotizar por WhatsApp</a>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = list.map(p => buildProductCardHtml(p, "cat")).join("");
+    }
+
+    // =========================================================================
+    // CARRITO + WHATSAPP
+    // =========================================================================
+    function addToCart(productId, variantIdx = 0, qty = 1) {
+      const p = PRODUCTOS.find(item => item.id === productId);
+      if (!p) return;
+      const v = p.variantes[variantIdx] || p.variantes[0];
+      const key = `${p.id}::${v.label}`;
+      const addQty = Math.max(1, Number(qty) || 1);
+      const existing = carrito.find(item => item.key === key);
+      if (existing) {
+        existing.qty += addQty;
+      } else {
+        carrito.push({
+          key,
+          id: p.id,
+          titulo: p.titulo,
+          imagen: p.imagen,
+          encuadre: p.encuadre || "",
+          variante: v.label,
+          precio: v.precio,
+          qty: addQty
+        });
+      }
+      saveState();
+      renderCartUI();
+      showToast(`✓ Agregado: ${p.titulo}${addQty > 1 ? ` (×${addQty})` : ""}`);
+    }
+
+    function updateCartQty(key, delta) {
+      const idx = carrito.findIndex(item => item.key === key);
+      if (idx === -1) return;
+      carrito[idx].qty += delta;
+      if (carrito[idx].qty <= 0) carrito.splice(idx, 1);
+      saveState();
+      renderCartUI();
+    }
+
+    function removeFromCart(key) {
+      carrito = carrito.filter(item => item.key !== key);
+      saveState();
+      renderCartUI();
+    }
+
+    function buildWhatsAppOrderUrl() {
+      const note = document.getElementById("cartNoteInput").value.trim();
+      if (carrito.length === 0) {
+        return waUrl(`Hola ${CONFIG.nombre}, vi su tienda online y deseo cotizar un trabajo de impresión.`);
+      }
+      let total = 0;
+      let hasQuoteOnly = false;
+      const lines = [
+        `Hola ${CONFIG.nombre} 👋, deseo realizar este pedido / cotización desde su tienda online:`,
+        ""
+      ];
+      carrito.forEach((item, i) => {
+        if (item.precio !== null) {
+          const sub = item.precio * item.qty;
+          total += sub;
+          lines.push(`${i + 1}. *${item.titulo}* (${item.variante}) ×${item.qty} — ${fmtSoles(sub)}`);
+        } else {
+          hasQuoteOnly = true;
+          lines.push(`${i + 1}. *${item.titulo}* (${item.variante}) ×${item.qty} — A cotizar`);
+        }
+      });
+      lines.push("");
+      if (total > 0) lines.push(`*Total estimado:* ${fmtSoles(total)}${hasQuoteOnly ? " (+ ítems a cotizar)" : ""}`);
+      lines.push(`*Entrega:* ${modalidadEntrega}`);
+      if (note) lines.push(`*Nota:* ${note}`);
+      return waUrl(lines.join("\n"));
+    }
+
+    function renderCartUI() {
+      const totalItems = carrito.reduce((acc, it) => acc + it.qty, 0);
+      const totalPrice = carrito.reduce((acc, it) => acc + (it.precio !== null ? it.precio * it.qty : 0), 0);
+      const hasQuoteOnly = carrito.some(it => it.precio === null);
+
+      document.getElementById("cartCountBadge").textContent = String(totalItems);
+      document.getElementById("drawerCartCount").textContent = String(totalItems);
+      document.getElementById("floatingCartLabel").textContent = totalItems > 0
+        ? `Mi Pedido (${totalItems}) · ${fmtSoles(totalPrice)}`
+        : "Mi Pedido (0)";
+      document.getElementById("cartTotalValue").textContent = totalPrice > 0
+        ? `${fmtSoles(totalPrice)}${hasQuoteOnly ? " +" : ""}`
+        : (hasQuoteOnly ? "A cotizar" : "S/ 0.00");
+
+      const wrap = document.getElementById("cartItemsWrap");
+      if (carrito.length === 0) {
+        wrap.innerHTML = `
+          <div style="text-align:center;padding:2.5rem 1rem;color:var(--muted);">
+            <div style="font-size:2.3rem;margin-bottom:0.45rem;">🛒</div>
+            <strong style="display:block;color:var(--ink);margin-bottom:0.3rem;">Tu carrito está vacío</strong>
+            <span style="font-size:0.82rem;">Agrega productos y envíalos en un solo mensaje por WhatsApp.</span>
+          </div>
+        `;
+      } else {
+        wrap.innerHTML = carrito.map(item => `
+          <div class="cart-item">
+            <div class="cart-item-img ${item.encuadre === "studio" ? "is-studio" : ""}">
+              <img src="${escapeHtml(item.imagen)}" alt="${escapeHtml(item.titulo)}" />
+            </div>
+            <div>
+              <div class="cart-item-top">
+                <div class="cart-item-title">${escapeHtml(item.titulo)}</div>
+                <button type="button" class="cart-item-remove" data-remove-key="${escapeHtml(item.key)}" aria-label="Quitar">×</button>
+              </div>
+              <div class="cart-item-var">${escapeHtml(item.variante)}</div>
+              <div class="cart-item-bottom">
+                <div class="qty-mini">
+                  <button type="button" data-qty-key="${escapeHtml(item.key)}" data-qty-delta="-1" aria-label="Restar">−</button>
+                  <span>${item.qty}</span>
+                  <button type="button" data-qty-key="${escapeHtml(item.key)}" data-qty-delta="1" aria-label="Sumar">+</button>
+                </div>
+                <div class="cart-item-price">${item.precio !== null ? fmtSoles(item.precio * item.qty) : "A cotizar"}</div>
+              </div>
+            </div>
+          </div>
+        `).join("");
+      }
+
+      document.getElementById("cartSendWaBtn").href = buildWhatsAppOrderUrl();
+    }
+
+    // =========================================================================
+    // FAVORITOS
+    // =========================================================================
+    function toggleFav(productId) {
+      if (favoritos.has(productId)) {
+        favoritos.delete(productId);
+        showToast("Quitado de favoritos");
+      } else {
+        favoritos.add(productId);
+        showToast("♥ Guardado en favoritos");
+      }
+      saveState();
+      renderFavUI();
+      renderPromos();
+      renderCatalog();
+    }
+
+    function renderFavUI() {
+      document.getElementById("favCountBadge").textContent = String(favoritos.size);
+      const wrap = document.getElementById("favItemsWrap");
+      const favProducts = PRODUCTOS.filter(p => favoritos.has(p.id));
+      if (favProducts.length === 0) {
+        wrap.innerHTML = `
+          <div style="text-align:center;padding:2.5rem 1rem;color:var(--muted);">
+            <div style="font-size:2.2rem;margin-bottom:0.45rem;">♡</div>
+            <strong style="display:block;color:var(--ink);margin-bottom:0.3rem;">Aún no tienes favoritos</strong>
+            <span style="font-size:0.82rem;">Toca el corazón en cualquier producto para guardarlo aquí.</span>
+          </div>
+        `;
+        return;
+      }
+      wrap.innerHTML = favProducts.map(p => `
+        <div class="cart-item">
+          <div class="cart-item-img ${p.encuadre === "studio" ? "is-studio" : ""}">
+            <img src="${escapeHtml(p.imagen)}" alt="${escapeHtml(p.titulo)}" />
+          </div>
+          <div>
+            <div class="cart-item-top">
+              <div class="cart-item-title">${escapeHtml(p.titulo)}</div>
+              <button type="button" class="cart-item-remove" data-fav-id="${p.id}" aria-label="Quitar">×</button>
+            </div>
+            <div class="cart-item-var">${escapeHtml(p.categoria)} · ${fmtSoles(p.variantes[0].precio)}</div>
+            <div style="margin-top:0.45rem;">
+              <button type="button" class="btn-add-cart" style="min-height:32px;font-size:0.68rem;" data-quick-add="${p.id}">Agregar al carrito</button>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    // =========================================================================
+    // DRAWERS & LIGHTBOX
+    // =========================================================================
+    const backdrop = document.getElementById("drawerBackdrop");
+    function closeAllDrawers() {
+      document.querySelectorAll(".drawer").forEach(d => {
+        d.style.transition = "";
+        d.style.transform = "";
+        d.classList.remove("is-open");
+      });
+      backdrop.classList.remove("is-open");
+    }
+    function openDrawer(id) {
+      closeAllDrawers();
+      document.getElementById(id).classList.add("is-open");
+      backdrop.classList.add("is-open");
+    }
+    function bindDrawerSwipe() {
+      document.querySelectorAll(".drawer").forEach(drawer => {
+        const isLeft = drawer.classList.contains("is-left");
+        let startX = 0, startY = 0, dragging = false, aborted = false, lastOffset = 0;
+
+        drawer.addEventListener("touchstart", e => {
+          if (!drawer.classList.contains("is-open") || !e.touches || !e.touches.length) return;
+          startX = e.touches[0].clientX;
+          startY = e.touches[0].clientY;
+          dragging = false;
+          aborted = false;
+          lastOffset = 0;
+        }, { passive: true });
+
+        drawer.addEventListener("touchmove", e => {
+          if (aborted || !drawer.classList.contains("is-open") || !e.touches || !e.touches.length) return;
+          const dx = e.touches[0].clientX - startX;
+          const dy = e.touches[0].clientY - startY;
+          if (!dragging) {
+            if (Math.abs(dy) > Math.abs(dx) && Math.abs(dy) > 10) {
+              aborted = true;
+              return;
+            }
+            const validDir = isLeft ? dx < -10 : dx > 10;
+            if (validDir && Math.abs(dx) > Math.abs(dy)) {
+              dragging = true;
+              drawer.style.transition = "none";
+            }
+          }
+          if (dragging) {
+            lastOffset = isLeft ? Math.min(0, dx) : Math.max(0, dx);
+            drawer.style.transform = `translateX(${lastOffset}px)`;
+          }
+        }, { passive: true });
+
+        const finishSwipe = () => {
+          if (!dragging) return;
+          dragging = false;
+          drawer.style.transition = "";
+          drawer.style.transform = "";
+          if (Math.abs(lastOffset) > 55) {
+            closeAllDrawers();
+          }
+        };
+        drawer.addEventListener("touchend", finishSwipe, { passive: true });
+        drawer.addEventListener("touchcancel", finishSwipe, { passive: true });
+      });
+    }
+
+    let lbProductId = null;
+    let lbVariantIdx = 0;
+    let lbQty = 1;
+
+    function updateLightboxSummary() {
+      const p = PRODUCTOS.find(x => x.id === lbProductId);
+      if (!p) return;
+      const v = p.variantes[lbVariantIdx] || p.variantes[0];
+      document.getElementById("lbQtyVal").textContent = String(lbQty);
+      const totalTxt = v.precio !== null ? fmtSoles(v.precio * lbQty) : "A cotizar";
+      document.getElementById("lbTotal").textContent = totalTxt;
+
+      const waMsg = v.precio !== null
+        ? `Hola ${CONFIG.nombre} 👋, deseo cotizar:\n• *${p.titulo}*\n• Opción: ${v.label}\n• Cantidad: ${lbQty}\n• Total estimado: ${totalTxt}`
+        : `Hola ${CONFIG.nombre} 👋, deseo cotizar:\n• *${p.titulo}*\n• Opción: ${v.label}\n• Cantidad: ${lbQty}`;
+      document.getElementById("lbWaBtn").href = waUrl(waMsg);
+
+      document.querySelectorAll("#lbVariantsList .lb-opt").forEach((btn, idx) => {
+        btn.classList.toggle("is-selected", idx === lbVariantIdx);
+      });
+    }
+
+    function openLightbox(productId, initialVariantIdx = 0) {
+      const p = PRODUCTOS.find(x => x.id === productId);
+      if (!p) return;
+      lbProductId = p.id;
+      lbVariantIdx = Math.min(Math.max(0, Number(initialVariantIdx) || 0), p.variantes.length - 1);
+      lbQty = 1;
+
+      document.getElementById("lbCat").textContent = p.categoria;
+      document.getElementById("lbTitle").textContent = p.titulo;
+      document.getElementById("lbImg").src = p.imagen;
+      document.getElementById("lbImg").alt = p.titulo;
+      document.getElementById("lbDesc").textContent = p.descripcion;
+
+      const listEl = document.getElementById("lbVariantsList");
+      listEl.innerHTML = p.variantes.map((v, idx) => `
+        <button type="button" class="lb-opt ${idx === lbVariantIdx ? "is-selected" : ""}" data-lb-var="${idx}">
+          <span class="lb-opt-left">
+            <span class="lb-opt-dot" aria-hidden="true"></span>
+            <span>${escapeHtml(v.label)}</span>
+          </span>
+          <span class="lb-opt-price">${fmtSoles(v.precio)}</span>
+        </button>
+      `).join("");
+
+      updateLightboxSummary();
+      document.getElementById("lightbox").classList.add("is-open");
+    }
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("is-open");
+    }
+
+    // =========================================================================
+    // HERO SLIDER INFINITO (CON TOQUE EN LA FOTO Y SWIPE EN CELULAR)
+    // =========================================================================
+    let currentSlide = 0;
+    let trackPos = 1;
+    const totalSlides = 5;
+    let slideTimer = null;
+
+    function setTrackPosition(pos, animate) {
+      const track = document.getElementById("heroTrack");
+      if (!track) return;
+      if (!animate) {
+        track.style.transition = "none";
+        track.style.transform = `translateX(-${pos * 100}%)`;
+        void track.offsetWidth;
+        track.style.transition = "";
+      } else {
+        track.style.transform = `translateX(-${pos * 100}%)`;
+      }
+    }
+
+    function updateHeroDots() {
+      document.querySelectorAll("#heroDots .slider-dot").forEach((dot, i) => {
+        dot.classList.toggle("is-active", i === currentSlide);
+      });
+    }
+
+    function snapIfOnClone() {
+      if (trackPos === totalSlides + 1) {
+        trackPos = 1;
+        setTrackPosition(trackPos, false);
+      } else if (trackPos === 0) {
+        trackPos = totalSlides;
+        setTrackPosition(trackPos, false);
+      }
+    }
+
+    function initHeroSlider() {
+      const track = document.getElementById("heroTrack");
+      if (!track || track.dataset.infiniteReady === "1") return;
+      const slides = Array.from(track.children);
+      if (slides.length < 2) return;
+      const firstClone = slides[0].cloneNode(true);
+      const lastClone = slides[slides.length - 1].cloneNode(true);
+      firstClone.setAttribute("aria-hidden", "true");
+      lastClone.setAttribute("aria-hidden", "true");
+      firstClone.dataset.clone = "true";
+      lastClone.dataset.clone = "true";
+      track.insertBefore(lastClone, slides[0]);
+      track.appendChild(firstClone);
+      track.dataset.infiniteReady = "1";
+      trackPos = 1;
+      setTrackPosition(trackPos, false);
+
+      track.addEventListener("transitionend", e => {
+        if (e.target !== track || e.propertyName !== "transform") return;
+        snapIfOnClone();
+      });
+
+      let touchStartX = 0;
+      let touchStartY = 0;
+      let suppressNextClick = false;
+
+      track.addEventListener("touchstart", e => {
+        if (!e.touches || !e.touches.length) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      }, { passive: true });
+
+      track.addEventListener("touchend", e => {
+        if (!e.changedTouches || !e.changedTouches.length) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+          stepSlide(dx < 0 ? 1 : -1);
+          resetSlideTimer();
+          suppressNextClick = true;
+          setTimeout(() => { suppressNextClick = false; }, 350);
+        }
+      }, { passive: true });
+
+      track.addEventListener("click", e => {
+        if (suppressNextClick) {
+          suppressNextClick = false;
+          return;
+        }
+        if (e.target.closest("a, button")) return;
+        if (e.target.closest(".hero-product-frame") || window.innerWidth < 960) {
+          stepSlide(1);
+          resetSlideTimer();
+        }
+      });
+    }
+
+    function stepSlide(delta) {
+      snapIfOnClone();
+      trackPos += delta;
+      currentSlide = (currentSlide + delta + totalSlides) % totalSlides;
+      setTrackPosition(trackPos, true);
+      updateHeroDots();
+    }
+
+    function goToSlide(idx) {
+      snapIfOnClone();
+      currentSlide = ((idx % totalSlides) + totalSlides) % totalSlides;
+      trackPos = currentSlide + 1;
+      setTrackPosition(trackPos, true);
+      updateHeroDots();
+    }
+
+    function resetSlideTimer() {
+      clearInterval(slideTimer);
+      slideTimer = setInterval(() => stepSlide(1), 6500);
+    }
+
+    function startCountdown() {
+      const dEl = document.getElementById("cdDays");
+      if (!dEl) return;
+      const target = new Date();
+      target.setHours(23, 59, 59, 999);
+      target.setDate(target.getDate() + 1);
+      function tick() {
+        const diff = Math.max(0, target.getTime() - Date.now());
+        const d = Math.floor(diff / 86400000);
+        const h = Math.floor((diff % 86400000) / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        const s = Math.floor((diff % 60000) / 1000);
+        dEl.textContent = String(d).padStart(2, "0");
+        document.getElementById("cdHours").textContent = String(h).padStart(2, "0");
+        document.getElementById("cdMins").textContent = String(m).padStart(2, "0");
+        document.getElementById("cdSecs").textContent = String(s).padStart(2, "0");
+      }
+      tick();
+      setInterval(tick, 1000);
+    }
+
+    function selectCategory(cat, shouldScroll = false) {
+      categoriaActiva = cat;
+      busquedaActiva = "";
+      document.getElementById("searchInput").value = "";
+      document.getElementById("searchClearBtn").classList.remove("is-visible");
+
+      document.querySelectorAll("#topCatNav [data-nav-cat]").forEach(btn => {
+        btn.classList.toggle("is-active", btn.dataset.navCat === cat);
+      });
+      renderStoreTabs();
+      renderCatalog();
+      if (shouldScroll) {
+        document.getElementById("tienda").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+
+    // =========================================================================
+    // EVENTOS
+    // =========================================================================
+    document.addEventListener("DOMContentLoaded", () => {
+      const waDirect = waUrl(`Hola ${CONFIG.nombre}, vi su tienda online y deseo cotizar un trabajo de impresión.`);
+      document.getElementById("headerWaLink").href = waDirect;
+      document.getElementById("footerWaBtn").href = waDirect;
+      document.getElementById("mobileWaBtn").href = waDirect;
+
+      renderPromos();
+      renderStoreTabs();
+      renderCatalog();
+      renderCartUI();
+      renderFavUI();
+      startCountdown();
+      initHeroSlider();
+      resetSlideTimer();
+
+      document.getElementById("heroPrev").addEventListener("click", () => { stepSlide(-1); resetSlideTimer(); });
+      document.getElementById("heroNext").addEventListener("click", () => { stepSlide(1); resetSlideTimer(); });
+
+      const catTrack = document.getElementById("catTrack");
+      let catActive = false;
+      let catEndTimer = null;
+      let catAnimId = null;
+      const catTiles = catTrack ? Array.from(catTrack.querySelectorAll(".cat-tile")) : [];
+      const catState = catTiles.map(tile => ({
+        tile,
+        img: tile.querySelector("img"),
+        cur: 0,
+        target: 0
+      }));
+
+      const stepCatAnim = () => {
+        let moving = false;
+        catState.forEach(s => {
+          const diff = s.target - s.cur;
+          if (Math.abs(diff) > 0.002) {
+            s.cur += diff * 0.12;
+            moving = true;
+          } else {
+            s.cur = s.target;
+          }
+          if (s.cur > 0.002) {
+            s.tile.classList.add("is-dragging");
+            const scale = 1 + s.cur * 0.10;
+            const ty = -s.cur * 6;
+            const alpha = (0.10 + s.cur * 0.24).toFixed(3);
+            const blur = (14 + s.cur * 20).toFixed(1);
+            const sy = (4 + s.cur * 14).toFixed(1);
+            s.tile.style.transform = `translate3d(0, ${ty.toFixed(2)}px, 0) scale(${scale.toFixed(4)})`;
+            s.tile.style.boxShadow = `0 ${sy}px ${blur}px rgba(45, 27, 142, ${alpha})`;
+            s.tile.style.zIndex = s.cur > 0.45 ? "4" : (s.cur > 0.15 ? "2" : "");
+            if (s.img) s.img.style.transform = `scale(${(1 + s.cur * 0.055).toFixed(4)})`;
+          } else {
+            s.tile.classList.remove("is-dragging");
+            s.tile.style.transform = "";
+            s.tile.style.boxShadow = "";
+            s.tile.style.zIndex = "";
+            if (s.img) s.img.style.transform = "";
+          }
+        });
+        if (moving) {
+          catAnimId = requestAnimationFrame(stepCatAnim);
+        } else {
+          catAnimId = null;
+        }
+      };
+
+      const ensureCatAnim = () => {
+        if (!catAnimId) catAnimId = requestAnimationFrame(stepCatAnim);
+      };
+
+      const clearCatPop = () => {
+        catState.forEach(s => { s.target = 0; });
+        ensureCatAnim();
+      };
+
+      const updateCatTargetsByCenter = () => {
+        if (!catTrack || !catState.length) return;
+        const trackRect = catTrack.getBoundingClientRect();
+        const centerX = trackRect.left + trackRect.width / 2;
+        const radius = Math.max(trackRect.width * 0.58, 160);
+        catState.forEach(s => {
+          const r = s.tile.getBoundingClientRect();
+          const dist = Math.abs((r.left + r.width / 2) - centerX);
+          const norm = Math.max(0, 1 - dist / radius);
+          s.target = norm * norm * (3 - 2 * norm);
+        });
+        ensureCatAnim();
+      };
+
+      if (catTrack) {
+        catTrack.addEventListener("touchstart", e => {
+          clearTimeout(catEndTimer);
+          catActive = true;
+          const t = e.touches[0];
+          const el = t && document.elementFromPoint(t.clientX, t.clientY)?.closest(".cat-tile");
+          if (el) {
+            catState.forEach(s => { s.target = s.tile === el ? 1 : 0; });
+            ensureCatAnim();
+          } else {
+            updateCatTargetsByCenter();
+          }
+        }, { passive: true });
+        catTrack.addEventListener("touchmove", () => {
+          clearTimeout(catEndTimer);
+          catActive = true;
+          updateCatTargetsByCenter();
+        }, { passive: true });
+        catTrack.addEventListener("scroll", () => {
+          if (!catActive) return;
+          clearTimeout(catEndTimer);
+          updateCatTargetsByCenter();
+          catEndTimer = setTimeout(() => {
+            catActive = false;
+            clearCatPop();
+          }, 380);
+        }, { passive: true });
+        const endCatTouch = () => {
+          clearTimeout(catEndTimer);
+          catEndTimer = setTimeout(() => {
+            catActive = false;
+            clearCatPop();
+          }, 320);
+        };
+        catTrack.addEventListener("touchend", endCatTouch, { passive: true });
+        catTrack.addEventListener("touchcancel", endCatTouch, { passive: true });
+      }
+      const scrollCatTrack = dir => {
+        if (!catTrack) return;
+        clearTimeout(catEndTimer);
+        catActive = true;
+        const tile = catTrack.querySelector(".cat-tile");
+        const step = tile ? tile.getBoundingClientRect().width + 10 : 220;
+        const maxScroll = catTrack.scrollWidth - catTrack.clientWidth;
+        if (dir > 0 && catTrack.scrollLeft >= maxScroll - 8) {
+          catTrack.scrollTo({ left: 0, behavior: "smooth" });
+        } else if (dir < 0 && catTrack.scrollLeft <= 8) {
+          catTrack.scrollTo({ left: maxScroll, behavior: "smooth" });
+        } else {
+          catTrack.scrollBy({ left: dir * step, behavior: "smooth" });
+        }
+        updateCatTargetsByCenter();
+        catEndTimer = setTimeout(() => {
+          catActive = false;
+          clearCatPop();
+        }, 460);
+      };
+      document.getElementById("catPrev")?.addEventListener("click", () => scrollCatTrack(-1));
+      document.getElementById("catNext")?.addEventListener("click", () => scrollCatTrack(1));
+      document.getElementById("heroDots").addEventListener("click", e => {
+        const dot = e.target.closest("[data-slide]");
+        if (dot) { goToSlide(Number(dot.dataset.slide)); resetSlideTimer(); }
+      });
+
+      const searchInput = document.getElementById("searchInput");
+      const clearBtn = document.getElementById("searchClearBtn");
+      searchInput.addEventListener("input", () => {
+        busquedaActiva = searchInput.value;
+        clearBtn.classList.toggle("is-visible", busquedaActiva.trim().length > 0);
+        renderCatalog();
+      });
+      document.getElementById("headerSearchForm").addEventListener("submit", e => {
+        e.preventDefault();
+        busquedaActiva = searchInput.value;
+        renderCatalog();
+        document.getElementById("tienda").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      clearBtn.addEventListener("click", () => {
+        searchInput.value = "";
+        busquedaActiva = "";
+        clearBtn.classList.remove("is-visible");
+        renderCatalog();
+        searchInput.focus();
+      });
+      document.getElementById("clearSearchBannerBtn").addEventListener("click", () => {
+        searchInput.value = "";
+        busquedaActiva = "";
+        clearBtn.classList.remove("is-visible");
+        renderCatalog();
+      });
+
+      document.getElementById("sortSelect").addEventListener("change", e => {
+        ordenActivo = e.target.value;
+        renderCatalog();
+      });
+
+      document.getElementById("openCartBtn").addEventListener("click", () => openDrawer("cartDrawer"));
+      document.getElementById("floatingCartBtn").addEventListener("click", () => openDrawer("cartDrawer"));
+      document.getElementById("sideQuoteBtn").addEventListener("click", () => openDrawer("cartDrawer"));
+      document.getElementById("openFavBtn").addEventListener("click", () => openDrawer("favDrawer"));
+      document.getElementById("mobileMenuBtn").addEventListener("click", () => openDrawer("mobileDrawer"));
+      backdrop.addEventListener("click", closeAllDrawers);
+      bindDrawerSwipe();
+
+      document.getElementById("deliveryOpts").addEventListener("click", e => {
+        const btn = e.target.closest("[data-deliv]");
+        if (!btn) return;
+        modalidadEntrega = btn.dataset.deliv;
+        document.querySelectorAll("#deliveryOpts .delivery-opt").forEach(b => b.classList.toggle("is-active", b === btn));
+        document.getElementById("cartSendWaBtn").href = buildWhatsAppOrderUrl();
+      });
+      document.getElementById("cartNoteInput").addEventListener("input", () => {
+        document.getElementById("cartSendWaBtn").href = buildWhatsAppOrderUrl();
+      });
+
+      document.getElementById("lbClose").addEventListener("click", closeLightbox);
+      document.getElementById("lightbox").addEventListener("click", e => { if (e.target.id === "lightbox") closeLightbox(); });
+      document.getElementById("lbVariantsList").addEventListener("click", e => {
+        const opt = e.target.closest("[data-lb-var]");
+        if (!opt) return;
+        lbVariantIdx = Number(opt.dataset.lbVar);
+        updateLightboxSummary();
+      });
+      document.getElementById("lbQtyMinus").addEventListener("click", () => {
+        if (lbQty > 1) { lbQty -= 1; updateLightboxSummary(); }
+      });
+      document.getElementById("lbQtyPlus").addEventListener("click", () => {
+        lbQty += 1; updateLightboxSummary();
+      });
+      document.getElementById("lbAddBtn").addEventListener("click", () => {
+        if (lbProductId !== null) addToCart(lbProductId, lbVariantIdx, lbQty);
+        closeLightbox();
+      });
+
+      document.addEventListener("change", e => {
+        const sel = e.target.closest("[data-var-select]");
+        if (!sel) return;
+        const pid = Number(sel.dataset.varSelect);
+        const p = PRODUCTOS.find(x => x.id === pid);
+        if (!p) return;
+        const v = p.variantes[Number(sel.value)] || p.variantes[0];
+        const priceEl = document.getElementById(sel.dataset.priceTarget);
+        if (priceEl) priceEl.textContent = fmtSoles(v.precio);
+      });
+
+      document.addEventListener("click", e => {
+        const closeBtn = e.target.closest("[data-close-drawers]");
+        if (closeBtn) { closeAllDrawers(); return; }
+
+        const navBtn = e.target.closest("[data-nav-cat]");
+        if (navBtn) { selectCategory(navBtn.dataset.navCat, true); return; }
+
+        const tabBtn = e.target.closest("[data-tab-cat]");
+        if (tabBtn) { selectCategory(tabBtn.dataset.tabCat, false); return; }
+
+        const jumpBtn = e.target.closest("[data-jump-cat]");
+        if (jumpBtn) { closeAllDrawers(); selectCategory(jumpBtn.dataset.jumpCat, true); return; }
+
+        const favBtn = e.target.closest("[data-fav-id]");
+        if (favBtn) { e.stopPropagation(); toggleFav(Number(favBtn.dataset.favId)); return; }
+
+        const addBtn = e.target.closest("[data-add-id]");
+        if (addBtn) {
+          const pid = Number(addBtn.dataset.addId);
+          const sel = document.getElementById(addBtn.dataset.selectId);
+          const vIdx = sel ? Number(sel.value) : 0;
+          addToCart(pid, vIdx);
+          return;
+        }
+
+        const quickAdd = e.target.closest("[data-quick-add]");
+        if (quickAdd) { addToCart(Number(quickAdd.dataset.quickAdd), 0); return; }
+
+        const qtyBtn = e.target.closest("[data-qty-key]");
+        if (qtyBtn) { updateCartQty(qtyBtn.dataset.qtyKey, Number(qtyBtn.dataset.qtyDelta)); return; }
+
+        const remBtn = e.target.closest("[data-remove-key]");
+        if (remBtn) { removeFromCart(remBtn.dataset.removeKey); return; }
+
+        if (e.target.closest(".variant-select")) return;
+
+        const cardEl = e.target.closest(".product-card[data-pid]");
+        if (cardEl) {
+          const pid = Number(cardEl.dataset.pid);
+          const sel = cardEl.querySelector(".variant-select");
+          const vIdx = sel ? Number(sel.value) : 0;
+          openLightbox(pid, vIdx);
+        }
+      });
+
+      document.addEventListener("keydown", e => {
+        if (e.key === "Escape") { closeAllDrawers(); closeLightbox(); }
+      });
+    });
+  </script>
+</body>
+</html>

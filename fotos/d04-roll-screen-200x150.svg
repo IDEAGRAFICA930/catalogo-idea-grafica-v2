@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bgD4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#09090b"/><stop offset="100%" stop-color="#18181b"/></linearGradient>
+    <linearGradient id="grD4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#064e3b"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bgD4)"/>
+  <ellipse cx="600" cy="735" rx="360" ry="36" fill="#000" fill-opacity="0.7"/>
+  <g transform="translate(365, 78)">
+    <rect x="-8" y="0" width="486" height="16" rx="4" fill="#d4d4d8"/>
+    <rect x="0" y="16" width="470" height="585" fill="url(#grD4)" stroke="#fff" stroke-width="3"/>
+    <rect x="105" y="65" width="260" height="36" rx="18" fill="#bdff06"/>
+    <text x="235" y="90" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="900" fill="#000">DOBLE PARANTE TRASERO</text>
+    <text x="235" y="210" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="900" fill="#fff">ROLL SCREEN</text>
+    <text x="235" y="280" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="900" fill="#bdff06">2.00 × 1.50 m</text>
+    <text x="235" y="365" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#d1fae5">Gran impacto para stands y fondos</text>
+    <text x="235" y="398" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#d1fae5">Estructura reforzada + funda</text>
+    <rect x="-18" y="601" width="506" height="32" rx="9" fill="#a1a1aa" stroke="#e4e4e7" stroke-width="2"/>
+  </g>
+  <rect x="40" y="790" width="1120" height="72" rx="12" fill="#09090b" stroke="#3f3f46" stroke-width="2"/>
+  <circle cx="80" cy="826" r="10" fill="#10b981"/>
+  <text x="108" y="833" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">IMAGEN TEMPORAL · Roll Screen 2.00 x 1.50 m.</text>
+  <text x="1130" y="833" text-anchor="end" font-family="Consolas, monospace" font-size="18" fill="#a1a1aa">1200×900 px · fotos/d04-roll-screen-200x150.svg</text>
+</svg>

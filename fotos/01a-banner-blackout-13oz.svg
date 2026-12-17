@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bgBo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#18181b"/>
+    </linearGradient>
+    <linearGradient id="cardBo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111111"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+    <pattern id="gridBo" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bgBo)"/>
+  <rect width="1200" height="900" fill="url(#gridBo)"/>
+
+  <!-- Layered Banner Blackout Illustration (showing black inner light-blocking layer) -->
+  <g transform="translate(145, 130)">
+    <!-- Back black light-blocking core -->
+    <rect x="28" y="34" width="880" height="430" rx="14" fill="#000000" stroke="#bdff06" stroke-width="4" stroke-dasharray="12 8"/>
+    <!-- Front printed face -->
+    <rect x="0" y="0" width="880" height="430" rx="14" fill="url(#cardBo)" stroke="#ffffff" stroke-width="4"/>
+    <!-- Accent bar -->
+    <rect x="0" y="0" width="880" height="18" rx="4" fill="#bdff06"/>
+    <!-- Metal grommets -->
+    <g fill="#09090b" stroke="#bdff06" stroke-width="3">
+      <circle cx="32" cy="46" r="10"/><circle cx="244" cy="46" r="10"/><circle cx="440" cy="46" r="10"/><circle cx="636" cy="46" r="10"/><circle cx="848" cy="46" r="10"/>
+      <circle cx="32" cy="396" r="10"/><circle cx="244" cy="396" r="10"/><circle cx="440" cy="396" r="10"/><circle cx="636" cy="396" r="10"/><circle cx="848" cy="396" r="10"/>
+    </g>
+    <!-- Typography -->
+    <rect x="300" y="76" width="280" height="40" rx="20" fill="#bdff06"/>
+    <text x="440" y="103" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="900" fill="#000000">BLOQUEA 100% LA LUZ</text>
+    <text x="440" y="205" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="900" fill="#ffffff" letter-spacing="2">BANNER BLACKOUT</text>
+    <text x="440" y="280" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="900" fill="#bdff06">13 OZ.</text>
+    <text x="440" y="346" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" fill="#d4d4d8">Fondo negro anti-trasluz · Alta resistencia exterior</text>
+  </g>
+
+  <!-- Callout badge -->
+  <rect x="315" y="645" width="570" height="58" rx="29" fill="#000000" stroke="#bdff06" stroke-width="2"/>
+  <text x="600" y="681" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#f4f4f5">Ideal para paneles, colgantes y fachadas con luz posterior</text>
+
+  <!-- Metadata footer -->
+  <rect x="40" y="790" width="1120" height="72" rx="12" fill="#09090b" fill-opacity="0.95" stroke="#3f3f46" stroke-width="2"/>
+  <circle cx="80" cy="826" r="10" fill="#bdff06"/>
+  <text x="108" y="833" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">IMAGEN TEMPORAL · Banner Blackout 13oz</text>
+  <text x="1130" y="833" text-anchor="end" font-family="Consolas, monospace" font-size="18" fill="#a1a1aa">1200×900 px (4:3) · fotos/01a-banner-blackout-13oz.svg</text>
+</svg>

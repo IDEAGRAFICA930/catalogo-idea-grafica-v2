@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bgAT" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <pattern id="tileFloor" width="90" height="90" patternUnits="userSpaceOnUse">
+      <rect width="90" height="90" fill="none" stroke="#3f3f46" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bgAT)"/>
+  <rect x="90" y="95" width="1020" height="620" rx="20" fill="#27272a"/>
+  <rect x="90" y="95" width="1020" height="620" rx="20" fill="url(#tileFloor)"/>
+
+  <!-- Floor Graphic Decal with Anti-Slip Shield -->
+  <g transform="translate(600, 405)">
+    <circle cx="0" cy="0" r="255" fill="#000000" stroke="#bdff06" stroke-width="14"/>
+    <circle cx="0" cy="0" r="228" fill="#111111" stroke="#facc15" stroke-width="4" stroke-dasharray="14 10"/>
+    <text x="0" y="-92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="900" fill="#bdff06" letter-spacing="2">LAMINADO ANTIDESLIZANTE</text>
+    <text x="0" y="-12" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="900" fill="#ffffff">VINIL ALTO</text>
+    <text x="0" y="56" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="900" fill="#facc15">TRÁNSITO</text>
+    <rect x="-150" y="92" width="300" height="44" rx="22" fill="#bdff06"/>
+    <text x="0" y="121" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="900" fill="#000000">IDEAL PARA PISOS Y LOCALES</text>
+  </g>
+
+  <rect x="40" y="790" width="1120" height="72" rx="12" fill="#09090b" stroke="#3f3f46" stroke-width="2"/>
+  <circle cx="80" cy="826" r="10" fill="#facc15"/>
+  <text x="108" y="833" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">IMAGEN TEMPORAL · Vinil Alto Tránsito</text>
+  <text x="1130" y="833" text-anchor="end" font-family="Consolas, monospace" font-size="18" fill="#a1a1aa">1200×900 px (4:3) · fotos/v2-vinil-alto-transito.svg</text>
+</svg>

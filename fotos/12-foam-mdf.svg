@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg12m" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="mdfGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg12m)"/>
+
+  <!-- 3 Material Boards Showcase: Celtex, Foam, MDF -->
+  <g transform="translate(100, 145)">
+    <!-- Celtex PVC board -->
+    <rect x="10" y="14" width="305" height="475" rx="16" fill="#000000" fill-opacity="0.5"/>
+    <rect width="305" height="475" rx="16" fill="#f8fafc" stroke="#94a3b8" stroke-width="4"/>
+    <rect x="28" y="34" width="130" height="34" rx="17" fill="#09090b"/>
+    <text x="93" y="57" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#bdff06">PVC RÍGIDO</text>
+    <text x="152" y="165" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="900" fill="#09090b">CELTEX</text>
+    <text x="152" y="215" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#475569">3 mm · 5 mm · 10 mm</text>
+    <text x="152" y="295" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#334155">Letreros planos,</text>
+    <text x="152" y="325" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#334155">señalética y parantes</text>
+    <text x="152" y="355" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#334155">troquelados en CNC</text>
+
+    <!-- Foam board -->
+    <g transform="translate(345, 0)">
+      <rect x="10" y="14" width="305" height="475" rx="16" fill="#000000" fill-opacity="0.5"/>
+      <rect width="305" height="475" rx="16" fill="#0284c7" stroke="#bae6fd" stroke-width="4"/>
+      <rect x="28" y="34" width="145" height="34" rx="17" fill="#bdff06"/>
+      <text x="100" y="57" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="900" fill="#000000">ULTRALIVIANO</text>
+      <text x="152" y="165" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="50" font-weight="900" fill="#ffffff">FOAM</text>
+      <text x="152" y="215" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#e0f2fe">5 mm · Con vinil HD</text>
+      <text x="152" y="295" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#f0f9ff">Cuadros decorativos,</text>
+      <text x="152" y="325" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#f0f9ff">marcos selfie y</text>
+      <text x="152" y="355" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#f0f9ff">figuras para eventos</text>
+    </g>
+
+    <!-- MDF cut board -->
+    <g transform="translate(690, 0)">
+      <rect x="10" y="14" width="305" height="475" rx="16" fill="#000000" fill-opacity="0.5"/>
+      <rect width="305" height="475" rx="16" fill="url(#mdfGrad)" stroke="#fde68a" stroke-width="4"/>
+      <rect x="28" y="34" width="150" height="34" rx="17" fill="#09090b"/>
+      <text x="103" y="57" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#fde68a">CORTE LÁSER / CNC</text>
+      <text x="152" y="165" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="900" fill="#ffffff">MDF</text>
+      <text x="152" y="215" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#fef3c7">3 mm · 5.5 mm · 9 mm</text>
+      <text x="152" y="295" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#fffbeb">Letras corpóreas,</text>
+      <text x="152" y="325" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#fffbeb">exhibidores, toppers</text>
+      <text x="152" y="355" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#fffbeb">y cuadros laminados</text>
+    </g>
+  </g>
+
+  <rect x="40" y="790" width="1120" height="72" rx="12" fill="#09090b" stroke="#3f3f46" stroke-width="2"/>
+  <circle cx="80" cy="826" r="10" fill="#d97706"/>
+  <text x="108" y="833" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">IMAGEN TEMPORAL · Celtex, Foam y MDF con Vinil o Corte</text>
+  <text x="1130" y="833" text-anchor="end" font-family="Consolas, monospace" font-size="18" fill="#a1a1aa">1200×900 px (4:3) · fotos/12-foam-mdf.svg</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bgD6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#09090b"/><stop offset="100%" stop-color="#18181b"/></linearGradient>
+    <linearGradient id="grD6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#27272a"/><stop offset="100%" stop-color="#09090b"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bgD6)"/>
+  <ellipse cx="600" cy="735" rx="280" ry="32" fill="#000" fill-opacity="0.7"/>
+  <!-- Heavy iron vertical frame & base -->
+  <g transform="translate(430, 82)">
+    <rect x="-12" y="-6" width="364" height="585" rx="4" fill="none" stroke="#71717a" stroke-width="12"/>
+    <rect x="0" y="6" width="340" height="560" fill="url(#grD6)" stroke="#bdff06" stroke-width="3"/>
+    <rect x="35" y="64" width="270" height="36" rx="18" fill="#bdff06"/>
+    <text x="170" y="89" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="900" fill="#000">ESTRUCTURA METÁLICA</text>
+    <text x="170" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="900" fill="#fff">PARANTE DE</text>
+    <text x="170" y="255" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="900" fill="#fff">FIERRO</text>
+    <text x="170" y="320" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="900" fill="#bdff06">2.00 × 1.00 m</text>
+    <text x="170" y="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#d4d4d8">Alta estabilidad para</text>
+    <text x="170" y="432" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#d4d4d8">exteriores, veredas y locales</text>
+    <!-- Iron base feet -->
+    <rect x="-32" y="595" width="404" height="22" rx="4" fill="#52525b" stroke="#a1a1aa" stroke-width="2"/>
+    <rect x="155" y="575" width="30" height="26" fill="#52525b"/>
+  </g>
+  <rect x="40" y="790" width="1120" height="72" rx="12" fill="#09090b" stroke="#3f3f46" stroke-width="2"/>
+  <circle cx="80" cy="826" r="10" fill="#a1a1aa"/>
+  <text x="108" y="833" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">IMAGEN TEMPORAL · Parante de Fierro 2.00 x 1.00 m.</text>
+  <text x="1130" y="833" text-anchor="end" font-family="Consolas, monospace" font-size="18" fill="#a1a1aa">1200×900 px · fotos/d06-parante-fierro-200x100.svg</text>
+</svg>
