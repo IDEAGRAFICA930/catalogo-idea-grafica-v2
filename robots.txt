@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /buscar
+Disallow: /buscar/
+Disallow: /*?q=
+
+Sitemap: https://ideagrafica930.github.io/catalogo-idea-grafica-v2/sitemap.xml

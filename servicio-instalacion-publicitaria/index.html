@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicio de Instalación Publicitaria en Lima | Viniles, Banners y Letreros — IDEA GRÁFICA PERÚ</title>
+  <link rel="icon" type="image/jpeg" href="../fotos/logo-idea-grafica.jpg" />
+  <meta name="description" content="Instalación profesional de viniles adhesivos en vitrinas y mamparas, tensado de banners y gigantografías en fachadas, letreros luminosos y rotulación corporativa y vehicular en Lima." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --green: #2D1B8E;
+      --green-mid: #3A23AD;
+      --green-dark: #1E1168;
+      --green-soft: #EDE5FF;
+      --white: #FFFFFF;
+      --bg-pastel: #FAF8FF;
+      --card-pastel: #D7C6F2;
+      --card-pastel-border: #C5B0EC;
+      --surface: #F4EEFF;
+      --border: #E5DBFA;
+      --ink: #1B1045;
+      --ink-soft: #433478;
+      --muted: #5C4E8A;
+      --wa-green: #17B552;
+      --wa-green-dark: #129443;
+      --shadow-card: 0 4px 14px rgba(45, 27, 142, 0.08);
+      --shadow-hover: 0 10px 26px rgba(45, 27, 142, 0.14);
+      --font: 'Montserrat', Arial, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body { font-family: var(--font); background: var(--bg-pastel); color: var(--ink); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding-inline: 1rem; }
+    .top-bar { background: var(--green); color: var(--white); font-size: 0.72rem; font-weight: 500; text-align: center; padding: 0.48rem 0.75rem; }
+    .top-bar strong { font-weight: 700; }
+    .site-header { position: sticky; top: 0; z-index: 60; background: var(--white); box-shadow: 0 2px 10px rgba(45, 27, 142, 0.06); }
+    .header-main { padding: 0.65rem 0; }
+    .header-row { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+    .brand { display: inline-flex; align-items: center; gap: 0.55rem; min-width: 0; }
+    .brand-logo { width: 40px; height: 40px; border-radius: 10px; overflow: hidden; flex-shrink: 0; border: 1.5px solid var(--green); background: #16002b; }
+    .brand-logo img { width: 100%; height: 100%; object-fit: cover; }
+    .brand-copy { display: flex; flex-direction: column; line-height: 1.1; }
+    .brand-name { font-size: 0.95rem; font-weight: 900; color: var(--green-mid); letter-spacing: -0.025em; white-space: nowrap; }
+    .brand-tag { font-size: 0.62rem; font-weight: 600; color: var(--green-dark); }
+    .header-actions { display: inline-flex; align-items: center; gap: 0.4rem; }
+    .nav-pill-back { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.48rem 0.85rem; border-radius: 8px; background: var(--green-soft); color: var(--green); font-size: 0.74rem; font-weight: 800; white-space: nowrap; }
+    .nav-pill-back:hover { background: var(--green); color: var(--white); }
+    .cat-nav-bar { background: var(--white); border-top: 1px solid #f0eaff; border-bottom: 1px solid #ece4fc; }
+    .cat-nav-inner { display: flex; align-items: center; gap: 0.25rem; overflow-x: auto; scrollbar-width: none; padding: 0.42rem 0; }
+    .cat-nav-inner::-webkit-scrollbar { display: none; }
+    .cat-nav-btn { flex-shrink: 0; color: var(--ink); font-size: 0.76rem; font-weight: 700; padding: 0.44rem 0.78rem; border-radius: 8px; white-space: nowrap; }
+    .cat-nav-btn:hover, .cat-nav-btn.is-active { color: var(--green); background: #EAE1FA; }
+    .landing-hero { padding: 1.4rem 0 1rem; }
+    .hero-card { background: linear-gradient(125deg, #2D1B8E 0%, #4424A6 62%, #6B28B5 100%); color: var(--white); border-radius: 16px; padding: 1.35rem 1.2rem; box-shadow: var(--shadow-hover); display: grid; grid-template-columns: 1fr; gap: 1.2rem; align-items: center; }
+    .hero-kicker { display: inline-block; padding: 0.26rem 0.72rem; border-radius: 999px; background: rgba(255,255,255,0.16); font-size: 0.68rem; font-weight: 800; text-transform: uppercase; margin-bottom: 0.65rem; }
+    .hero-card h1 { font-size: clamp(1.35rem, 4.6vw, 2.1rem); font-weight: 900; line-height: 1.12; margin-bottom: 0.65rem; }
+    .hero-lead { font-size: 0.86rem; color: rgba(255,255,255,0.92); max-width: 58ch; margin-bottom: 1rem; }
+    .hero-visual { border-radius: 12px; overflow: hidden; border: 2px solid rgba(255,255,255,0.28); max-width: 300px; width: 100%; margin: 0 auto; aspect-ratio: 1 / 1; }
+    .hero-visual img { width: 100%; height: 100%; object-fit: cover; }
+    .btn-primary-light { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 42px; padding: 0.6rem 1.1rem; border-radius: 10px; background: var(--white); color: var(--green); font-size: 0.78rem; font-weight: 800; }
+    .products-section { padding: 1.4rem 0 2.6rem; }
+    .products-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+    .cat-product-card { background: var(--card-pastel); border: 1px solid var(--card-pastel-border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow-card); }
+    .cat-product-media { position: relative; aspect-ratio: 1 / 1; padding: 0.65rem 0.65rem 0.25rem; }
+    .cat-product-media img { width: 100%; height: 100%; object-fit: cover; border-radius: 10px; }
+    .cat-badge { position: absolute; top: 1rem; left: 1rem; z-index: 2; padding: 0.24rem 0.62rem; border-radius: 999px; background: var(--white); color: var(--green); font-size: 0.64rem; font-weight: 800; text-transform: uppercase; box-shadow: 0 3px 10px rgba(27,16,69,0.14); }
+    .cat-product-body { padding: 0.75rem 0.85rem 0.95rem; display: flex; flex-direction: column; gap: 0.5rem; flex: 1; }
+    .cat-product-body h2 { font-size: 0.92rem; font-weight: 900; color: var(--ink); line-height: 1.25; }
+    .cat-product-desc { font-size: 0.76rem; color: var(--ink-soft); line-height: 1.45; }
+    .cat-product-price { display: flex; align-items: baseline; gap: 0.3rem; }
+    .cat-product-price strong { font-size: 1.25rem; font-weight: 900; color: var(--green); }
+    .cat-product-price .unit { font-size: 0.74rem; font-weight: 700; color: var(--muted); }
+    .var-single { font-size: 0.74rem; color: var(--muted); font-weight: 600; }
+    .var-list { list-style: none; display: flex; flex-direction: column; gap: 0.24rem; background: rgba(255,255,255,0.72); border-radius: 8px; padding: 0.5rem 0.6rem; font-size: 0.72rem; max-height: 155px; overflow-y: auto; }
+    .var-list li { display: flex; justify-content: space-between; gap: 0.4rem; color: var(--ink-soft); }
+    .var-list strong { color: var(--green); white-space: nowrap; }
+    .btn-wa-card { margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: 42px; padding: 0.55rem 0.9rem; border-radius: 8px; background: var(--green); color: var(--white); font-size: 0.76rem; font-weight: 800; text-transform: uppercase; }
+    .btn-wa-card:hover { background: var(--green-dark); }
+    .site-footer { background: var(--green); color: var(--white); margin-top: 1rem; }
+    .footer-main { padding: 2rem 0 1.4rem; }
+    .footer-grid { display: grid; grid-template-columns: 1fr; gap: 1.3rem; }
+    .footer-col h3 { font-size: 0.82rem; font-weight: 800; text-transform: uppercase; margin-bottom: 0.5rem; color: #E2D6FF; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.34rem; font-size: 0.78rem; color: rgba(255,255,255,0.9); }
+    .footer-col a:hover { text-decoration: underline; }
+    .footer-bottom { background: var(--green-dark); padding: 0.82rem 0; text-align: center; font-size: 0.72rem; color: rgba(255,255,255,0.82); }
+    @media (min-width: 640px) {
+      .container { padding-inline: 1.5rem; }
+      .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .footer-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (min-width: 900px) {
+      .hero-card { grid-template-columns: 1.35fr 0.85fr; padding: 1.9rem 2.1rem; }
+      .products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <strong>Envíos a todo el Perú</strong> · Entregas en <strong>24h en Lima</strong> · Galería Wilson, Stands 100, 115 y 206
+  </div>
+  <header class="site-header">
+    <div class="header-main">
+      <div class="container header-row">
+        <a href="../" class="brand" aria-label="Inicio IDEA GRÁFICA PERÚ">
+          <span class="brand-logo"><img src="../fotos/logo-idea-grafica.jpg" alt="Logo IDEA GRÁFICA PERÚ" /></span>
+          <span class="brand-copy">
+            <span class="brand-name">IDEA GRÁFICA PERÚ</span>
+            <span class="brand-tag">Gigantografías e Imprenta</span>
+          </span>
+        </a>
+        <div class="header-actions">
+          <a href="../" class="nav-pill-back">← Catálogo completo</a>
+        </div>
+      </div>
+    </div>
+    <nav class="cat-nav-bar" aria-label="Categorías de productos">
+      <div class="container cat-nav-inner">
+        <a href="../" class="cat-nav-btn">Inicio</a>
+        <a href="../gigantografias-lima/" class="cat-nav-btn">Banners y Lonas</a>
+        <a href="../viniles-adhesivos-stickers/" class="cat-nav-btn">Viniles Adhesivos</a>
+        <a href="../displays-estructuras-publicitarias/" class="cat-nav-btn">Displays</a>
+        <a href="../letreros-pvc-foam-acrilico/" class="cat-nav-btn">Rígidos y Señalética</a>
+        <a href="../imprenta-tarjetas-volantes/" class="cat-nav-btn">Imprenta</a>
+        <a href="../servicio-instalacion-publicitaria/" class="cat-nav-btn is-active">Instalaciones</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="landing-hero">
+      <div class="container">
+        <div class="hero-card">
+          <div>
+            <span class="hero-kicker">Instalaciones · Galería Wilson, Lima</span>
+            <h1>Servicio de Instalación Publicitaria en Lima</h1>
+            <p class="hero-lead">Equipo técnico especializado para la instalación de viniles en vitrinas y oficinas, montaje de gigantografías y letreros en fachadas, y brandeo integral de locales y flotas.</p>
+            <a class="btn-primary-light" href="https://wa.me/51930547850?text=Hola%20IDEA%20GR%C3%81FICA%20PER%C3%9A%2C%20quiero%20cotizar%20productos%20de%20Instalaciones." target="_blank" rel="noopener noreferrer">Cotizar por WhatsApp →</a>
+          </div>
+          <div class="hero-visual">
+            <img src="../fotos/instalaciones-mural.jpg" alt="Servicio de instalación de viniles adhesivos, banners y rotulación corporativa en Lima" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section" aria-label="Productos de Instalaciones">
+      <div class="container">
+        <div class="products-grid">
+          <article class="cat-product-card">
+            <div class="cat-product-media">
+              <span class="cat-badge">EN LOCAL</span>
+              <img src="../fotos/foto-vinil-vitrina.jpg" alt="INSTALACIÓN DE VINILES Y VITRINAS" loading="lazy" />
+            </div>
+            <div class="cat-product-body">
+              <h2>INSTALACIÓN DE VINILES Y VITRINAS</h2>
+              <p class="cat-product-desc">Instalación profesional de vinil adhesivo, pavonado, microperforado y alto tránsito en vitrinas, mamparas, paredes y pisos.</p>
+              <div class="cat-product-price"><strong>A cotizar</strong> </div>
+              <p class="var-single">Instalación en Lima Metropolitana (Cotizar)</p>
+              <a class="btn-wa-card" href="https://wa.me/51930547850?text=Hola%20IDEA%20GR%C3%81FICA%20PER%C3%9A%2C%20deseo%20cotizar%20INSTALACI%C3%93N%20DE%20VINILES%20Y%20VITRINAS%20(Instalaci%C3%B3n%20en%20Lima%20Metropolitana%20(Cotizar))%20desde%20su%20p%C3%A1gina%20de%20Instalaciones." target="_blank" rel="noopener noreferrer">Cotizar por WhatsApp</a>
+            </div>
+          </article>
+          <article class="cat-product-card">
+            <div class="cat-product-media">
+              <span class="cat-badge">FACHADAS</span>
+              <img src="../fotos/foto-banner-lona.jpg" alt="INSTALACIÓN DE BANNERS Y LETREROS" loading="lazy" />
+            </div>
+            <div class="cat-product-body">
+              <h2>INSTALACIÓN DE BANNERS Y LETREROS</h2>
+              <p class="cat-product-desc">Montaje y tensado de gigantografías, letreros luminosos, cajas de luz, señalética PVC/Celtex y letras corpóreas.</p>
+              <div class="cat-product-price"><strong>A cotizar</strong> </div>
+              <p class="var-single">Evaluación y montaje en obra (Cotizar)</p>
+              <a class="btn-wa-card" href="https://wa.me/51930547850?text=Hola%20IDEA%20GR%C3%81FICA%20PER%C3%9A%2C%20deseo%20cotizar%20INSTALACI%C3%93N%20DE%20BANNERS%20Y%20LETREROS%20(Evaluaci%C3%B3n%20y%20montaje%20en%20obra%20(Cotizar))%20desde%20su%20p%C3%A1gina%20de%20Instalaciones." target="_blank" rel="noopener noreferrer">Cotizar por WhatsApp</a>
+            </div>
+          </article>
+          <article class="cat-product-card">
+            <div class="cat-product-media">
+              <span class="cat-badge">A MEDIDA</span>
+              <img src="../fotos/fondo-taller-hero.jpg" alt="ROTULACIÓN CORPORATIVA Y VEHICULAR" loading="lazy" />
+            </div>
+            <div class="cat-product-body">
+              <h2>ROTULACIÓN CORPORATIVA Y VEHICULAR</h2>
+              <p class="cat-product-desc">Brandeo integral de oficinas, stands, locales comerciales y flotas vehiculares con acabado limpio y duradero.</p>
+              <div class="cat-product-price"><strong>A cotizar</strong> </div>
+              <p class="var-single">Proyecto integral personalizado (Cotizar)</p>
+              <a class="btn-wa-card" href="https://wa.me/51930547850?text=Hola%20IDEA%20GR%C3%81FICA%20PER%C3%9A%2C%20deseo%20cotizar%20ROTULACI%C3%93N%20CORPORATIVA%20Y%20VEHICULAR%20(Proyecto%20integral%20personalizado%20(Cotizar))%20desde%20su%20p%C3%A1gina%20de%20Instalaciones." target="_blank" rel="noopener noreferrer">Cotizar por WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3>IDEA GRÁFICA PERÚ</h3>
+          <ul>
+            <li>Av. Inca Garcilaso de la Vega 1282, Galería Wilson, Stands 100, 115 y 206, Cercado de Lima</li>
+            <li>Lun a Vie: 9:00 a.m. – 7:00 p.m. · Sáb: 9:00 a.m. – 2:00 p.m.</li>
+            <li><a href="https://wa.me/51930547850" target="_blank" rel="noopener noreferrer"><strong>WhatsApp: +51 930 547 850</strong></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Categorías</h3>
+          <ul>
+            <li><a href="../gigantografias-lima/">Gigantografías y Banners</a></li>
+            <li><a href="../viniles-adhesivos-stickers/">Viniles Adhesivos y Stickers</a></li>
+            <li><a href="../displays-estructuras-publicitarias/">Displays y Estructuras</a></li>
+            <li><a href="../letreros-pvc-foam-acrilico/">Letreros PVC, Foam y Acrílico</a></li>
+            <li><a href="../imprenta-tarjetas-volantes/">Imprenta, Tarjetas y Volantes</a></li>
+            <li><a href="../servicio-instalacion-publicitaria/">Servicio de Instalación</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Tienda</h3>
+          <ul>
+            <li><a href="../">Volver a la tienda principal</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Av.+Inca+Garcilaso+de+la+Vega+1282+Galeria+Wilson+Cercado+de+Lima" target="_blank" rel="noopener noreferrer">Ver en Google Maps →</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">IDEA GRÁFICA PERÚ 2026 | Todos los derechos reservados</div>
+    </div>
+  </footer>
+</body>
+</html>
