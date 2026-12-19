@@ -1278,7 +1278,8 @@
     }
     .video-card video {
       width: 100%;
-      aspect-ratio: 16 / 9;
+      aspect-ratio: 9 / 16;
+      max-height: 82svh;
       object-fit: cover;
       background: #111;
     }
@@ -2220,7 +2221,8 @@
       .cat-tile { flex: 0 0 calc((100% - 1.2rem) / 3.15); }
       .catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.95rem; }
       .split-banners { grid-template-columns: repeat(2, 1fr); }
-      .videos-showcase { grid-template-columns: repeat(2, 1fr); }
+      .videos-showcase { grid-template-columns: repeat(2, minmax(0, 340px)); justify-content: center; }
+      .video-card video { max-height: 580px; }
       .benefits-grid { grid-template-columns: repeat(4, 1fr); }
       .materials-grid { grid-template-columns: repeat(3, 1fr); }
       .footer-grid { grid-template-columns: repeat(2, 1fr); }
