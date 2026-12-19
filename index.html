@@ -782,6 +782,58 @@
     }
     .product-card:hover .product-media img { transform: scale(1.03); }
 
+    /* Galería multi-foto en tarjeta de producto */
+    .card-gal-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--green);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(27, 16, 69, 0.22);
+      transition: background-color 0.15s ease, transform 0.15s ease, color 0.15s ease;
+    }
+    .card-gal-btn:hover { background: var(--green); color: var(--white); transform: translateY(-50%) scale(1.06); }
+    .card-gal-btn.prev { left: 0.85rem; }
+    .card-gal-btn.next { right: 0.85rem; }
+    .card-gal-dots {
+      position: absolute;
+      left: 50%;
+      bottom: 0.62rem;
+      transform: translateX(-50%);
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.32rem;
+      padding: 0.24rem 0.48rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(27, 16, 69, 0.16);
+    }
+    .card-gal-dot {
+      width: 7px;
+      height: 7px;
+      padding: 0;
+      border: none;
+      border-radius: 999px;
+      background: rgba(45, 27, 142, 0.32);
+      cursor: pointer;
+      transition: width 0.2s ease, background-color 0.2s ease;
+    }
+    .card-gal-dot.is-active {
+      width: 16px;
+      background: var(--green);
+    }
+
     /* Etiqueta blanca limpia esquina superior izquierda (como tu referencia) */
     .badge-red {
       position: absolute;
@@ -1764,9 +1816,18 @@
     .lightbox-img-wrap {
       background: #f4f1fc;
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
+      gap: 0.6rem;
       padding: 0.5rem;
+    }
+    .lb-gallery-stage {
+      position: relative;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
     .lightbox-img-wrap img {
       width: auto;
@@ -1777,6 +1838,77 @@
       object-position: center;
       border-radius: 10px;
       display: block;
+    }
+    .lb-gal-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--green);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(27, 16, 69, 0.22);
+      transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+    }
+    .lb-gal-btn.is-visible { display: inline-flex; }
+    .lb-gal-btn:hover { background: var(--green); color: var(--white); transform: translateY(-50%) scale(1.06); }
+    .lb-gal-btn.prev { left: 0.45rem; }
+    .lb-gal-btn.next { right: 0.45rem; }
+    .lb-gal-counter {
+      position: absolute;
+      top: 0.5rem;
+      right: 0.5rem;
+      z-index: 3;
+      display: none;
+      padding: 0.22rem 0.58rem;
+      border-radius: 999px;
+      background: rgba(27, 16, 69, 0.78);
+      color: var(--white);
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+    .lb-gal-counter.is-visible { display: inline-flex; }
+    .lb-thumbs {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 0.48rem;
+      flex-wrap: wrap;
+    }
+    .lb-thumbs.is-visible { display: flex; }
+    .lb-thumb {
+      width: 54px;
+      height: 54px;
+      padding: 0;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 2px solid transparent;
+      background: var(--white);
+      cursor: pointer;
+      opacity: 0.72;
+      transition: opacity 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+    .lb-thumb:hover { opacity: 0.95; }
+    .lb-thumb.is-active {
+      border-color: var(--green);
+      opacity: 1;
+      transform: scale(1.04);
+      box-shadow: 0 3px 10px rgba(45, 27, 142, 0.22);
+    }
+    .lb-thumb img {
+      width: 100%;
+      height: 100%;
+      max-height: none;
+      object-fit: cover;
+      border-radius: 6px;
     }
     .lightbox-details {
       padding: 1rem 1.15rem 1.15rem;
@@ -2689,7 +2821,17 @@
       </div>
       <div class="lightbox-content">
         <div class="lightbox-img-wrap">
-          <img id="lbImg" src="" alt="" />
+          <div id="lbGalleryStage" class="lb-gallery-stage">
+            <img id="lbImg" src="" alt="" />
+            <span id="lbGalCounter" class="lb-gal-counter">1 / 1</span>
+            <button id="lbImgPrev" type="button" class="lb-gal-btn prev" aria-label="Foto anterior">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button id="lbImgNext" type="button" class="lb-gal-btn next" aria-label="Foto siguiente">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+          <div id="lbThumbs" class="lb-thumbs" aria-label="Miniaturas del producto"></div>
         </div>
         <div class="lightbox-details">
           <p id="lbDesc" class="lb-desc"></p>
@@ -2915,6 +3057,10 @@
         precioBase: 40.00,
         unidad: "/ millar",
         imagen: "fotos/stickers-troquelados.jpg",
+        imagenes: [
+          "fotos/stickers-troquelados.jpg",
+          "fotos/stickers-troquelados-2.jpg"
+        ],
         encuadre: "studio",
         descripcion: "Etiquetas en vinil adhesivo troquelado por millar (Estándar o Laminadas) de 3×3 a 10×10 cm.",
         variantes: [
@@ -3368,12 +3514,34 @@
       toastTimer = setTimeout(() => el.classList.remove("is-show"), 2300);
     }
 
+    function getProductImages(p) {
+      if (p && Array.isArray(p.imagenes) && p.imagenes.length > 0) return p.imagenes;
+      return p && p.imagen ? [p.imagen] : [];
+    }
+
+    function setCardImage(cardEl, newIdx) {
+      if (!cardEl) return;
+      const pid = Number(cardEl.dataset.pid);
+      const p = PRODUCTOS.find(x => x.id === pid);
+      const imgs = getProductImages(p);
+      if (imgs.length < 2) return;
+      const idx = ((newIdx % imgs.length) + imgs.length) % imgs.length;
+      cardEl.dataset.imgIdx = String(idx);
+      const imgEl = cardEl.querySelector(".product-media img");
+      if (imgEl) imgEl.src = imgs[idx];
+      cardEl.querySelectorAll(".card-gal-dot").forEach((dot, i) => {
+        dot.classList.toggle("is-active", i === idx);
+      });
+    }
+
     // =========================================================================
     // TARJETA ESTILO ORGANA (PROMOS Y CATÁLOGO)
     // =========================================================================
     function buildProductCardHtml(p, contextPrefix) {
       const isFav = favoritos.has(p.id);
       const isStudio = p.encuadre === "studio";
+      const imgs = getProductImages(p);
+      const hasGallery = imgs.length > 1;
       const firstVar = p.variantes[0];
       const hasMulti = p.variantes.length > 1;
       const selectId = `${contextPrefix}-var-${p.id}`;
@@ -3384,16 +3552,29 @@
         return `<option value="${idx}">${escapeHtml(v.label)}${precioTxt}</option>`;
       }).join("");
 
+      const galleryControlsHtml = hasGallery ? `
+        <button type="button" class="card-gal-btn prev" data-card-gal="-1" aria-label="Foto anterior">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button type="button" class="card-gal-btn next" data-card-gal="1" aria-label="Foto siguiente">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+        <div class="card-gal-dots" aria-label="Cambiar foto">
+          ${imgs.map((_, i) => `<button type="button" class="card-gal-dot ${i === 0 ? "is-active" : ""}" data-card-dot="${i}" aria-label="Foto ${i + 1}"></button>`).join("")}
+        </div>
+      ` : "";
+
       return `
-        <article class="product-card" data-pid="${p.id}">
-          <div class="product-media ${isStudio ? "is-studio" : ""}" data-zoom-id="${p.id}" title="Click para ampliar">
+        <article class="product-card" data-pid="${p.id}" data-img-idx="0">
+          <div class="product-media ${isStudio ? "is-studio" : ""}" data-zoom-id="${p.id}" ${hasGallery ? 'data-gallery="1"' : ""} title="Click para ampliar">
             <span class="badge-red">${escapeHtml(p.badge)}</span>
             <button type="button" class="fav-btn ${isFav ? "is-fav" : ""}" data-fav-id="${p.id}" aria-label="Guardar en favoritos">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="${isFav ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2">
                 <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
               </svg>
             </button>
-            <img src="${escapeHtml(p.imagen)}" alt="${escapeHtml(p.titulo)}" loading="lazy" />
+            <img src="${escapeHtml(imgs[0])}" alt="${escapeHtml(p.titulo)}" loading="lazy" />
+            ${galleryControlsHtml}
           </div>
           <div class="product-body">
             <div class="product-brand">${escapeHtml(p.categoria)}</div>
@@ -3750,6 +3931,39 @@
     let lbProductId = null;
     let lbVariantIdx = 0;
     let lbQty = 1;
+    let lbImgIdx = 0;
+
+    function renderLightboxGallery() {
+      const p = PRODUCTOS.find(x => x.id === lbProductId);
+      if (!p) return;
+      const imgs = getProductImages(p);
+      const hasGallery = imgs.length > 1;
+      lbImgIdx = ((lbImgIdx % imgs.length) + imgs.length) % imgs.length;
+
+      document.getElementById("lbImg").src = imgs[lbImgIdx];
+      document.getElementById("lbImg").alt = hasGallery ? `${p.titulo} (${lbImgIdx + 1}/${imgs.length})` : p.titulo;
+
+      const prevBtn = document.getElementById("lbImgPrev");
+      const nextBtn = document.getElementById("lbImgNext");
+      const counterEl = document.getElementById("lbGalCounter");
+      const thumbsEl = document.getElementById("lbThumbs");
+
+      prevBtn.classList.toggle("is-visible", hasGallery);
+      nextBtn.classList.toggle("is-visible", hasGallery);
+      counterEl.classList.toggle("is-visible", hasGallery);
+      thumbsEl.classList.toggle("is-visible", hasGallery);
+
+      if (hasGallery) {
+        counterEl.textContent = `${lbImgIdx + 1} / ${imgs.length}`;
+        thumbsEl.innerHTML = imgs.map((src, i) => `
+          <button type="button" class="lb-thumb ${i === lbImgIdx ? "is-active" : ""}" data-lb-thumb="${i}" aria-label="Ver foto ${i + 1}">
+            <img src="${escapeHtml(src)}" alt="${escapeHtml(p.titulo)} foto ${i + 1}" />
+          </button>
+        `).join("");
+      } else {
+        thumbsEl.innerHTML = "";
+      }
+    }
 
     function updateLightboxSummary() {
       const p = PRODUCTOS.find(x => x.id === lbProductId);
@@ -3769,18 +3983,18 @@
       });
     }
 
-    function openLightbox(productId, initialVariantIdx = 0) {
+    function openLightbox(productId, initialVariantIdx = 0, initialImgIdx = 0) {
       const p = PRODUCTOS.find(x => x.id === productId);
       if (!p) return;
       lbProductId = p.id;
       lbVariantIdx = Math.min(Math.max(0, Number(initialVariantIdx) || 0), p.variantes.length - 1);
       lbQty = 1;
+      lbImgIdx = Number(initialImgIdx) || 0;
 
       document.getElementById("lbCat").textContent = p.categoria;
       document.getElementById("lbTitle").textContent = p.titulo;
-      document.getElementById("lbImg").src = p.imagen;
-      document.getElementById("lbImg").alt = p.titulo;
       document.getElementById("lbDesc").textContent = p.descripcion;
+      renderLightboxGallery();
 
       const listEl = document.getElementById("lbVariantsList");
       listEl.innerHTML = p.variantes.map((v, idx) => `
@@ -4161,6 +4375,55 @@
 
       document.getElementById("lbClose").addEventListener("click", closeLightbox);
       document.getElementById("lightbox").addEventListener("click", e => { if (e.target.id === "lightbox") closeLightbox(); });
+      document.getElementById("lbImgPrev").addEventListener("click", () => { lbImgIdx -= 1; renderLightboxGallery(); });
+      document.getElementById("lbImgNext").addEventListener("click", () => { lbImgIdx += 1; renderLightboxGallery(); });
+      document.getElementById("lbThumbs").addEventListener("click", e => {
+        const thumb = e.target.closest("[data-lb-thumb]");
+        if (!thumb) return;
+        lbImgIdx = Number(thumb.dataset.lbThumb);
+        renderLightboxGallery();
+      });
+
+      // Swipe táctil dentro de la foto del modal
+      const lbStage = document.getElementById("lbGalleryStage");
+      let lbTouchX = 0, lbTouchY = 0;
+      lbStage.addEventListener("touchstart", e => {
+        if (!e.touches || !e.touches.length) return;
+        lbTouchX = e.touches[0].clientX;
+        lbTouchY = e.touches[0].clientY;
+      }, { passive: true });
+      lbStage.addEventListener("touchend", e => {
+        if (!e.changedTouches || !e.changedTouches.length) return;
+        const dx = e.changedTouches[0].clientX - lbTouchX;
+        const dy = e.changedTouches[0].clientY - lbTouchY;
+        if (Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy)) {
+          lbImgIdx += dx < 0 ? 1 : -1;
+          renderLightboxGallery();
+        }
+      }, { passive: true });
+
+      // Swipe táctil sobre tarjetas con galería multi-foto
+      let cardSwipeX = 0, cardSwipeY = 0, cardSwipeEl = null, suppressCardClick = false;
+      document.addEventListener("touchstart", e => {
+        const media = e.target.closest(".product-media[data-gallery='1']");
+        if (!media || !e.touches || !e.touches.length) { cardSwipeEl = null; return; }
+        cardSwipeEl = media.closest(".product-card[data-pid]");
+        cardSwipeX = e.touches[0].clientX;
+        cardSwipeY = e.touches[0].clientY;
+      }, { passive: true });
+      document.addEventListener("touchend", e => {
+        if (!cardSwipeEl || !e.changedTouches || !e.changedTouches.length) return;
+        const dx = e.changedTouches[0].clientX - cardSwipeX;
+        const dy = e.changedTouches[0].clientY - cardSwipeY;
+        if (Math.abs(dx) > 32 && Math.abs(dx) > Math.abs(dy)) {
+          const curIdx = Number(cardSwipeEl.dataset.imgIdx) || 0;
+          setCardImage(cardSwipeEl, curIdx + (dx < 0 ? 1 : -1));
+          suppressCardClick = true;
+          setTimeout(() => { suppressCardClick = false; }, 350);
+        }
+        cardSwipeEl = null;
+      }, { passive: true });
+
       document.getElementById("lbVariantsList").addEventListener("click", e => {
         const opt = e.target.closest("[data-lb-var]");
         if (!opt) return;
@@ -4205,6 +4468,23 @@
         const favBtn = e.target.closest("[data-fav-id]");
         if (favBtn) { e.stopPropagation(); toggleFav(Number(favBtn.dataset.favId)); return; }
 
+        const cardGalBtn = e.target.closest("[data-card-gal]");
+        if (cardGalBtn) {
+          e.stopPropagation();
+          const cardEl = cardGalBtn.closest(".product-card[data-pid]");
+          const curIdx = Number(cardEl?.dataset.imgIdx) || 0;
+          setCardImage(cardEl, curIdx + Number(cardGalBtn.dataset.cardGal));
+          return;
+        }
+
+        const cardDotBtn = e.target.closest("[data-card-dot]");
+        if (cardDotBtn) {
+          e.stopPropagation();
+          const cardEl = cardDotBtn.closest(".product-card[data-pid]");
+          setCardImage(cardEl, Number(cardDotBtn.dataset.cardDot));
+          return;
+        }
+
         const addBtn = e.target.closest("[data-add-id]");
         if (addBtn) {
           const pid = Number(addBtn.dataset.addId);
@@ -4227,15 +4507,21 @@
 
         const cardEl = e.target.closest(".product-card[data-pid]");
         if (cardEl) {
+          if (suppressCardClick) { suppressCardClick = false; return; }
           const pid = Number(cardEl.dataset.pid);
           const sel = cardEl.querySelector(".variant-select");
           const vIdx = sel ? Number(sel.value) : 0;
-          openLightbox(pid, vIdx);
+          const imgIdx = Number(cardEl.dataset.imgIdx) || 0;
+          openLightbox(pid, vIdx, imgIdx);
         }
       });
 
       document.addEventListener("keydown", e => {
         if (e.key === "Escape") { closeAllDrawers(); closeLightbox(); }
+        if (document.getElementById("lightbox").classList.contains("is-open")) {
+          if (e.key === "ArrowLeft") { lbImgIdx -= 1; renderLightboxGallery(); }
+          if (e.key === "ArrowRight") { lbImgIdx += 1; renderLightboxGallery(); }
+        }
       });
     });
   </script>
