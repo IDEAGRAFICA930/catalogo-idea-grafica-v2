@@ -9,6 +9,78 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿En qué formato y resolución debo enviar mi archivo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Recibimos PDF, TIFF, JPG de alta calidad, AI y CDR en modo de color CMYK y con fuentes convertidas a curvas. Para lonas que se ven de cerca (de 1 a 3 metros) trabaja a 150 dpi al tamaño real; para formatos grandes de fachada o altura, entre 72 y 100 dpi al tamaño real."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué diferencia hay entre banner mate y brillante?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El banner mate evita reflejos bajo focos, flashes o sol directo, por eso se usa en ferias, fondos de fotos e interiores. El brillante intensifica el contraste del color en exteriores y carteles vistos desde la calle."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuál es el ancho máximo de impresión sin empate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El ancho útil depende del rollo de cada material (banner, mesh o backlight). Si tu gigantografía supera el ancho del rollo, unimos los paños mediante termosellado de alta resistencia para que la unión quede firme y discreto."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuánto espacio debo dejar en los bordes para ojalillos o bastidor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Deja al menos 5 cm de margen libre por lado para termosellado y ojalillos metálicos, sin pegar textos, logos ni teléfonos al borde. Si la lona va tensada en bastidor o lleva bolsillo para tubo, indícanos la medida exacta al cotizar para calcular el excedente necesario."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Hacen diseño si todavía no tengo el arte listo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Podemos ajustar medidas de un archivo existente o armar el diseño desde cero; solo envíanos tu logo, textos, colores de marca y referencias por WhatsApp (https://wa.me/51930547850) para cotizarlo junto con la impresión."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuánto demora la entrega y dónde se recoge?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El plazo habitual es de 24 horas. Puedes recoger tu pedido en Av. Inca Garcilaso de la Vega 1282, Galería Wilson, stands 100, 115 y 206, Cercado de Lima, o coordinar envío por motorizado en Lima y agencia a todo el Perú."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Incluyen ojalillos, termosellado o instalación?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Preparamos tu lona con termosellado, ojalillos metálicos, bolsillo para tubo o tensado en bastidor según lo que pidas. También realizamos servicio de instalación en Lima previa coordinación de distrito, altura y acceso."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Emiten boleta o factura?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, emitimos boleta y factura electrónica para personas, negocios, agencias y empresas. Indícanos tu número de RUC y razón social al confirmar tu pedido."
+        }
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --green: #2D1B8E;
@@ -1493,6 +1565,156 @@
     .floating-bar:hover { background: var(--green-deep); transform: translateY(-2px); }
 
     /* ============================================================
+       10B. PREGUNTAS FRECUENTES NATIVAS (<details>/<summary>)
+       ============================================================ */
+    .faq-section {
+      padding: 1.5rem 0 2.6rem;
+    }
+    .faq-inner {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.72rem;
+    }
+    .faq-item {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .faq-item:hover {
+      border-color: var(--card-pastel-border);
+      box-shadow: var(--shadow-hover);
+    }
+    .faq-item[open] {
+      border-color: var(--green);
+    }
+    .faq-item summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      padding: 0.95rem 1.05rem;
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--ink);
+      cursor: pointer;
+      user-select: none;
+      line-height: 1.38;
+      min-height: 52px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::marker { content: ""; }
+    .faq-item[open] summary {
+      background: var(--surface);
+      color: var(--green);
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-q-wrap {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      min-width: 0;
+    }
+    .faq-num {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 0.72rem;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 0.05rem;
+    }
+    .faq-item[open] .faq-num {
+      background: var(--green);
+      color: var(--white);
+    }
+    .faq-chevron {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--surface);
+      color: var(--green);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s ease, background-color 0.15s ease, color 0.15s ease;
+    }
+    .faq-item[open] .faq-chevron {
+      transform: rotate(180deg);
+      background: var(--green);
+      color: var(--white);
+    }
+    .faq-answer {
+      padding: 0.92rem 1.08rem 1.08rem;
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+      line-height: 1.62;
+    }
+    .faq-answer a {
+      color: var(--green);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-word;
+    }
+    .faq-answer a:hover { color: var(--green-dark); }
+    .faq-cta-wrap {
+      margin-top: 1.5rem;
+      padding: 1.25rem 1.1rem;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1.5px solid var(--card-pastel-border);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.7rem;
+    }
+    .faq-cta-note {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+      max-width: 48ch;
+    }
+    .btn-wa-faq {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      min-height: 46px;
+      padding: 0.72rem 1.4rem;
+      border-radius: 10px;
+      background: #17B552;
+      color: var(--white);
+      font-size: 0.84rem;
+      font-weight: 800;
+      box-shadow: 0 6px 18px rgba(23, 181, 82, 0.24);
+      transition: background-color 0.15s ease, transform 0.15s ease;
+      width: 100%;
+      max-width: 360px;
+    }
+    .btn-wa-faq:hover { background: #129443; transform: translateY(-1px); }
+    @media (min-width: 640px) {
+      .faq-item summary { padding: 1.08rem 1.28rem; font-size: 0.94rem; }
+      .faq-answer { padding: 1rem 1.35rem 1.18rem 3.1rem; font-size: 0.88rem; }
+      .btn-wa-faq { width: auto; }
+    }
+
+    /* ============================================================
        11. DRAWERS (CARRITO WHATSAPP, FAVORITOS, MENÚ MÓVIL) + LIGHTBOX
        ============================================================ */
     .drawer-backdrop {
@@ -2299,6 +2521,7 @@
         <button type="button" class="cat-nav-btn" data-nav-cat="Imprenta">Imprenta <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></button>
         <button type="button" class="cat-nav-btn" data-nav-cat="Instalaciones">Instalaciones <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></button>
         <a href="#tienda" class="cat-nav-pill-green">CATÁLOGO</a>
+        <a href="#preguntas-frecuentes" class="cat-nav-btn cat-nav-upper">PREGUNTAS</a>
         <a href="#contacto" class="cat-nav-btn cat-nav-upper">CONTACTO</a>
         <a href="#contacto" class="cat-nav-btn cat-nav-upper">LOCAL</a>
       </div>
@@ -2644,6 +2867,151 @@
             <strong>OFFSET FULL COLOR</strong>
             <span>Tarjetas, Volantes y Stickers</span>
           </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8B. PREGUNTAS FRECUENTES SOBRE GIGANTOGRAFÍAS EN LIMA (HTML NATIVO RASTREABLE) -->
+    <section id="preguntas-frecuentes" class="faq-section" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="faq-inner">
+          <h2 id="faq-heading" class="sec-title-center">Preguntas frecuentes sobre gigantografías en Lima</h2>
+          <p class="sec-sub-center">Resuelve tus dudas sobre formatos de archivo, acabados, tiempos de entrega, instalación y comprobantes antes de pedir.</p>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span class="faq-q-wrap">
+                  <span class="faq-num" aria-hidden="true">1</span>
+                  <span>¿En qué formato y resolución debo enviar mi archivo?</span>
+                </span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>Recibimos PDF, TIFF, JPG de alta calidad, AI y CDR en modo de color CMYK y con fuentes convertidas a curvas. Para lonas que se ven de cerca (de 1 a 3 metros) trabaja a 150 dpi al tamaño real; para formatos grandes de fachada o altura, entre 72 y 100 dpi al tamaño real.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q-wrap">
+                  <span class="faq-num" aria-hidden="true">2</span>
+                  <span>¿Qué diferencia hay entre banner mate y brillante?</span>
+                </span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>El banner mate evita reflejos bajo focos, flashes o sol directo, por eso se usa en ferias, fondos de fotos e interiores. El brillante intensifica el contraste del color en exteriores y carteles vistos desde la calle.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q-wrap">
+                  <span class="faq-num" aria-hidden="true">3</span>
+                  <span>¿Cuál es el ancho máximo de impresión sin empate?</span>
+                </span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>El ancho útil depende del rollo de cada material (banner, mesh o backlight). Si tu gigantografía supera el ancho del rollo, unimos los paños mediante termosellado de alta resistencia para que la unión quede firme y discreto.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q-wrap">
+                  <span class="faq-num" aria-hidden="true">4</span>
+                  <span>¿Cuánto espacio debo dejar en los bordes para ojalillos o bastidor?</span>
+                </span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>Deja al menos 5 cm de margen libre por lado para termosellado y ojalillos metálicos, sin pegar textos, logos ni teléfonos al borde. Si la lona va tensada en bastidor o lleva bolsillo para tubo, indícanos la medida exacta al cotizar para calcular el excedente necesario.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q-wrap">
+                  <span class="faq-num" aria-hidden="true">5</span>
+                  <span>¿Hacen diseño si todavía no tengo el arte listo?</span>
+                </span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>Sí. Podemos ajustar medidas de un archivo existente o armar el diseño desde cero; solo envíanos tu logo, textos, colores de marca y referencias por WhatsApp (<a href="https://wa.me/51930547850" target="_blank" rel="noopener noreferrer">https://wa.me/51930547850</a>) para cotizarlo junto con la impresión.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q-wrap">
+                  <span class="faq-num" aria-hidden="true">6</span>
+                  <span>¿Cuánto demora la entrega y dónde se recoge?</span>
+                </span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>El plazo habitual es de 24 horas. Puedes recoger tu pedido en Av. Inca Garcilaso de la Vega 1282, Galería Wilson, stands 100, 115 y 206, Cercado de Lima, o coordinar envío por motorizado en Lima y agencia a todo el Perú.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q-wrap">
+                  <span class="faq-num" aria-hidden="true">7</span>
+                  <span>¿Incluyen ojalillos, termosellado o instalación?</span>
+                </span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>Preparamos tu lona con termosellado, ojalillos metálicos, bolsillo para tubo o tensado en bastidor según lo que pidas. También realizamos servicio de instalación en Lima previa coordinación de distrito, altura y acceso.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q-wrap">
+                  <span class="faq-num" aria-hidden="true">8</span>
+                  <span>¿Emiten boleta o factura?</span>
+                </span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>Sí, emitimos boleta y factura electrónica para personas, negocios, agencias y empresas. Indícanos tu número de RUC y razón social al confirmar tu pedido.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="faq-cta-wrap">
+            <p class="faq-cta-note">¿Tienes otra duda o quieres cotizar tu medida exacta?</p>
+            <a
+              class="btn-wa-faq"
+              href="https://wa.me/51930547850?text=Hola%20IDEA%20GR%C3%81FICA%20PER%C3%9A%2C%20quiero%20hacer%20una%20consulta%20para%20cotizar%20una%20gigantograf%C3%ADa%20en%20Lima.%0A-%20Material%3A%20%0A-%20Ancho%20por%20alto%20(en%20metros)%3A%20%0A-%20Cantidad%3A%20"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.33.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.52-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.88 9.9Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+              <span>Hacer otra consulta por WhatsApp</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
