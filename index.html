@@ -2313,7 +2313,7 @@
         <article class="hero-slide hero-slide--red hero-slide--giganto">
           <div class="container hero-banner-grid">
             <div class="hero-left">
-              <div class="hero-ribbon-top">IMPRESIÓN DE<br />GIGANTOGRAFÍAS</div>
+              <h1 class="hero-ribbon-top">IMPRESIÓN DE<br />GIGANTOGRAFÍAS</h1>
               <div class="hero-green-ribbon">ALTA RESOLUCIÓN</div>
               <div class="hero-brand-sub">Banners, viniles adhesivos y publicidad exterior con máxima nitidez.</div>
               <p class="hero-fine"><strong>ENVÍOS A TODO EL PERÚ</strong> · Tintas ecosolventes HD.</p>
@@ -4926,6 +4926,14 @@
       if (slides.length < 2) return;
       const firstClone = slides[0].cloneNode(true);
       const lastClone = slides[slides.length - 1].cloneNode(true);
+      [firstClone, lastClone].forEach(clone => {
+        clone.querySelectorAll("h1").forEach(h1 => {
+          const div = document.createElement("div");
+          div.className = h1.className;
+          div.innerHTML = h1.innerHTML;
+          h1.replaceWith(div);
+        });
+      });
       firstClone.setAttribute("aria-hidden", "true");
       lastClone.setAttribute("aria-hidden", "true");
       firstClone.dataset.clone = "true";
