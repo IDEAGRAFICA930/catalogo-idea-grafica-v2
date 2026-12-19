@@ -1452,7 +1452,7 @@
       display: none;
       position: fixed;
       left: 0;
-      top: 82%;
+      top: 68%;
       transform: translateY(-50%);
       z-index: 50;
       background: var(--green);
@@ -1470,11 +1470,11 @@
     }
     .side-tab:hover { background: var(--green-dark); }
 
-    /* Cuadrito saliendo del lado izquierdo justo encima de "Busca por categoría." */
+    /* Cuadrito saliendo del lado izquierdo al final antes del pie de página */
     .faq-left-ribbon-row {
       display: flex;
       justify-content: flex-start;
-      margin: -1.35rem 0 0.9rem;
+      margin: -0.5rem 0 1.85rem;
     }
     .faq-left-tab {
       display: inline-flex;
@@ -1518,7 +1518,7 @@
       white-space: nowrap;
     }
     @media (max-width: 639px) {
-      .faq-left-ribbon-row { margin: -1.45rem 0 0.8rem; }
+      .faq-left-ribbon-row { margin: -0.4rem 0 1.5rem; }
       .faq-left-tab { padding: 0.42rem 0.8rem 0.42rem 0.58rem; gap: 0.4rem; }
       .faq-left-tab-ico { width: 20px; height: 20px; font-size: 0.72rem; }
       .faq-left-tab-txt { font-size: 0.72rem; }
@@ -2532,12 +2532,6 @@
 
     <!-- 4. BUSCA POR CATEGORÍA (CARRUSEL HORIZONTAL MODERNO) -->
     <section id="categorias" class="section">
-      <div class="faq-left-ribbon-row">
-        <a href="./gigantografias-lima/#preguntas-frecuentes" class="faq-left-tab" aria-label="Ir a Preguntas frecuentes sobre gigantografías en Lima">
-          <span class="faq-left-tab-ico" aria-hidden="true">?</span>
-          <span class="faq-left-tab-txt">Preguntas frecuentes ›</span>
-        </a>
-      </div>
       <div class="container">
         <h2 class="sec-title-center cat-modern-title">Busca por categoría<span class="cat-dot">.</span></h2>
         <div class="cat-carousel-wrap">
@@ -3542,6 +3536,12 @@
         </div>
       </div>
     </section>
+    <div class="faq-left-ribbon-row">
+      <a href="./gigantografias-lima/#preguntas-frecuentes" class="faq-left-tab" aria-label="Ir a Preguntas frecuentes sobre gigantografías en Lima">
+        <span class="faq-left-tab-ico" aria-hidden="true">?</span>
+        <span class="faq-left-tab-txt">Preguntas frecuentes ›</span>
+      </a>
+    </div>
   </main>
 
   <!-- 9. PIE DE PÁGINA VERDE (IDÉNTICO A ORGANA) -->
