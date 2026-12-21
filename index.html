@@ -3229,12 +3229,15 @@
             </div>
           </article>
           <article class="product-card" data-pid="22" data-img-idx="0">
-            <div class="product-media" data-zoom-id="22" title="Click para ampliar">
+            <div class="product-media" data-zoom-id="22" data-gallery="1" title="Click para ampliar">
               <span class="badge-red">AMBAS CARAS</span>
               <button type="button" class="fav-btn" data-fav-id="22" aria-label="Guardar en favoritos">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
               <img src="fotos/dipticos-tripticos.jpg" alt="DÍPTICOS y TRÍPTICOS A4 (MILLAR)" loading="lazy" />
+              <button type="button" class="card-gal-btn prev" data-card-gal="-1" aria-label="Foto anterior"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button type="button" class="card-gal-btn next" data-card-gal="1" aria-label="Foto siguiente"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
+              <div class="card-gal-dots" aria-label="Cambiar foto"><button type="button" class="card-gal-dot is-active" data-card-dot="0" aria-label="Foto 1"></button><button type="button" class="card-gal-dot" data-card-dot="1" aria-label="Foto 2"></button></div>
             </div>
             <div class="product-body">
               <div class="product-brand">Imprenta</div>
@@ -4239,6 +4242,10 @@
         precioBase: 215.00,
         unidad: "/ millar",
         imagen: "fotos/dipticos-tripticos.jpg",
+        imagenes: [
+          "fotos/dipticos-tripticos.jpg",
+          "fotos/dipticos-tripticos-2.jpg"
+        ],
         descripcion: "Dípticos y trípticos A4 abierto impresos ambas caras en Couché 115 g calidad offset.",
         variantes: [
           { label: "Dípticos A4 abierto (1,000 und)", precio: 215.00 },
