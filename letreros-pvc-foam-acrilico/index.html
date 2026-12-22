@@ -97,6 +97,13 @@
       .hero-card { grid-template-columns: 1.35fr 0.85fr; padding: 1.9rem 2.1rem; }
       .products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
+    .card-gal-btn { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(45,27,142,0.18); background: rgba(255,255,255,0.92); color: var(--green); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 3px 10px rgba(27,16,69,0.16); padding: 0; }
+    .card-gal-btn:hover { background: var(--green); color: var(--white); }
+    .card-gal-btn.prev { left: 1rem; }
+    .card-gal-btn.next { right: 1rem; }
+    .card-gal-dots { position: absolute; left: 50%; bottom: 0.7rem; transform: translateX(-50%); z-index: 3; display: inline-flex; align-items: center; gap: 0.34rem; padding: 0.24rem 0.5rem; border-radius: 999px; background: rgba(27,16,69,0.58); }
+    .card-gal-dot { width: 7px; height: 7px; border-radius: 50%; border: 0; padding: 0; background: rgba(255,255,255,0.55); cursor: pointer; }
+    .card-gal-dot.is-active { width: 16px; border-radius: 999px; background: #fff; }
   </style>
 </head>
 <body>
@@ -178,9 +185,12 @@
             </div>
           </article>
           <article class="cat-product-card">
-            <div class="cat-product-media">
+            <div class="cat-product-media" data-imgs="../fotos/cuadro-canvas-380g.jpg|../fotos/cuadro-canvas-380g-2.jpg">
               <span class="cat-badge">BASTIDOR 2 CM</span>
               <img src="../fotos/cuadro-canvas-380g.jpg" alt="CUADROS CANVAS 380 g CON BASTIDOR" loading="lazy" />
+              <button type="button" class="card-gal-btn prev" aria-label="Foto anterior"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button type="button" class="card-gal-btn next" aria-label="Foto siguiente"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
+              <div class="card-gal-dots" aria-label="Cambiar foto"><button type="button" class="card-gal-dot is-active" aria-label="Foto 1"></button><button type="button" class="card-gal-dot" aria-label="Foto 2"></button></div>
             </div>
             <div class="cat-product-body">
               <h2>CUADROS CANVAS 380 g CON BASTIDOR</h2>
@@ -230,5 +240,29 @@
       <div class="container">IDEA GRÁFICA PERÚ 2026 | Todos los derechos reservados</div>
     </div>
   </footer>
+  <script>
+    (function(){
+      document.querySelectorAll('.cat-product-media[data-imgs]').forEach(function(box){
+        var imgs = box.getAttribute('data-imgs').split('|');
+        var imgEl = box.querySelector('img');
+        var dots = box.querySelectorAll('.card-gal-dot');
+        var idx = 0;
+        function show(n){
+          idx = (n + imgs.length) % imgs.length;
+          imgEl.src = imgs[idx];
+          dots.forEach(function(d, i){ d.classList.toggle('is-active', i === idx); });
+        }
+        box.querySelector('.card-gal-btn.prev').addEventListener('click', function(){ show(idx - 1); });
+        box.querySelector('.card-gal-btn.next').addEventListener('click', function(){ show(idx + 1); });
+        dots.forEach(function(d, i){ d.addEventListener('click', function(){ show(i); }); });
+        var sx = 0;
+        box.addEventListener('touchstart', function(e){ sx = e.touches[0].clientX; }, {passive:true});
+        box.addEventListener('touchend', function(e){
+          var dx = e.changedTouches[0].clientX - sx;
+          if (Math.abs(dx) > 36) show(dx < 0 ? idx + 1 : idx - 1);
+        }, {passive:true});
+      });
+    })();
+  </script>
 </body>
 </html>
