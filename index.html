@@ -2341,14 +2341,14 @@
     <!-- Fila 2: Barra gris claro de navegación -->
     <nav class="cat-nav-bar" aria-label="Categorías de productos">
       <div class="container cat-nav-inner" id="topCatNav">
-        <a href="./" class="cat-nav-btn is-active" style="text-decoration:none;display:inline-flex;">Inicio</a>
-        <a href="gigantografias-lima/" class="cat-nav-btn" style="text-decoration:none;display:inline-flex;">Banners y Lonas <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></a>
-        <a href="viniles-adhesivos-stickers/" class="cat-nav-btn" style="text-decoration:none;display:inline-flex;">Viniles Adhesivos <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></a>
-        <a href="displays-estructuras-publicitarias/" class="cat-nav-btn" style="text-decoration:none;display:inline-flex;">Displays <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></a>
-        <a href="letreros-pvc-foam-acrilico/" class="cat-nav-btn" style="text-decoration:none;display:inline-flex;">Rígidos y Señalética <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></a>
-        <a href="imprenta-tarjetas-volantes/" class="cat-nav-btn" style="text-decoration:none;display:inline-flex;">Imprenta <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></a>
-        <a href="servicio-instalacion-publicitaria/" class="cat-nav-btn" style="text-decoration:none;display:inline-flex;">Instalaciones <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></a>
-        <a href="#tienda" class="cat-nav-pill-green">CATÁLOGO</a>
+        <a href="#inicio" class="cat-nav-btn is-active" data-nav-cat="TODOS" data-scroll-top="1" style="text-decoration:none;display:inline-flex;">Inicio</a>
+        <a href="gigantografias-lima/" class="cat-nav-btn" data-nav-cat="Banners y Lonas" style="text-decoration:none;display:inline-flex;">Banners y Lonas <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <a href="viniles-adhesivos-stickers/" class="cat-nav-btn" data-nav-cat="Viniles Adhesivos" style="text-decoration:none;display:inline-flex;">Viniles Adhesivos <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <a href="displays-estructuras-publicitarias/" class="cat-nav-btn" data-nav-cat="Roll Screens y Displays" style="text-decoration:none;display:inline-flex;">Displays <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <a href="letreros-pvc-foam-acrilico/" class="cat-nav-btn" data-nav-cat="Rígidos y Señalética" style="text-decoration:none;display:inline-flex;">Rígidos y Señalética <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <a href="imprenta-tarjetas-volantes/" class="cat-nav-btn" data-nav-cat="Imprenta" style="text-decoration:none;display:inline-flex;">Imprenta <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <a href="servicio-instalacion-publicitaria/" class="cat-nav-btn" data-nav-cat="Instalaciones" style="text-decoration:none;display:inline-flex;">Instalaciones <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <a href="#tienda" class="cat-nav-pill-green" data-jump-cat="TODOS">CATÁLOGO</a>
         <a href="#contacto" class="cat-nav-btn cat-nav-upper">CONTACTO</a>
         <a href="#contacto" class="cat-nav-btn cat-nav-upper">LOCAL</a>
       </div>
@@ -2380,11 +2380,11 @@
             <div class="hero-right">
               <div class="hero-right-title">BANNER GRUESO <br />12 oz. Full Color</div>
               <div class="hero-price-box">
-                <small>Desde (2 a 10 m²)</small>
+                <small>De 3 a 10 m²</small>
                 <div class="hero-price-digits"><span>S/</span>10.00</div>
               </div>
-              <div class="hero-price-note">Por m² · Pedido mínimo 2 m² (S/ 30)</div>
-              <a href="gigantografias-lima/" class="hero-cta-pill" style="text-decoration:none;display:inline-flex;">Ver Banners →</a>
+              <div class="hero-price-note">Por m² (3 a 10 m²) · Mín. 2 m² a S/ 28</div>
+              <a href="#tienda" class="hero-cta-pill" data-jump-cat="Banners y Lonas" style="text-decoration:none;display:inline-flex;">Ver Banners →</a>
             </div>
           </div>
         </article>
@@ -2535,27 +2535,27 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
           </button>
           <div id="catTrack" class="cat-tiles-grid">
-            <a href="gigantografias-lima/" class="cat-tile" style="display:block;text-decoration:none;color:inherit;">
+            <a href="gigantografias-lima/" class="cat-tile" data-jump-cat="Banners y Lonas" style="display:block;text-decoration:none;color:inherit;">
               <img src="fotos/gigantografia-banner-12oz.jpg" alt="Banners y Lonas" loading="lazy" />
               <span class="cat-tile-label">BANNERS y LONAS<span class="cat-dot">.</span></span>
             </a>
-            <a href="viniles-adhesivos-stickers/" class="cat-tile" style="display:block;text-decoration:none;color:inherit;">
+            <a href="viniles-adhesivos-stickers/" class="cat-tile" data-jump-cat="Viniles Adhesivos" style="display:block;text-decoration:none;color:inherit;">
               <img src="fotos/vinilos-impresion.jpg" alt="Viniles Adhesivos" loading="lazy" />
               <span class="cat-tile-label">VINILES ADHESIVOS<span class="cat-dot">.</span></span>
             </a>
-            <a href="displays-estructuras-publicitarias/" class="cat-tile is-studio" style="display:block;text-decoration:none;color:inherit;">
+            <a href="displays-estructuras-publicitarias/" class="cat-tile is-studio" data-jump-cat="Roll Screens y Displays" style="display:block;text-decoration:none;color:inherit;">
               <img src="fotos/roll-screen-200x100.jpg" alt="Roll Screens y Displays" loading="lazy" />
               <span class="cat-tile-label">DISPLAYS<span class="cat-dot">.</span></span>
             </a>
-            <a href="letreros-pvc-foam-acrilico/" class="cat-tile" style="display:block;text-decoration:none;color:inherit;">
+            <a href="letreros-pvc-foam-acrilico/" class="cat-tile" data-jump-cat="Rígidos y Señalética" style="display:block;text-decoration:none;color:inherit;">
               <img src="fotos/senaletica-pvc-celtex.jpg" alt="Rígidos y Señalética" loading="lazy" style="object-position: 58% center;" />
               <span class="cat-tile-label">SEÑALÉTICAS<span class="cat-dot">.</span></span>
             </a>
-            <a href="imprenta-tarjetas-volantes/" class="cat-tile" style="display:block;text-decoration:none;color:inherit;">
+            <a href="imprenta-tarjetas-volantes/" class="cat-tile" data-jump-cat="Imprenta" style="display:block;text-decoration:none;color:inherit;">
               <img src="fotos/imprenta-categoria.jpg" alt="Imprenta" loading="lazy" />
               <span class="cat-tile-label">IMPRENTA<span class="cat-dot">.</span></span>
             </a>
-            <a href="servicio-instalacion-publicitaria/" class="cat-tile" style="display:block;text-decoration:none;color:inherit;">
+            <a href="servicio-instalacion-publicitaria/" class="cat-tile" data-jump-cat="Instalaciones" style="display:block;text-decoration:none;color:inherit;">
               <img src="fotos/instalaciones-mural.jpg" alt="Instalaciones" loading="lazy" style="object-position: center 20%;" />
               <span class="cat-tile-label">INSTALACIONES<span class="cat-dot">.</span></span>
             </a>
@@ -2611,9 +2611,9 @@
             <div class="product-body">
               <div class="product-brand">Banners y Lonas</div>
               <h3 class="product-title">BANNER BLACKOUT 13 OZ.</h3>
-              <select id="cat-var-1" class="variant-select" data-var-select="1" data-price-target="cat-price-1" aria-label="Elegir medida o presentación"><option value="0">Hasta 2 m² (pedido mínimo) — S/ 35.00</option><option value="1">2 a 10 m² (por m²) — S/ 11.00</option><option value="2">10 a 25 m² (por m²) — S/ 10.50</option><option value="3">25 a 50 m² (por m²) — S/ 9.50</option><option value="4">50 a 100 m² (por m²) — S/ 9.00</option><option value="5">100+ m² (por m²) — S/ 8.50</option></select>
+              <select id="cat-var-1" class="variant-select" data-var-select="1" data-price-target="cat-price-1" aria-label="Elegir medida o presentación"><option value="0">Hasta 2 m² (pedido mínimo) — S/ 30.00</option><option value="1">3 a 10 m² (por m²) — S/ 11.00</option><option value="2">10 a 25 m² (por m²) — S/ 10.50</option><option value="3">25 a 50 m² (por m²) — S/ 9.50</option><option value="4">50 a 100 m² (por m²) — S/ 9.00</option><option value="5">100+ m² (por m²) — S/ 8.50</option></select>
               <div class="product-price-row">
-                <span id="cat-price-1" class="product-price">S/ 35.00</span>
+                <span id="cat-price-1" class="product-price">S/ 30.00</span>
                 <span class="product-price-unit">/ m²</span>
               </div>
               <div class="fulfill-chips">
@@ -2636,9 +2636,9 @@
             <div class="product-body">
               <div class="product-brand">Banners y Lonas</div>
               <h3 class="product-title">BANNER GRUESO 12 OZ.</h3>
-              <select id="cat-var-2" class="variant-select" data-var-select="2" data-price-target="cat-price-2" aria-label="Elegir medida o presentación"><option value="0">Hasta 2 m² (pedido mínimo) — S/ 30.00</option><option value="1">2 a 10 m² (por m²) — S/ 10.00</option><option value="2">10 a 25 m² (por m²) — S/ 9.50</option><option value="3">25 a 50 m² (por m²) — S/ 9.00</option><option value="4">50 a 100 m² (por m²) — S/ 8.50</option><option value="5">100+ m² (por m²) — S/ 8.00</option></select>
+              <select id="cat-var-2" class="variant-select" data-var-select="2" data-price-target="cat-price-2" aria-label="Elegir medida o presentación"><option value="0">Hasta 2 m² (pedido mínimo) — S/ 28.00</option><option value="1">3 a 10 m² (por m²) — S/ 10.00</option><option value="2">10 a 25 m² (por m²) — S/ 9.50</option><option value="3">25 a 50 m² (por m²) — S/ 9.00</option><option value="4">50 a 100 m² (por m²) — S/ 8.50</option><option value="5">100+ m² (por m²) — S/ 8.00</option></select>
               <div class="product-price-row">
-                <span id="cat-price-2" class="product-price">S/ 30.00</span>
+                <span id="cat-price-2" class="product-price">S/ 28.00</span>
                 <span class="product-price-unit">/ m²</span>
               </div>
               <div class="fulfill-chips">
@@ -2661,7 +2661,7 @@
             <div class="product-body">
               <div class="product-brand">Banners y Lonas</div>
               <h3 class="product-title">BANNER DELGADO 7 OZ.</h3>
-              <select id="cat-var-3" class="variant-select" data-var-select="3" data-price-target="cat-price-3" aria-label="Elegir medida o presentación"><option value="0">Hasta 2 m² (pedido mínimo) — S/ 25.00</option><option value="1">2 a 10 m² (por m²) — S/ 9.00</option><option value="2">10 a 25 m² (por m²) — S/ 8.50</option><option value="3">25 a 50 m² (por m²) — S/ 7.00</option><option value="4">50 a 100 m² (por m²) — S/ 6.00</option><option value="5">100+ m² (por m²) — S/ 5.00</option></select>
+              <select id="cat-var-3" class="variant-select" data-var-select="3" data-price-target="cat-price-3" aria-label="Elegir medida o presentación"><option value="0">Hasta 2 m² (pedido mínimo) — S/ 25.00</option><option value="1">3 a 10 m² (por m²) — S/ 9.00</option><option value="2">10 a 25 m² (por m²) — S/ 8.50</option><option value="3">25 a 50 m² (por m²) — S/ 7.00</option><option value="4">50 a 100 m² (por m²) — S/ 6.00</option><option value="5">100+ m² (por m²) — S/ 5.00</option></select>
               <div class="product-price-row">
                 <span id="cat-price-3" class="product-price">S/ 25.00</span>
                 <span class="product-price-unit">/ m²</span>
@@ -2706,11 +2706,11 @@
               <button type="button" class="fav-btn" data-fav-id="5" aria-label="Guardar en favoritos">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
-              <img src="fotos/vinil-alto-transito.jpg" alt="VINIL ALTO TRÁNSITO PISOS" loading="lazy" />
+              <img src="fotos/vinil-alto-transito.jpg" alt="VINIL ALTO TRÁNSITO" loading="lazy" />
             </div>
             <div class="product-body">
               <div class="product-brand">Viniles Adhesivos</div>
-              <h3 class="product-title">VINIL ALTO TRÁNSITO PISOS</h3>
+              <h3 class="product-title">VINIL ALTO TRÁNSITO</h3>
               <select id="cat-var-5" class="variant-select" data-var-select="5" data-price-target="cat-price-5" aria-label="Elegir medida o presentación"><option value="0">1 ml (regular) — S/ 65.00</option><option value="1">2 a 5 ml (por ml) — S/ 55.00</option><option value="2">5 a 10 ml (por ml) — S/ 50.00</option><option value="3">10 a 15 ml (por ml) — S/ 45.00</option><option value="4">15+ ml (por ml) — S/ 40.00</option></select>
               <div class="product-price-row">
                 <span id="cat-price-5" class="product-price">S/ 65.00</span>
@@ -3055,7 +3055,7 @@
           </article>
           <article class="product-card" data-pid="18" data-img-idx="0">
             <div class="product-media is-studio" data-zoom-id="18" title="Click para ampliar">
-              <span class="badge-red">A MEDIDA</span>
+              <span class="badge-red">CON MALETÍN</span>
               <button type="button" class="fav-btn" data-fav-id="18" aria-label="Guardar en favoritos">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
@@ -3064,10 +3064,10 @@
             <div class="product-body">
               <div class="product-brand">Roll Screens y Displays</div>
               <h3 class="product-title">DISPLAY WALL PLANO</h3>
-              <div style="font-size:0.71rem;color:var(--muted);font-weight:500;">Medida personalizada (Cotizar)</div>
+              <div style="font-size:0.71rem;color:var(--muted);font-weight:500;">Plano (3.03 × 2.29 m)</div>
               <div class="product-price-row">
-                <span id="cat-price-18" class="product-price">A cotizar</span>
-                
+                <span id="cat-price-18" class="product-price">S/ 750.00</span>
+                <span class="product-price-unit">c/u</span>
               </div>
               <div class="fulfill-chips">
                 <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Delivery</span>
@@ -3089,10 +3089,10 @@
             <div class="product-body">
               <div class="product-brand">Roll Screens y Displays</div>
               <h3 class="product-title">DISPLAY AJUSTABLE</h3>
-              <div style="font-size:0.71rem;color:var(--muted);font-weight:500;">Telescópico regulable (Cotizar)</div>
+              <div style="font-size:0.71rem;color:var(--muted);font-weight:500;">Regulable (1.50×1.40 a 2.40×3.00 m)</div>
               <div class="product-price-row">
-                <span id="cat-price-19" class="product-price">A cotizar</span>
-                
+                <span id="cat-price-19" class="product-price">S/ 550.00</span>
+                <span class="product-price-unit">c/u</span>
               </div>
               <div class="fulfill-chips">
                 <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Delivery</span>
@@ -3138,7 +3138,7 @@
             <div class="product-body">
               <div class="product-brand">Rígidos y Señalética</div>
               <h3 class="product-title">SEÑALÉTICA PVC 3 mm. y CELTEX 5 mm.</h3>
-              <select id="cat-var-28" class="variant-select" data-var-select="28" data-price-target="cat-price-28" aria-label="Elegir medida o presentación"><option value="0">20×30 cm · 12 und (PVC 3 mm) — S/ 40.00</option><option value="1">20×30 cm · 12 und (Celtex 5 mm) — S/ 50.00</option><option value="2">20×30 cm · 24 und (PVC 3 mm) — S/ 75.00</option><option value="3">20×30 cm · 24 und (Celtex 5 mm) — S/ 90.00</option><option value="4">20×30 cm · 48 und (PVC 3 mm) — S/ 130.00</option><option value="5">20×30 cm · 48 und (Celtex 5 mm) — S/ 160.00</option><option value="6">30×40 cm · 12 und (PVC 3 mm) — S/ 75.00</option><option value="7">30×40 cm · 12 und (Celtex 5 mm) — S/ 90.00</option><option value="8">30×60 cm · 4 und (PVC 3 mm) — S/ 40.00</option><option value="9">30×60 cm · 4 und (Celtex 5 mm) — S/ 50.00</option><option value="10">40×60 cm · 4 und (PVC 3 mm) — S/ 45.00</option><option value="11">40×60 cm · 4 und (Celtex 5 mm) — S/ 55.00</option><option value="12">60×80 cm · 2 und (PVC 3 mm) — S/ 45.00</option><option value="13">60×80 cm · 2 und (Celtex 5 mm) — S/ 55.00</option><option value="14">60×80 cm · 6 und (PVC 3 mm) — S/ 130.00</option><option value="15">60×80 cm · 6 und (Celtex 5 mm) — S/ 160.00</option></select>
+              <select id="cat-var-28" class="variant-select" data-var-select="28" data-price-target="cat-price-28" aria-label="Elegir medida o presentación"><option value="0">20×30 cm · 12 und (PVC 3 mm) — S/ 40.00</option><option value="1">20×30 cm · 12 und (Celtex 5 mm) — S/ 50.00</option><option value="2">20×30 cm · 24 und (PVC 3 mm) — S/ 75.00</option><option value="3">20×30 cm · 24 und (Celtex 5 mm) — S/ 90.00</option><option value="4">20×30 cm · 48 und (PVC 3 mm) — S/ 130.00</option><option value="5">20×30 cm · 48 und (Celtex 5 mm) — S/ 160.00</option><option value="6">30×40 cm · 12 und (PVC 3 mm) — S/ 75.00</option><option value="7">30×40 cm · 12 und (Celtex 5 mm) — S/ 90.00</option><option value="8">30×40 cm · 24 und (PVC 3 mm) — S/ 130.00</option><option value="9">30×40 cm · 24 und (Celtex 5 mm) — S/ 160.00</option><option value="10">30×60 cm · 4 und (PVC 3 mm) — S/ 40.00</option><option value="11">30×60 cm · 4 und (Celtex 5 mm) — S/ 50.00</option><option value="12">30×60 cm · 8 und (PVC 3 mm) — S/ 75.00</option><option value="13">30×60 cm · 8 und (Celtex 5 mm) — S/ 90.00</option><option value="14">30×60 cm · 16 und (PVC 3 mm) — S/ 130.00</option><option value="15">30×60 cm · 16 und (Celtex 5 mm) — S/ 160.00</option><option value="16">40×60 cm · 4 und (PVC 3 mm) — S/ 45.00</option><option value="17">40×60 cm · 4 und (Celtex 5 mm) — S/ 55.00</option><option value="18">40×60 cm · 6 und (PVC 3 mm) — S/ 75.00</option><option value="19">40×60 cm · 6 und (Celtex 5 mm) — S/ 90.00</option><option value="20">40×60 cm · 12 und (PVC 3 mm) — S/ 130.00</option><option value="21">40×60 cm · 12 und (Celtex 5 mm) — S/ 160.00</option><option value="22">60×80 cm · 2 und (PVC 3 mm) — S/ 45.00</option><option value="23">60×80 cm · 2 und (Celtex 5 mm) — S/ 55.00</option><option value="24">60×80 cm · 4 und (PVC 3 mm) — S/ 90.00</option><option value="25">60×80 cm · 4 und (Celtex 5 mm) — S/ 110.00</option><option value="26">60×80 cm · 6 und (PVC 3 mm) — S/ 130.00</option><option value="27">60×80 cm · 6 und (Celtex 5 mm) — S/ 160.00</option></select>
               <div class="product-price-row">
                 <span id="cat-price-28" class="product-price">S/ 40.00</span>
                 <span class="product-price-unit">lote</span>
@@ -3153,12 +3153,12 @@
             </div>
           </article>
           <article class="product-card" data-pid="29" data-img-idx="0">
-            <div class="product-media" data-zoom-id="29" title="Click para ampliar">
+            <div class="product-media is-studio" data-zoom-id="29" title="Click para ampliar">
               <span class="badge-red">CORTE CNC</span>
               <button type="button" class="fav-btn" data-fav-id="29" aria-label="Guardar en favoritos">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
-              <img src="fotos/12-foam-mdf.svg" alt="FIGURAS EN FOAM y LETRAS EN MDF" loading="lazy" />
+              <img src="fotos/figuras-foam-mdf.jpg" alt="FIGURAS EN FOAM y LETRAS EN MDF" loading="lazy" />
             </div>
             <div class="product-body">
               <div class="product-brand">Rígidos y Señalética</div>
@@ -3414,9 +3414,9 @@
         <div class="split-banners">
           <article class="split-banner split-banner--pastel">
             <div>
-              <h3>Impresión 4K<br />en 24 horas</h3>
+              <h3>Impresión en alta resolución<br />listo en 24 horas</h3>
               <p>Banners, viniles adhesivos laminados, roll screens y etiquetas troqueladas listas al día siguiente.</p>
-              <a href="#tienda" class="btn-add-cart" style="width:auto;padding:0.55rem 1.15rem;display:inline-flex;">Ver catálogo completo →</a>
+              <a href="#tienda" class="btn-add-cart" data-jump-cat="TODOS" style="width:auto;padding:0.55rem 1.15rem;display:inline-flex;">Ver catálogo completo →</a>
             </div>
             <div class="split-banner-img">
               <img src="fotos/foto-vinil-vitrina.jpg" alt="Viniles adhesivos y rotulación comercial" loading="lazy" />
@@ -3427,7 +3427,7 @@
             <div>
               <h3>Combos para<br />Ferias y Negocios</h3>
               <p>Roll Screen + Módulo Publicitario + Tarjetas. Envíos seguros a todo el Perú.</p>
-              <a href="displays-estructuras-publicitarias/" class="btn-add-cart" style="width:auto;padding:0.55rem 1.15rem;display:inline-flex;text-decoration:none;">Ver Displays →</a>
+              <a href="displays-estructuras-publicitarias/" class="btn-add-cart" data-jump-cat="Roll Screens y Displays" style="width:auto;padding:0.55rem 1.15rem;display:inline-flex;text-decoration:none;">Ver Displays →</a>
             </div>
             <div class="split-banner-img">
               <img src="fotos/foto-display-wall.jpg" alt="Displays y módulos publicitarios" loading="lazy" />
@@ -3497,23 +3497,23 @@
         <h2 class="sec-title-center" style="text-transform:none;">NUESTROS MATERIALES y ACABADOS</h2>
         <p class="sec-sub-center">Trabajamos con insumos de primera calidad para ofrecerte impresiones duraderas y profesionales.</p>
         <div class="materials-grid">
-          <a href="gigantografias-lima/" class="material-tile" style="background:#3B5998;text-decoration:none;">
+          <a href="gigantografias-lima/" class="material-tile" data-jump-cat="Banners y Lonas" style="background:#3B5998;text-decoration:none;">
             <strong>LONA 12 OZ &amp; 13 OZ</strong>
             <span>Mate, Frontlit y Blackout</span>
           </a>
-          <a href="viniles-adhesivos-stickers/" class="material-tile" style="background:#0F4C29;text-decoration:none;">
+          <a href="viniles-adhesivos-stickers/" class="material-tile" data-jump-cat="Viniles Adhesivos" style="background:#0F4C29;text-decoration:none;">
             <strong>VINIL PREMIUM</strong>
             <span>Laminado, Pavonado y Microperforado</span>
           </a>
-          <a href="displays-estructuras-publicitarias/" class="material-tile" style="background:#6CB229;text-decoration:none;">
+          <a href="displays-estructuras-publicitarias/" class="material-tile" data-jump-cat="Roll Screens y Displays" style="background:#6CB229;text-decoration:none;">
             <strong>DISPLAYS PRO</strong>
             <span>Roll Screen, X-Banner y Counters</span>
           </a>
-          <a href="letreros-pvc-foam-acrilico/" class="material-tile" style="background:#0B5FA5;text-decoration:none;">
+          <a href="letreros-pvc-foam-acrilico/" class="material-tile" data-jump-cat="Rígidos y Señalética" style="background:#0B5FA5;text-decoration:none;">
             <strong>PVC &amp; CELTEX</strong>
             <span>Señalética, Foam, MDF y Canvas</span>
           </a>
-          <a href="imprenta-tarjetas-volantes/" class="material-tile" style="background:#D9262E;text-decoration:none;">
+          <a href="imprenta-tarjetas-volantes/" class="material-tile" data-jump-cat="Imprenta" style="background:#D9262E;text-decoration:none;">
             <strong>OFFSET FULL COLOR</strong>
             <span>Tarjetas, Volantes y Stickers</span>
           </a>
@@ -3542,7 +3542,7 @@
           <ul>
             <li><a href="#inicio">Inicio</a></li>
             <li><a href="#categorias">Categorías</a></li>
-            <li><a href="#tienda">Catálogo completo</a></li>
+            <li><a href="#tienda" data-jump-cat="TODOS">Catálogo completo</a></li>
             <li><a href="#beneficios">Nuestros beneficios</a></li>
             <li><a href="./gigantografias-lima/#preguntas-frecuentes">Gigantografías en Lima (FAQ)</a></li>
           </ul>
@@ -3642,29 +3642,29 @@
       <button type="button" class="drawer-close" data-close-drawers aria-label="Cerrar menú" style="width:30px;height:30px;font-size:1.1rem;">×</button>
     </div>
     <div class="drawer-body" style="padding:0.8rem 0.85rem;gap:0.48rem;">
-      <a href="#tienda" class="btn-add-cart" data-close-drawers style="min-height:38px;font-size:0.72rem;text-decoration:none;display:inline-flex;">🛍️ Ver toda la tienda</a>
+      <a href="#tienda" class="btn-add-cart" data-jump-cat="TODOS" style="min-height:38px;font-size:0.72rem;text-decoration:none;display:inline-flex;">🛍️ Ver toda la tienda</a>
       <div class="mob-menu-section">Categorías</div>
-      <a href="gigantografias-lima/" class="mob-nav-item" style="text-decoration:none;color:inherit;">
+      <a href="gigantografias-lima/" class="mob-nav-item" data-jump-cat="Banners y Lonas" style="text-decoration:none;color:inherit;">
         <span class="mob-nav-left"><span class="mob-nav-ico">🖼️</span><span>Banners y Lonas</span></span>
         <span class="mob-nav-right"><span>›</span></span>
       </a>
-      <a href="viniles-adhesivos-stickers/" class="mob-nav-item" style="text-decoration:none;color:inherit;">
+      <a href="viniles-adhesivos-stickers/" class="mob-nav-item" data-jump-cat="Viniles Adhesivos" style="text-decoration:none;color:inherit;">
         <span class="mob-nav-left"><span class="mob-nav-ico">✨</span><span>Viniles Adhesivos</span></span>
         <span class="mob-nav-right"><span>›</span></span>
       </a>
-      <a href="displays-estructuras-publicitarias/" class="mob-nav-item" style="text-decoration:none;color:inherit;">
+      <a href="displays-estructuras-publicitarias/" class="mob-nav-item" data-jump-cat="Roll Screens y Displays" style="text-decoration:none;color:inherit;">
         <span class="mob-nav-left"><span class="mob-nav-ico">🪧</span><span>Roll Screens y Displays</span></span>
         <span class="mob-nav-right"><span>›</span></span>
       </a>
-      <a href="letreros-pvc-foam-acrilico/" class="mob-nav-item" style="text-decoration:none;color:inherit;">
+      <a href="letreros-pvc-foam-acrilico/" class="mob-nav-item" data-jump-cat="Rígidos y Señalética" style="text-decoration:none;color:inherit;">
         <span class="mob-nav-left"><span class="mob-nav-ico">🛡️</span><span>Rígidos y Señalética</span></span>
         <span class="mob-nav-right"><span>›</span></span>
       </a>
-      <a href="imprenta-tarjetas-volantes/" class="mob-nav-item" style="text-decoration:none;color:inherit;">
+      <a href="imprenta-tarjetas-volantes/" class="mob-nav-item" data-jump-cat="Imprenta" style="text-decoration:none;color:inherit;">
         <span class="mob-nav-left"><span class="mob-nav-ico">🖨️</span><span>Imprenta</span></span>
         <span class="mob-nav-right"><span>›</span></span>
       </a>
-      <a href="servicio-instalacion-publicitaria/" class="mob-nav-item" style="text-decoration:none;color:inherit;">
+      <a href="servicio-instalacion-publicitaria/" class="mob-nav-item" data-jump-cat="Instalaciones" style="text-decoration:none;color:inherit;">
         <span class="mob-nav-left"><span class="mob-nav-ico">🛠️</span><span>Instalaciones</span></span>
         <span class="mob-nav-right"><span>›</span></span>
       </a>
@@ -3770,8 +3770,8 @@
         imagen: "fotos/banner-blackout-13oz.jpg",
         descripcion: "Lona bloqueadora de luz de 13 oz con alma negra (cero trasluz). Impresión HD ideal para exteriores.",
         variantes: [
-          { label: "Hasta 2 m² (pedido mínimo)", precio: 35.00 },
-          { label: "2 a 10 m² (por m²)", precio: 11.00 },
+          { label: "Hasta 2 m² (pedido mínimo)", precio: 30.00 },
+          { label: "3 a 10 m² (por m²)", precio: 11.00 },
           { label: "10 a 25 m² (por m²)", precio: 10.50 },
           { label: "25 a 50 m² (por m²)", precio: 9.50 },
           { label: "50 a 100 m² (por m²)", precio: 9.00 },
@@ -3790,8 +3790,8 @@
         encuadre: "studio",
         descripcion: "Lona Banner Mate 12 oz de alta resistencia al viento y sol. Ojalillos S/ 1 c/u, termosellado S/ 2/ml, tubos S/ 4/m.",
         variantes: [
-          { label: "Hasta 2 m² (pedido mínimo)", precio: 30.00 },
-          { label: "2 a 10 m² (por m²)", precio: 10.00 },
+          { label: "Hasta 2 m² (pedido mínimo)", precio: 28.00 },
+          { label: "3 a 10 m² (por m²)", precio: 10.00 },
           { label: "10 a 25 m² (por m²)", precio: 9.50 },
           { label: "25 a 50 m² (por m²)", precio: 9.00 },
           { label: "50 a 100 m² (por m²)", precio: 8.50 },
@@ -3810,7 +3810,7 @@
         descripcion: "Lona Frontlit liviana de 7 oz full color. Ideal para promociones, campañas temporales y eventos.",
         variantes: [
           { label: "Hasta 2 m² (pedido mínimo)", precio: 25.00 },
-          { label: "2 a 10 m² (por m²)", precio: 9.00 },
+          { label: "3 a 10 m² (por m²)", precio: 9.00 },
           { label: "10 a 25 m² (por m²)", precio: 8.50 },
           { label: "25 a 50 m² (por m²)", precio: 7.00 },
           { label: "50 a 100 m² (por m²)", precio: 6.00 },
@@ -3838,7 +3838,7 @@
       {
         id: 5,
         categoria: "Viniles Adhesivos",
-        titulo: "VINIL ALTO TRÁNSITO PISOS",
+        titulo: "VINIL ALTO TRÁNSITO",
         badge: "140G PISOS",
         promo: false,
         precioBase: 65.00,
@@ -4093,15 +4093,15 @@
         id: 18,
         categoria: "Roll Screens y Displays",
         titulo: "DISPLAY WALL PLANO",
-        badge: "A MEDIDA",
+        badge: "CON MALETÍN",
         promo: false,
-        precioBase: null,
-        unidad: "",
+        precioBase: 750.00,
+        unidad: "c/u",
         imagen: "fotos/display-wall-plano.jpg",
         encuadre: "studio",
-        descripcion: "Backing publicitario recto de superficie uniforme, perfecto para photocalls y escenarios.",
+        descripcion: "Backing publicitario recto (3.03 × 2.29 m) con estructura aluminio/PVC y maletín de transporte.",
         variantes: [
-          { label: "Medida personalizada (Cotizar)", precio: null }
+          { label: "Plano (3.03 × 2.29 m)", precio: 750.00 }
         ]
       },
       {
@@ -4110,13 +4110,13 @@
         titulo: "DISPLAY AJUSTABLE",
         badge: "REGULABLE",
         promo: false,
-        precioBase: null,
-        unidad: "",
+        precioBase: 550.00,
+        unidad: "c/u",
         imagen: "fotos/display-ajustable.jpg",
         encuadre: "studio",
-        descripcion: "Parante telescópico regulable en ancho y alto que se adapta a diferentes tamaños de banner.",
+        descripcion: "Parante telescópico regulable (1.50×1.40 m hasta 2.40×3.00 m) con estructura aluminio/PVC y maletín.",
         variantes: [
-          { label: "Telescópico regulable (Cotizar)", precio: null }
+          { label: "Regulable (1.50×1.40 a 2.40×3.00 m)", precio: 550.00 }
         ]
       },
             {
@@ -4153,12 +4153,24 @@
           { label: "20×30 cm · 48 und (Celtex 5 mm)", precio: 160.00 },
           { label: "30×40 cm · 12 und (PVC 3 mm)", precio: 75.00 },
           { label: "30×40 cm · 12 und (Celtex 5 mm)", precio: 90.00 },
+          { label: "30×40 cm · 24 und (PVC 3 mm)", precio: 130.00 },
+          { label: "30×40 cm · 24 und (Celtex 5 mm)", precio: 160.00 },
           { label: "30×60 cm · 4 und (PVC 3 mm)", precio: 40.00 },
           { label: "30×60 cm · 4 und (Celtex 5 mm)", precio: 50.00 },
+          { label: "30×60 cm · 8 und (PVC 3 mm)", precio: 75.00 },
+          { label: "30×60 cm · 8 und (Celtex 5 mm)", precio: 90.00 },
+          { label: "30×60 cm · 16 und (PVC 3 mm)", precio: 130.00 },
+          { label: "30×60 cm · 16 und (Celtex 5 mm)", precio: 160.00 },
           { label: "40×60 cm · 4 und (PVC 3 mm)", precio: 45.00 },
           { label: "40×60 cm · 4 und (Celtex 5 mm)", precio: 55.00 },
+          { label: "40×60 cm · 6 und (PVC 3 mm)", precio: 75.00 },
+          { label: "40×60 cm · 6 und (Celtex 5 mm)", precio: 90.00 },
+          { label: "40×60 cm · 12 und (PVC 3 mm)", precio: 130.00 },
+          { label: "40×60 cm · 12 und (Celtex 5 mm)", precio: 160.00 },
           { label: "60×80 cm · 2 und (PVC 3 mm)", precio: 45.00 },
           { label: "60×80 cm · 2 und (Celtex 5 mm)", precio: 55.00 },
+          { label: "60×80 cm · 4 und (PVC 3 mm)", precio: 90.00 },
+          { label: "60×80 cm · 4 und (Celtex 5 mm)", precio: 110.00 },
           { label: "60×80 cm · 6 und (PVC 3 mm)", precio: 130.00 },
           { label: "60×80 cm · 6 und (Celtex 5 mm)", precio: 160.00 }
         ]
@@ -4171,7 +4183,8 @@
         promo: false,
         precioBase: null,
         unidad: "",
-        imagen: "fotos/12-foam-mdf.svg",
+        imagen: "fotos/figuras-foam-mdf.jpg",
+        encuadre: "studio",
         descripcion: "Corte y troquelado en Foam 5 mm y MDF para marcos selfie, figuras promocionales y letras corpóreas.",
         variantes: [
           { label: "Diseño y medida a pedido (Cotizar)", precio: null }
@@ -4643,8 +4656,11 @@
 
       document.getElementById("cartCountBadge").textContent = String(totalItems);
       document.getElementById("drawerCartCount").textContent = String(totalItems);
+      const floatingTotal = totalPrice > 0
+        ? `${fmtSoles(totalPrice)}${hasQuoteOnly ? "+" : ""}`
+        : "A cotizar";
       document.getElementById("floatingCartLabel").textContent = totalItems > 0
-        ? `Mi Pedido (${totalItems}) · ${fmtSoles(totalPrice)}`
+        ? `Mi Pedido (${totalItems}) · ${floatingTotal}`
         : "Mi Pedido (0)";
       document.getElementById("cartTotalValue").textContent = totalPrice > 0
         ? `${fmtSoles(totalPrice)}${hasQuoteOnly ? " +" : ""}`
@@ -4720,12 +4736,12 @@
       }
       wrap.innerHTML = favProducts.map(p => `
         <div class="cart-item">
-          <div class="cart-item-img ${p.encuadre === "studio" ? "is-studio" : ""}">
+          <div class="cart-item-img ${p.encuadre === "studio" ? "is-studio" : ""}" data-open-fav="${p.id}" style="cursor:pointer;">
             <img src="${escapeHtml(p.imagen)}" alt="${escapeHtml(p.titulo)}" />
           </div>
           <div>
             <div class="cart-item-top">
-              <div class="cart-item-title">${escapeHtml(p.titulo)}</div>
+              <div class="cart-item-title" data-open-fav="${p.id}" style="cursor:pointer;">${escapeHtml(p.titulo)}</div>
               <button type="button" class="cart-item-remove" data-fav-id="${p.id}" aria-label="Quitar">×</button>
             </div>
             <div class="cart-item-var">${escapeHtml(p.categoria)} · ${fmtSoles(p.variantes[0].precio)}</div>
@@ -5382,13 +5398,36 @@
         if (closeBtn) { closeAllDrawers(); return; }
 
         const navBtn = e.target.closest("[data-nav-cat]");
-        if (navBtn) { selectCategory(navBtn.dataset.navCat, true); return; }
+        if (navBtn) {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+          e.preventDefault();
+          if (navBtn.dataset.scrollTop === "1") {
+            selectCategory("TODOS", false);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          } else {
+            selectCategory(navBtn.dataset.navCat, true);
+          }
+          return;
+        }
 
         const tabBtn = e.target.closest("[data-tab-cat]");
         if (tabBtn) { selectCategory(tabBtn.dataset.tabCat, false); return; }
 
         const jumpBtn = e.target.closest("[data-jump-cat]");
-        if (jumpBtn) { closeAllDrawers(); selectCategory(jumpBtn.dataset.jumpCat, true); return; }
+        if (jumpBtn) {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+          e.preventDefault();
+          closeAllDrawers();
+          selectCategory(jumpBtn.dataset.jumpCat, true);
+          return;
+        }
+
+        const openFavEl = e.target.closest("[data-open-fav]");
+        if (openFavEl) {
+          closeAllDrawers();
+          openLightbox(Number(openFavEl.dataset.openFav), 0, 0);
+          return;
+        }
 
         const favBtn = e.target.closest("[data-fav-id]");
         if (favBtn) { e.stopPropagation(); toggleFav(Number(favBtn.dataset.favId)); return; }
