@@ -1720,6 +1720,12 @@
       border: 1px solid #d5d5d5;
       border-radius: 6px;
       overflow: hidden;
+      background: var(--white);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .qty-mini:focus-within {
+      border-color: var(--green-mid);
+      box-shadow: 0 0 0 2px rgba(45, 27, 142, 0.15);
     }
     .qty-mini button {
       width: 28px;
@@ -1729,8 +1735,33 @@
       color: var(--ink);
       font-weight: 800;
       cursor: pointer;
+      flex-shrink: 0;
     }
-    .qty-mini span { min-width: 28px; text-align: center; font-size: 0.8rem; font-weight: 800; }
+    .qty-mini span { min-width: 28px; padding: 0 6px; text-align: center; font-size: 0.8rem; font-weight: 800; white-space: nowrap; }
+    .qty-mini-input {
+      width: 44px;
+      height: 28px;
+      border: none;
+      background: transparent;
+      text-align: center;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--ink);
+      outline: none;
+      padding: 0 3px;
+      -moz-appearance: textfield;
+    }
+    .qty-mini-input::-webkit-outer-spin-button,
+    .qty-mini-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+    .qty-mini-unit {
+      min-width: auto !important;
+      padding: 0 6px 0 0 !important;
+      font-size: 0.72rem !important;
+      font-weight: 700 !important;
+      color: var(--muted);
+      user-select: none;
+    }
     .cart-item-price { font-size: 0.88rem; font-weight: 800; color: var(--green-mid); }
 
     .drawer-foot {
@@ -2584,7 +2615,7 @@
             <button type="button" class="store-tab" data-tab-cat="Instalaciones"><span>Instalaciones</span></button>
           </div>
           <div class="store-meta-right">
-            <span id="resultsCount" class="results-count">32 productos</span>
+            <span id="resultsCount" class="results-count">39 productos</span>
             <select id="sortSelect" class="sort-select" aria-label="Ordenar productos">
               <option value="featured">Destacados</option>
               <option value="price-asc">Precio: menor a mayor</option>
@@ -2614,7 +2645,7 @@
               <select id="cat-var-1" class="variant-select" data-var-select="1" data-price-target="cat-price-1" aria-label="Elegir medida o presentación"><option value="0">Hasta 2 m² (pedido mínimo) — S/ 30.00</option><option value="1">3 a 10 m² (por m²) — S/ 11.00</option><option value="2">10 a 25 m² (por m²) — S/ 10.50</option><option value="3">25 a 50 m² (por m²) — S/ 9.50</option><option value="4">50 a 100 m² (por m²) — S/ 9.00</option><option value="5">100+ m² (por m²) — S/ 8.50</option></select>
               <div class="product-price-row">
                 <span id="cat-price-1" class="product-price">S/ 30.00</span>
-                <span class="product-price-unit">/ m²</span>
+                <span id="cat-price-1-unit" class="product-price-unit">mín. hasta 2 m²</span>
               </div>
               <div class="fulfill-chips">
                 <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Delivery</span>
@@ -2639,7 +2670,7 @@
               <select id="cat-var-2" class="variant-select" data-var-select="2" data-price-target="cat-price-2" aria-label="Elegir medida o presentación"><option value="0">Hasta 2 m² (pedido mínimo) — S/ 28.00</option><option value="1">3 a 10 m² (por m²) — S/ 10.00</option><option value="2">10 a 25 m² (por m²) — S/ 9.50</option><option value="3">25 a 50 m² (por m²) — S/ 9.00</option><option value="4">50 a 100 m² (por m²) — S/ 8.50</option><option value="5">100+ m² (por m²) — S/ 8.00</option></select>
               <div class="product-price-row">
                 <span id="cat-price-2" class="product-price">S/ 28.00</span>
-                <span class="product-price-unit">/ m²</span>
+                <span id="cat-price-2-unit" class="product-price-unit">mín. hasta 2 m²</span>
               </div>
               <div class="fulfill-chips">
                 <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Delivery</span>
@@ -2664,7 +2695,7 @@
               <select id="cat-var-3" class="variant-select" data-var-select="3" data-price-target="cat-price-3" aria-label="Elegir medida o presentación"><option value="0">Hasta 2 m² (pedido mínimo) — S/ 25.00</option><option value="1">3 a 10 m² (por m²) — S/ 9.00</option><option value="2">10 a 25 m² (por m²) — S/ 8.50</option><option value="3">25 a 50 m² (por m²) — S/ 7.00</option><option value="4">50 a 100 m² (por m²) — S/ 6.00</option><option value="5">100+ m² (por m²) — S/ 5.00</option></select>
               <div class="product-price-row">
                 <span id="cat-price-3" class="product-price">S/ 25.00</span>
-                <span class="product-price-unit">/ m²</span>
+                <span id="cat-price-3-unit" class="product-price-unit">mín. hasta 2 m²</span>
               </div>
               <div class="fulfill-chips">
                 <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Delivery</span>
@@ -2702,6 +2733,30 @@
               </div>
             </div>
           </article>
+          <article class="product-card" data-pid="37" data-img-idx="0">
+            <div class="product-media" data-zoom-id="37" title="Click para ampliar">
+              <span class="badge-red">CAJA DE LUZ</span>
+              <button type="button" class="fav-btn" data-fav-id="37" aria-label="Guardar en favoritos">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+              <img src="fotos/05-caja-luz-led.svg" alt="LONA TRASLÚCIDA" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-brand">Banners y Lonas</div>
+              <h3 class="product-title">LONA TRASLÚCIDA</h3>
+              <div style="font-size:0.71rem;color:var(--muted);font-weight:500;">Por m² según medida (Cotizar)</div>
+              <div class="product-price-row">
+                <span id="cat-price-37" class="product-price">A cotizar</span>
+              </div>
+              <div class="fulfill-chips">
+                <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Delivery</span>
+                <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> Recojo en tienda</span>
+              </div>
+              <div class="product-cta">
+                <button type="button" class="btn-add-cart" data-add-id="37" data-select-id="cat-var-37">AGREGAR AL CARRITO</button>
+              </div>
+            </div>
+          </article>
           <article class="product-card" data-pid="4" data-img-idx="0">
             <div class="product-media" data-zoom-id="4" title="Click para ampliar">
               <span class="badge-red">+ LAMINADO</span>
@@ -2728,12 +2783,15 @@
             </div>
           </article>
           <article class="product-card" data-pid="5" data-img-idx="0">
-            <div class="product-media" data-zoom-id="5" title="Click para ampliar">
+            <div class="product-media" data-zoom-id="5" data-gallery="1" title="Click para ampliar">
               <span class="badge-red">140G PISOS</span>
               <button type="button" class="fav-btn" data-fav-id="5" aria-label="Guardar en favoritos">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
               <img src="fotos/vinil-alto-transito.jpg" alt="VINIL ALTO TRÁNSITO" loading="lazy" />
+              <button type="button" class="card-gal-btn prev" data-card-gal="-1" aria-label="Foto anterior"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button type="button" class="card-gal-btn next" data-card-gal="1" aria-label="Foto siguiente"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
+              <div class="card-gal-dots" aria-label="Cambiar foto"><button type="button" class="card-gal-dot is-active" data-card-dot="0" aria-label="Foto 1"></button><button type="button" class="card-gal-dot" data-card-dot="1" aria-label="Foto 2"></button></div>
             </div>
             <div class="product-body">
               <div class="product-brand">Viniles Adhesivos</div>
@@ -2803,12 +2861,15 @@
             </div>
           </article>
           <article class="product-card" data-pid="8" data-img-idx="0">
-            <div class="product-media" data-zoom-id="8" title="Click para ampliar">
+            <div class="product-media" data-zoom-id="8" data-gallery="1" title="Click para ampliar">
               <span class="badge-red">OFICINAS</span>
               <button type="button" class="fav-btn" data-fav-id="8" aria-label="Guardar en favoritos">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
-              <img src="fotos/vinil-pavonado.jpg" alt="VINIL PAVONADO" loading="lazy" />
+              <img src="fotos/vinil-pavonado-cafeteria.jpg" alt="VINIL PAVONADO" loading="lazy" />
+              <button type="button" class="card-gal-btn prev" data-card-gal="-1" aria-label="Foto anterior"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button type="button" class="card-gal-btn next" data-card-gal="1" aria-label="Foto siguiente"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
+              <div class="card-gal-dots" aria-label="Cambiar foto"><button type="button" class="card-gal-dot is-active" data-card-dot="0" aria-label="Foto 1"></button><button type="button" class="card-gal-dot" data-card-dot="1" aria-label="Foto 2"></button></div>
             </div>
             <div class="product-body">
               <div class="product-brand">Viniles Adhesivos</div>
@@ -2877,6 +2938,30 @@
               </div>
               <div class="product-cta">
                 <button type="button" class="btn-add-cart" data-add-id="23" data-select-id="cat-var-23">AGREGAR AL CARRITO</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-pid="41" data-img-idx="0">
+            <div class="product-media" data-zoom-id="41" title="Click para ampliar">
+              <span class="badge-red">CORTE PLOTTER</span>
+              <button type="button" class="fav-btn" data-fav-id="41" aria-label="Guardar en favoritos">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+              <img src="fotos/vinil-ploteado.jpg" alt="VINIL PLOTEADO" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-brand">Viniles Adhesivos</div>
+              <h3 class="product-title">VINIL PLOTEADO</h3>
+              <div style="font-size:0.71rem;color:var(--muted);font-weight:500;">Diseño y medida a pedido (Cotizar)</div>
+              <div class="product-price-row">
+                <span id="cat-price-41" class="product-price">A cotizar</span>
+              </div>
+              <div class="fulfill-chips">
+                <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Delivery</span>
+                <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> Recojo en tienda</span>
+              </div>
+              <div class="product-cta">
+                <button type="button" class="btn-add-cart" data-add-id="41" data-select-id="cat-var-41">AGREGAR AL CARRITO</button>
               </div>
             </div>
           </article>
@@ -3007,7 +3092,7 @@
           </article>
           <article class="product-card" data-pid="15" data-img-idx="0">
             <div class="product-media is-studio" data-zoom-id="15" title="Click para ampliar">
-              <span class="badge-red">A MEDIDA</span>
+              <span class="badge-red">EXTERIORES</span>
               <button type="button" class="fav-btn" data-fav-id="15" aria-label="Guardar en favoritos">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
@@ -3016,10 +3101,10 @@
             <div class="product-body">
               <div class="product-brand">Roll Screens y Displays</div>
               <h3 class="product-title">PARANTE DE FIERRO 2.00 x 1.00 m.</h3>
-              <div style="font-size:0.71rem;color:var(--muted);font-weight:500;">2.00 × 1.00 m (Cotizar según acabado)</div>
+              <div style="font-size:0.71rem;color:var(--muted);font-weight:500;">2.00 × 1.00 m (Banner + estructura)</div>
               <div class="product-price-row">
-                <span id="cat-price-15" class="product-price">A cotizar</span>
-                
+                <span id="cat-price-15" class="product-price">S/ 70.00</span>
+                <span class="product-price-unit">c/u</span>
               </div>
               <div class="fulfill-chips">
                 <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Delivery</span>
@@ -3141,9 +3226,10 @@
             <div class="product-body">
               <div class="product-brand">Roll Screens y Displays</div>
               <h3 class="product-title">RULETA PUBLICITARIA</h3>
-              <div style="font-size:0.71rem;color:var(--muted);font-weight:500;">Personalizada con tu marca (Cotizar)</div>
+              <div style="font-size:0.71rem;color:var(--muted);font-weight:500;">Personalizada con tu marca</div>
               <div class="product-price-row">
-                <span id="cat-price-34" class="product-price">A cotizar</span>
+                <span id="cat-price-34" class="product-price">S/ 240.00</span>
+                <span class="product-price-unit">c/u</span>
               </div>
               <div class="fulfill-chips">
                 <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Delivery</span>
@@ -3178,13 +3264,64 @@
               </div>
             </div>
           </article>
+          <article class="product-card" data-pid="38" data-img-idx="0">
+            <div class="product-media" data-zoom-id="38" title="Click para ampliar">
+              <span class="badge-red">EVENTOS</span>
+              <button type="button" class="fav-btn" data-fav-id="38" aria-label="Guardar en favoritos">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+              <img src="fotos/foto-display-wall.jpg" alt="BACKING PUBLICITARIO" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-brand">Roll Screens y Displays</div>
+              <h3 class="product-title">BACKING PUBLICITARIO</h3>
+              <div style="font-size:0.71rem;color:var(--muted);font-weight:500;">Medida personalizada para evento (Cotizar)</div>
+              <div class="product-price-row">
+                <span id="cat-price-38" class="product-price">A cotizar</span>
+              </div>
+              <div class="fulfill-chips">
+                <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Delivery</span>
+                <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> Recojo en tienda</span>
+              </div>
+              <div class="product-cta">
+                <button type="button" class="btn-add-cart" data-add-id="38" data-select-id="cat-var-38">AGREGAR AL CARRITO</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-pid="40" data-img-idx="0">
+            <div class="product-media" data-zoom-id="40" title="Click para ampliar">
+              <span class="badge-red">ALTO IMPACTO</span>
+              <button type="button" class="fav-btn" data-fav-id="40" aria-label="Guardar en favoritos">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+              <img src="fotos/d01-roll-screen-200x100.svg" alt="TÓTEM PUBLICITARIO" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-brand">Roll Screens y Displays</div>
+              <h3 class="product-title">TÓTEM PUBLICITARIO</h3>
+              <div style="font-size:0.71rem;color:var(--muted);font-weight:500;">Diseño y medida a pedido (Cotizar)</div>
+              <div class="product-price-row">
+                <span id="cat-price-40" class="product-price">A cotizar</span>
+              </div>
+              <div class="fulfill-chips">
+                <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Delivery</span>
+                <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> Recojo en tienda</span>
+              </div>
+              <div class="product-cta">
+                <button type="button" class="btn-add-cart" data-add-id="40" data-select-id="cat-var-40">AGREGAR AL CARRITO</button>
+              </div>
+            </div>
+          </article>
           <article class="product-card" data-pid="28" data-img-idx="0">
-            <div class="product-media" data-zoom-id="28" title="Click para ampliar">
+            <div class="product-media" data-zoom-id="28" data-gallery="1" title="Click para ampliar">
               <span class="badge-red">POR LOTE</span>
               <button type="button" class="fav-btn" data-fav-id="28" aria-label="Guardar en favoritos">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
               <img src="fotos/senaletica-pvc-3mm-celtex-5mm.jpg" alt="SEÑALÉTICA PVC 3 mm. y CELTEX 5 mm." loading="lazy" />
+              <button type="button" class="card-gal-btn prev" data-card-gal="-1" aria-label="Foto anterior"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button type="button" class="card-gal-btn next" data-card-gal="1" aria-label="Foto siguiente"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
+              <div class="card-gal-dots" aria-label="Cambiar foto"><button type="button" class="card-gal-dot is-active" data-card-dot="0" aria-label="Foto 1"></button><button type="button" class="card-gal-dot" data-card-dot="1" aria-label="Foto 2"></button></div>
             </div>
             <div class="product-body">
               <div class="product-brand">Rígidos y Señalética</div>
@@ -3253,6 +3390,30 @@
               </div>
               <div class="product-cta">
                 <button type="button" class="btn-add-cart" data-add-id="30" data-select-id="cat-var-30">AGREGAR AL CARRITO</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-pid="39" data-img-idx="0">
+            <div class="product-media" data-zoom-id="39" title="Click para ampliar">
+              <span class="badge-red">LED / CAJA LUZ</span>
+              <button type="button" class="fav-btn" data-fav-id="39" aria-label="Guardar en favoritos">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+              <img src="fotos/06-letras-3d-led.svg" alt="LETREROS LUMINOSOS" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-brand">Rígidos y Señalética</div>
+              <h3 class="product-title">LETREROS LUMINOSOS</h3>
+              <div style="font-size:0.71rem;color:var(--muted);font-weight:500;">Diseño y medida a pedido (Cotizar)</div>
+              <div class="product-price-row">
+                <span id="cat-price-39" class="product-price">A cotizar</span>
+              </div>
+              <div class="fulfill-chips">
+                <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Delivery</span>
+                <span class="fulfill-chip"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> Recojo en tienda</span>
+              </div>
+              <div class="product-cta">
+                <button type="button" class="btn-add-cart" data-add-id="39" data-select-id="cat-var-39">AGREGAR AL CARRITO</button>
               </div>
             </div>
           </article>
@@ -3360,12 +3521,15 @@
             </div>
           </article>
           <article class="product-card" data-pid="26" data-img-idx="0">
-            <div class="product-media" data-zoom-id="26" title="Click para ampliar">
+            <div class="product-media" data-zoom-id="26" data-gallery="1" title="Click para ampliar">
               <span class="badge-red">ROLLO 1.52 M</span>
               <button type="button" class="fav-btn" data-fav-id="26" aria-label="Guardar en favoritos">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
-              <img src="fotos/backlit-film.jpg" alt="BACKLIT FILM (CAJAS DE LUZ)" loading="lazy" />
+              <img src="fotos/backlit-film-2.jpg" alt="BACKLIT FILM (CAJAS DE LUZ)" loading="lazy" />
+              <button type="button" class="card-gal-btn prev" data-card-gal="-1" aria-label="Foto anterior"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button type="button" class="card-gal-btn next" data-card-gal="1" aria-label="Foto siguiente"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
+              <div class="card-gal-dots" aria-label="Cambiar foto"><button type="button" class="card-gal-dot is-active" data-card-dot="0" aria-label="Foto 1"></button><button type="button" class="card-gal-dot" data-card-dot="1" aria-label="Foto 2"></button></div>
             </div>
             <div class="product-body">
               <div class="product-brand">Banners y Lonas</div>
@@ -3385,12 +3549,15 @@
             </div>
           </article>
           <article class="product-card" data-pid="25" data-img-idx="0">
-            <div class="product-media" data-zoom-id="25" title="Click para ampliar">
+            <div class="product-media" data-zoom-id="25" data-gallery="1" title="Click para ampliar">
               <span class="badge-red">CORPORATIVO</span>
               <button type="button" class="fav-btn" data-fav-id="25" aria-label="Guardar en favoritos">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
               <img src="fotos/fotochecks-pvc-credenciales.jpg" alt="FOTOCHECKS PVC, CREDENCIALES e IMANTADOS" loading="lazy" />
+              <button type="button" class="card-gal-btn prev" data-card-gal="-1" aria-label="Foto anterior"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button type="button" class="card-gal-btn next" data-card-gal="1" aria-label="Foto siguiente"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
+              <div class="card-gal-dots" aria-label="Cambiar foto"><button type="button" class="card-gal-dot is-active" data-card-dot="0" aria-label="Foto 1"></button><button type="button" class="card-gal-dot" data-card-dot="1" aria-label="Foto 2"></button></div>
             </div>
             <div class="product-body">
               <div class="product-brand">Imprenta</div>
@@ -3415,7 +3582,7 @@
               <button type="button" class="fav-btn" data-fav-id="31" aria-label="Guardar en favoritos">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
-              <img src="fotos/foto-vinil-vitrina.jpg" alt="INSTALACIÓN DE VINILES y VITRINAS" loading="lazy" />
+              <img src="fotos/instalacion-viniles-vitrinas.jpg" alt="INSTALACIÓN DE VINILES y VITRINAS" loading="lazy" />
             </div>
             <div class="product-body">
               <div class="product-brand">Instalaciones</div>
@@ -3764,10 +3931,11 @@
           <div id="lbVariantsList" class="lb-options-list"></div>
           <div class="lb-summary-bar">
             <div style="display:flex;align-items:center;gap:0.55rem;">
-              <span style="font-size:0.74rem;font-weight:700;color:var(--muted);">Cantidad:</span>
+              <span id="lbQtyLabel" style="font-size:0.74rem;font-weight:700;color:var(--muted);">Cantidad:</span>
               <div class="qty-mini">
                 <button id="lbQtyMinus" type="button" aria-label="Restar">−</button>
-                <span id="lbQtyVal">1</span>
+                <input id="lbQtyVal" type="text" inputmode="decimal" class="qty-mini-input" value="1" aria-label="Cantidad" />
+                <span id="lbQtyUnit" class="qty-mini-unit" style="display:none;"></span>
                 <button id="lbQtyPlus" type="button" aria-label="Sumar">+</button>
               </div>
             </div>
@@ -3818,15 +3986,16 @@
         promo: false,
         precioBase: 11.00,
         unidad: "/ m²",
+        escalaUnidad: "m²",
         imagen: "fotos/banner-blackout-13oz.jpg",
         descripcion: "Lona bloqueadora de luz de 13 oz con alma negra (cero trasluz). Impresión HD ideal para exteriores.",
         variantes: [
-          { label: "Hasta 2 m² (pedido mínimo)", precio: 30.00 },
-          { label: "3 a 10 m² (por m²)", precio: 11.00 },
-          { label: "10 a 25 m² (por m²)", precio: 10.50 },
-          { label: "25 a 50 m² (por m²)", precio: 9.50 },
-          { label: "50 a 100 m² (por m²)", precio: 9.00 },
-          { label: "100+ m² (por m²)", precio: 8.50 }
+          { label: "Hasta 2 m² (pedido mínimo)", precio: 30.00, minQty: 1, maxQty: 2, fijo: true },
+          { label: "3 a 10 m² (por m²)", precio: 11.00, minQty: 3, maxQty: 9 },
+          { label: "10 a 25 m² (por m²)", precio: 10.50, minQty: 10, maxQty: 24 },
+          { label: "25 a 50 m² (por m²)", precio: 9.50, minQty: 25, maxQty: 49 },
+          { label: "50 a 100 m² (por m²)", precio: 9.00, minQty: 50, maxQty: 99 },
+          { label: "100+ m² (por m²)", precio: 8.50, minQty: 100, maxQty: Infinity }
         ]
       },
       {
@@ -3837,16 +4006,17 @@
         promo: true,
         precioBase: 10.00,
         unidad: "/ m²",
+        escalaUnidad: "m²",
         imagen: "fotos/gigantografia-banner-12oz.jpg",
         encuadre: "studio",
         descripcion: "Lona Banner Mate 12 oz de alta resistencia al viento y sol. Ojalillos S/ 1 c/u, termosellado S/ 2/ml, tubos S/ 4/m.",
         variantes: [
-          { label: "Hasta 2 m² (pedido mínimo)", precio: 28.00 },
-          { label: "3 a 10 m² (por m²)", precio: 10.00 },
-          { label: "10 a 25 m² (por m²)", precio: 9.50 },
-          { label: "25 a 50 m² (por m²)", precio: 9.00 },
-          { label: "50 a 100 m² (por m²)", precio: 8.50 },
-          { label: "100+ m² (por m²)", precio: 8.00 }
+          { label: "Hasta 2 m² (pedido mínimo)", precio: 28.00, minQty: 1, maxQty: 2, fijo: true },
+          { label: "3 a 10 m² (por m²)", precio: 10.00, minQty: 3, maxQty: 9 },
+          { label: "10 a 25 m² (por m²)", precio: 9.50, minQty: 10, maxQty: 24 },
+          { label: "25 a 50 m² (por m²)", precio: 9.00, minQty: 25, maxQty: 49 },
+          { label: "50 a 100 m² (por m²)", precio: 8.50, minQty: 50, maxQty: 99 },
+          { label: "100+ m² (por m²)", precio: 8.00, minQty: 100, maxQty: Infinity }
         ]
       },
       {
@@ -3857,15 +4027,16 @@
         promo: false,
         precioBase: 9.00,
         unidad: "/ m²",
+        escalaUnidad: "m²",
         imagen: "fotos/banner-delgado-7oz.jpg",
         descripcion: "Lona Frontlit liviana de 7 oz full color. Ideal para promociones, campañas temporales y eventos.",
         variantes: [
-          { label: "Hasta 2 m² (pedido mínimo)", precio: 25.00 },
-          { label: "3 a 10 m² (por m²)", precio: 9.00 },
-          { label: "10 a 25 m² (por m²)", precio: 8.50 },
-          { label: "25 a 50 m² (por m²)", precio: 7.00 },
-          { label: "50 a 100 m² (por m²)", precio: 6.00 },
-          { label: "100+ m² (por m²)", precio: 5.00 }
+          { label: "Hasta 2 m² (pedido mínimo)", precio: 25.00, minQty: 1, maxQty: 2, fijo: true },
+          { label: "3 a 10 m² (por m²)", precio: 9.00, minQty: 3, maxQty: 9 },
+          { label: "10 a 25 m² (por m²)", precio: 8.50, minQty: 10, maxQty: 24 },
+          { label: "25 a 50 m² (por m²)", precio: 7.00, minQty: 25, maxQty: 49 },
+          { label: "50 a 100 m² (por m²)", precio: 6.00, minQty: 50, maxQty: 99 },
+          { label: "100+ m² (por m²)", precio: 5.00, minQty: 100, maxQty: Infinity }
         ]
       },
       {
@@ -3887,6 +4058,20 @@
         ]
       },
       {
+        id: 37,
+        categoria: "Banners y Lonas",
+        titulo: "LONA TRASLÚCIDA",
+        badge: "CAJA DE LUZ",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/05-caja-luz-led.svg",
+        descripcion: "Lona traslúcida retroiluminada de alta densidad ideal para cajas luminosas, letreros con iluminación LED y avisos nocturnos de gran visibilidad.",
+        variantes: [
+          { label: "Por m² según medida (Cotizar)", precio: null }
+        ]
+      },
+      {
         id: 4,
         categoria: "Viniles Adhesivos",
         titulo: "VINIL ADHESIVO PREMIUM",
@@ -3894,14 +4079,15 @@
         promo: true,
         precioBase: 40.00,
         unidad: "/ ml",
+        escalaUnidad: "ml",
         imagen: "fotos/foto-vinil-vitrina.jpg",
         descripcion: "Vinil Adhesivo Premium + laminado (rollo 1.52 m / 1.48 m imprimible). Se cobra por metro lineal.",
         variantes: [
-          { label: "1 ml (regular)", precio: 40.00 },
-          { label: "2 a 5 ml (por ml)", precio: 35.00 },
-          { label: "5 a 10 ml (por ml)", precio: 33.00 },
-          { label: "10 a 15 ml (por ml)", precio: 31.00 },
-          { label: "15+ ml (por ml)", precio: 28.00 }
+          { label: "1 ml (regular)", precio: 40.00, minQty: 1, maxQty: 1 },
+          { label: "2 a 5 ml (por ml)", precio: 35.00, minQty: 2, maxQty: 4 },
+          { label: "5 a 10 ml (por ml)", precio: 33.00, minQty: 5, maxQty: 9 },
+          { label: "10 a 15 ml (por ml)", precio: 31.00, minQty: 10, maxQty: 14 },
+          { label: "15+ ml (por ml)", precio: 28.00, minQty: 15, maxQty: Infinity }
         ]
       },
       {
@@ -3912,14 +4098,19 @@
         promo: false,
         precioBase: 65.00,
         unidad: "/ ml",
+        escalaUnidad: "ml",
         imagen: "fotos/vinil-alto-transito.jpg",
+        imagenes: [
+          "fotos/vinil-alto-transito.jpg",
+          "fotos/vinil-alto-transito-2.jpg"
+        ],
         descripcion: "Vinil para pisos Alto Tránsito 140 g + laminado antideslizante (rollo 1.52 m).",
         variantes: [
-          { label: "1 ml (regular)", precio: 65.00 },
-          { label: "2 a 5 ml (por ml)", precio: 55.00 },
-          { label: "5 a 10 ml (por ml)", precio: 50.00 },
-          { label: "10 a 15 ml (por ml)", precio: 45.00 },
-          { label: "15+ ml (por ml)", precio: 40.00 }
+          { label: "1 ml (regular)", precio: 65.00, minQty: 1, maxQty: 1 },
+          { label: "2 a 5 ml (por ml)", precio: 55.00, minQty: 2, maxQty: 4 },
+          { label: "5 a 10 ml (por ml)", precio: 50.00, minQty: 5, maxQty: 9 },
+          { label: "10 a 15 ml (por ml)", precio: 45.00, minQty: 10, maxQty: 14 },
+          { label: "15+ ml (por ml)", precio: 40.00, minQty: 15, maxQty: Infinity }
         ]
       },
       {
@@ -3930,14 +4121,15 @@
         promo: false,
         precioBase: 40.00,
         unidad: "/ ml",
+        escalaUnidad: "ml",
         imagen: "fotos/vinil-transparente.jpg",
         descripcion: "Vinil cristal transparente + laminado mate o brillante (rollo 1.52 m) para vidrios y mamparas.",
         variantes: [
-          { label: "1 ml (regular)", precio: 40.00 },
-          { label: "2 a 5 ml (por ml)", precio: 35.00 },
-          { label: "5 a 10 ml (por ml)", precio: 33.00 },
-          { label: "10 a 15 ml (por ml)", precio: 31.00 },
-          { label: "15+ ml (por ml)", precio: 28.00 }
+          { label: "1 ml (regular)", precio: 40.00, minQty: 1, maxQty: 1 },
+          { label: "2 a 5 ml (por ml)", precio: 35.00, minQty: 2, maxQty: 4 },
+          { label: "5 a 10 ml (por ml)", precio: 33.00, minQty: 5, maxQty: 9 },
+          { label: "10 a 15 ml (por ml)", precio: 31.00, minQty: 10, maxQty: 14 },
+          { label: "15+ ml (por ml)", precio: 28.00, minQty: 15, maxQty: Infinity }
         ]
       },
       {
@@ -3948,14 +4140,15 @@
         promo: true,
         precioBase: 35.00,
         unidad: "/ ml",
+        escalaUnidad: "ml",
         imagen: "fotos/vinil-microperforado.jpg",
         descripcion: "Efecto One Way Vision (rollo 1.52 m): publicidad exterior full color manteniendo visibilidad desde dentro.",
         variantes: [
-          { label: "1 ml (regular)", precio: 35.00 },
-          { label: "2 a 5 ml (por ml)", precio: 30.00 },
-          { label: "5 a 10 ml (por ml)", precio: 29.00 },
-          { label: "10 a 15 ml (por ml)", precio: 28.00 },
-          { label: "15+ ml (por ml)", precio: 25.00 }
+          { label: "1 ml (regular)", precio: 35.00, minQty: 1, maxQty: 1 },
+          { label: "2 a 5 ml (por ml)", precio: 30.00, minQty: 2, maxQty: 4 },
+          { label: "5 a 10 ml (por ml)", precio: 29.00, minQty: 5, maxQty: 9 },
+          { label: "10 a 15 ml (por ml)", precio: 28.00, minQty: 10, maxQty: 14 },
+          { label: "15+ ml (por ml)", precio: 25.00, minQty: 15, maxQty: Infinity }
         ]
       },
       {
@@ -3966,13 +4159,18 @@
         promo: false,
         precioBase: 45.00,
         unidad: "/ ml",
-        imagen: "fotos/vinil-pavonado.jpg",
+        escalaUnidad: "ml",
+        imagen: "fotos/vinil-pavonado-cafeteria.jpg",
+        imagenes: [
+          "fotos/vinil-pavonado-cafeteria.jpg",
+          "fotos/vinil-pavonado.jpg"
+        ],
         descripcion: "Efecto vidrio arenado/esmerilado para privacidad en oficinas, consultorios y mamparas.",
         variantes: [
-          { label: "1 ml (regular)", precio: 45.00 },
-          { label: "2 a 5 ml (por ml)", precio: 40.00 },
-          { label: "5 a 10 ml (por ml)", precio: 37.00 },
-          { label: "15+ ml (por ml)", precio: 30.00 }
+          { label: "1 ml (regular)", precio: 45.00, minQty: 1, maxQty: 1 },
+          { label: "2 a 5 ml (por ml)", precio: 40.00, minQty: 2, maxQty: 4 },
+          { label: "5 a 10 ml (por ml)", precio: 37.00, minQty: 5, maxQty: 14 },
+          { label: "15+ ml (por ml)", precio: 30.00, minQty: 15, maxQty: Infinity }
         ]
       },
       {
@@ -3983,12 +4181,13 @@
         promo: false,
         precioBase: 45.00,
         unidad: "/ ml",
+        escalaUnidad: "ml",
         imagen: "fotos/vinil-blackout.jpg",
         descripcion: "Vinil adhesivo con reverso negro 100% opaco que cubre gráficas previas sin traslucir.",
         variantes: [
-          { label: "1 ml (regular)", precio: 45.00 },
-          { label: "2 a 5 ml (por ml)", precio: 40.00 },
-          { label: "15+ ml (por ml)", precio: 30.00 }
+          { label: "1 ml (regular)", precio: 45.00, minQty: 1, maxQty: 1 },
+          { label: "2 a 5 ml (por ml)", precio: 40.00, minQty: 2, maxQty: 14 },
+          { label: "15+ ml (por ml)", precio: 30.00, minQty: 15, maxQty: Infinity }
         ]
       },
       {
@@ -4023,6 +4222,20 @@
           { label: "9×9 cm Laminado (1,000 und)", precio: 195.00 },
           { label: "10×10 cm Estándar (1,000 und)", precio: 180.00 },
           { label: "10×10 cm Laminado (1,000 und)", precio: 225.00 }
+        ]
+      },
+      {
+        id: 41,
+        categoria: "Viniles Adhesivos",
+        titulo: "VINIL PLOTEADO",
+        badge: "CORTE PLOTTER",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/vinil-ploteado.jpg",
+        descripcion: "Corte en plotter de vinil adhesivo de colores sólidos, letras, logotipos y siluetas con papel transfer listo para aplicar en vidrios, vitrinas, vehículos y paredes.",
+        variantes: [
+          { label: "Diseño y medida a pedido (Cotizar)", precio: null }
         ]
       },
       {
@@ -4116,15 +4329,15 @@
         id: 15,
         categoria: "Roll Screens y Displays",
         titulo: "PARANTE DE FIERRO 2.00 x 1.00 m.",
-        badge: "A MEDIDA",
+        badge: "EXTERIORES",
         promo: false,
-        precioBase: null,
-        unidad: "",
+        precioBase: 70.00,
+        unidad: "c/u",
         imagen: "fotos/parante-fierro-200x100.jpg",
         encuadre: "studio",
         descripcion: "Estructura metálica resistente de fierro con base estable para exteriores y veredas.",
         variantes: [
-          { label: "2.00 × 1.00 m (Cotizar según acabado)", precio: null }
+          { label: "2.00 × 1.00 m (Banner + estructura)", precio: 70.00 }
         ]
       },
       {
@@ -4194,13 +4407,13 @@
         titulo: "RULETA PUBLICITARIA",
         badge: "ACTIVACIONES",
         promo: false,
-        precioBase: null,
-        unidad: "",
+        precioBase: 240.00,
+        unidad: "c/u",
         imagen: "fotos/ruleta-publicitaria.jpg",
         encuadre: "studio",
         descripcion: "Ruleta promocional con pedestal personalizado full color en vinil adhesivo laminado, ideal para ferias, sorteos y activaciones BTL.",
         variantes: [
-          { label: "Personalizada con tu marca (Cotizar)", precio: null }
+          { label: "Personalizada con tu marca", precio: 240.00 }
         ]
       },
       {
@@ -4219,6 +4432,34 @@
         ]
       },
       {
+        id: 38,
+        categoria: "Roll Screens y Displays",
+        titulo: "BACKING PUBLICITARIO",
+        badge: "EVENTOS",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/foto-display-wall.jpg",
+        descripcion: "Backing publicitario de gran formato con estructura resistente e impresión full color HD, ideal para eventos corporativos, conferencias, lanzamientos y photocalls.",
+        variantes: [
+          { label: "Medida personalizada para evento (Cotizar)", precio: null }
+        ]
+      },
+      {
+        id: 40,
+        categoria: "Roll Screens y Displays",
+        titulo: "TÓTEM PUBLICITARIO",
+        badge: "ALTO IMPACTO",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/d01-roll-screen-200x100.svg",
+        descripcion: "Tótem publicitario vertical de pie con gráfica full color HD en vinil adhesivo laminado, ideal para puntos de venta, centros comerciales, ferias y recepciones.",
+        variantes: [
+          { label: "Diseño y medida a pedido (Cotizar)", precio: null }
+        ]
+      },
+      {
         id: 28,
         categoria: "Rígidos y Señalética",
         titulo: "SEÑALÉTICA PVC 3 mm. y CELTEX 5 mm.",
@@ -4227,6 +4468,10 @@
         precioBase: 40.00,
         unidad: "lote",
         imagen: "fotos/senaletica-pvc-3mm-celtex-5mm.jpg",
+        imagenes: [
+          "fotos/senaletica-pvc-3mm-celtex-5mm.jpg",
+          "fotos/senaletica-pvc-3mm-celtex-5mm-3.webp"
+        ],
         descripcion: "Señaléticas de seguridad y señalización comercial en PVC 3 mm o Celtex 5 mm con vinil HD.",
         variantes: [
           { label: "20×30 cm · 12 und (PVC 3 mm)", precio: 40.00 },
@@ -4292,6 +4537,20 @@
         descripcion: "Fotolienzos en Canvas 100% algodón 380 g tensados sobre bastidor interno de madera de 2 cm.",
         variantes: [
           { label: "Medida a elección (Cotizar)", precio: null }
+        ]
+      },
+      {
+        id: 39,
+        categoria: "Rígidos y Señalética",
+        titulo: "LETREROS LUMINOSOS",
+        badge: "LED / CAJA LUZ",
+        promo: false,
+        precioBase: null,
+        unidad: "",
+        imagen: "fotos/06-letras-3d-led.svg",
+        descripcion: "Fabricación de letreros luminosos LED, cajas de luz con lona traslúcida o acrílico y letras corpóreas iluminadas para fachadas, locales comerciales y negocios.",
+        variantes: [
+          { label: "Diseño y medida a pedido (Cotizar)", precio: null }
         ]
       },
       {
@@ -4386,7 +4645,11 @@
         promo: false,
         precioBase: 65.00,
         unidad: "/ ml",
-        imagen: "fotos/backlit-film.jpg",
+        imagen: "fotos/backlit-film-2.jpg",
+        imagenes: [
+          "fotos/backlit-film-2.jpg",
+          "fotos/backlit-film.jpg"
+        ],
         descripcion: "Backlit Film translúcido de alta definición para cajas de luz (rollo 1.52 m / 1.48 m imprimible).",
         variantes: [
           { label: "Por metro lineal (rollo 1.52 m)", precio: 65.00 }
@@ -4401,7 +4664,11 @@
         precioBase: null,
         unidad: "",
         imagen: "fotos/fotochecks-pvc-credenciales.jpg",
-        descripcion: "Fotochecks PVC CR80, credenciales enmicadas, lanyards/yoyos e imantados vehiculares.",
+        imagenes: [
+          "fotos/fotochecks-pvc-credenciales.jpg",
+          "fotos/imantados-publicitarios.jpg"
+        ],
+        descripcion: "Fotochecks PVC CR80, credenciales enmicadas, lanyards/yoyos e imantados publicitarios y vehiculares.",
         variantes: [
           { label: "Según cantidad y modelo (Cotizar)", precio: null }
         ]
@@ -4414,7 +4681,7 @@
         promo: false,
         precioBase: null,
         unidad: "",
-        imagen: "fotos/foto-vinil-vitrina.jpg",
+        imagen: "fotos/instalacion-viniles-vitrinas.jpg",
         descripcion: "Instalación profesional de vinil adhesivo, pavonado, microperforado y alto tránsito en vitrinas, mamparas, paredes y pisos.",
         variantes: [
           { label: "Instalación en Lima Metropolitana (Cotizar)", precio: null }
@@ -4446,9 +4713,133 @@
     let carrito = [];
     let favoritos = new Set();
 
+    function isTieredProduct(p) {
+      return Boolean(p && p.escalaUnidad);
+    }
+
+    function roundQty(val, allowDecimal) {
+      const n = Number(val);
+      if (!Number.isFinite(n) || n <= 0) return 0;
+      if (!allowDecimal) return Math.max(1, Math.round(n));
+      return Math.round(n * 100) / 100;
+    }
+
+    function parseQtyInput(raw, allowDecimal) {
+      const cleaned = String(raw || "").trim().replace(",", ".");
+      if (!cleaned) return null;
+      const n = Number(cleaned);
+      if (!Number.isFinite(n) || n <= 0) return null;
+      return roundQty(n, allowDecimal);
+    }
+
+    function getTierForQty(p, qty) {
+      const q = Math.max(0.1, Number(qty) || 1);
+      for (let i = 0; i < p.variantes.length; i++) {
+        const v = p.variantes[i];
+        const nextV = p.variantes[i + 1];
+        if (v.fijo) {
+          if (q <= (v.maxQty ?? 2)) return { variant: v, idx: i };
+        } else if (!nextV) {
+          return { variant: v, idx: i };
+        } else {
+          const nextMin = nextV.minQty ?? Infinity;
+          if (q < nextMin) return { variant: v, idx: i };
+        }
+      }
+      const lastIdx = p.variantes.length - 1;
+      return { variant: p.variantes[lastIdx], idx: lastIdx };
+    }
+
+    function getProductMinFixedPrice(p) {
+      const first = p && p.variantes && p.variantes[0];
+      return first && first.fijo && first.precio !== null ? first.precio : 0;
+    }
+
+    function calcVariantSubtotal(variant, qty, product = null) {
+      const q = Math.max(0.1, Number(qty) || 1);
+      if (!variant || variant.precio === null) return null;
+      if (variant.fijo) return variant.precio;
+      const raw = variant.precio * q;
+      const minFloor = getProductMinFixedPrice(product);
+      return minFloor > 0 ? Math.max(minFloor, raw) : raw;
+    }
+
+    function getCartItemSubtotal(item) {
+      if (item.precio === null || item.precio === undefined) return null;
+      if (item.fijo) return item.precio;
+      const raw = item.precio * item.qty;
+      const minFloor = item.minPrecio || 0;
+      return minFloor > 0 ? Math.max(minFloor, raw) : raw;
+    }
+
+    function getCartItemVarMeta(item) {
+      if (!item.escalaUnidad) return item.variante;
+      if (item.fijo) return `${item.variante} · Tarifa mínima`;
+      return `${item.variante} · ${fmtSoles(item.precio)} / ${item.escalaUnidad}`;
+    }
+
+    function syncCartItemWithCatalog(item) {
+      const p = PRODUCTOS.find(x => x.id === item.id);
+      if (!p) return item;
+      item.titulo = p.titulo;
+      item.imagen = p.imagen;
+      item.encuadre = p.encuadre || "";
+      if (isTieredProduct(p)) {
+        item.qty = Math.max(0.1, roundQty(item.qty, true) || 1);
+        const { variant } = getTierForQty(p, item.qty);
+        item.key = `${p.id}::escala`;
+        item.variante = variant.label;
+        item.precio = variant.precio;
+        item.fijo = Boolean(variant.fijo);
+        item.minPrecio = getProductMinFixedPrice(p);
+        item.escalaUnidad = p.escalaUnidad;
+      } else {
+        item.qty = Math.max(1, roundQty(item.qty, false) || 1);
+        const matched = p.variantes.find(v => v.label === item.variante) || p.variantes[0];
+        if (matched) {
+          item.variante = matched.label;
+          item.precio = matched.precio;
+          item.fijo = Boolean(matched.fijo);
+        }
+        delete item.minPrecio;
+        delete item.escalaUnidad;
+      }
+      return item;
+    }
+
+    function normalizeCart() {
+      const merged = [];
+      carrito.forEach(raw => {
+        if (!raw || typeof raw !== "object") return;
+        const p = PRODUCTOS.find(x => x.id === raw.id);
+        const allowDec = Boolean(p && isTieredProduct(p));
+        const item = { ...raw, qty: Math.max(allowDec ? 0.1 : 1, roundQty(raw.qty, allowDec) || 1) };
+        if (p && isTieredProduct(p)) {
+          const tieredKey = `${p.id}::escala`;
+          const existing = merged.find(m => m.key === tieredKey);
+          if (existing) {
+            existing.qty = roundQty(existing.qty + item.qty, true);
+            syncCartItemWithCatalog(existing);
+          } else {
+            item.key = tieredKey;
+            syncCartItemWithCatalog(item);
+            merged.push(item);
+          }
+        } else {
+          syncCartItemWithCatalog(item);
+          merged.push(item);
+        }
+      });
+      carrito = merged;
+    }
+
     try {
       const savedCart = JSON.parse(localStorage.getItem("igp_v2_cart") || "[]");
-      if (Array.isArray(savedCart)) carrito = savedCart;
+      if (Array.isArray(savedCart)) {
+        carrito = savedCart;
+        normalizeCart();
+        localStorage.setItem("igp_v2_cart", JSON.stringify(carrito));
+      }
       const savedFavs = JSON.parse(localStorage.getItem("igp_v2_favs") || "[]");
       if (Array.isArray(savedFavs)) favoritos = new Set(savedFavs);
     } catch {}
@@ -4560,7 +4951,7 @@
             `}
             <div class="product-price-row">
               <span id="${priceId}" class="product-price">${fmtSoles(firstVar.precio)}</span>
-              ${firstVar.precio !== null && p.unidad ? `<span class="product-price-unit">${escapeHtml(p.unidad)}</span>` : ""}
+              ${firstVar.precio !== null && p.unidad ? `<span id="${priceId}-unit" class="product-price-unit">${escapeHtml(firstVar.fijo ? "mín. hasta 2 m²" : p.unidad)}</span>` : ""}
             </div>
             <div class="fulfill-chips">
               <span class="fulfill-chip">
@@ -4664,39 +5055,95 @@
     // =========================================================================
     // CARRITO + WHATSAPP
     // =========================================================================
-    function addToCart(productId, variantIdx = 0, qty = 1) {
+    function addToCart(productId, variantIdx = 0, qty = null) {
       const p = PRODUCTOS.find(item => item.id === productId);
       if (!p) return;
-      const v = p.variantes[variantIdx] || p.variantes[0];
-      const key = `${p.id}::${v.label}`;
-      const addQty = Math.max(1, Number(qty) || 1);
+      const selectedVar = p.variantes[variantIdx] || p.variantes[0];
+      const tiered = isTieredProduct(p);
+      const rawQty = qty ?? (tiered ? (selectedVar.minQty || 1) : 1);
+      const addQty = Math.max(tiered ? 0.1 : 1, roundQty(rawQty, tiered) || 1);
+      const key = tiered ? `${p.id}::escala` : `${p.id}::${selectedVar.label}`;
       const existing = carrito.find(item => item.key === key);
       if (existing) {
-        existing.qty += addQty;
+        existing.qty = roundQty(existing.qty + addQty, tiered);
+        syncCartItemWithCatalog(existing);
       } else {
-        carrito.push({
+        const newItem = {
           key,
           id: p.id,
           titulo: p.titulo,
           imagen: p.imagen,
           encuadre: p.encuadre || "",
-          variante: v.label,
-          precio: v.precio,
+          variante: selectedVar.label,
+          precio: selectedVar.precio,
+          fijo: Boolean(selectedVar.fijo),
+          escalaUnidad: tiered ? p.escalaUnidad : undefined,
           qty: addQty
-        });
+        };
+        syncCartItemWithCatalog(newItem);
+        carrito.push(newItem);
       }
       saveState();
       renderCartUI();
-      showToast(`✓ Agregado: ${p.titulo}${addQty > 1 ? ` (×${addQty})` : ""}`);
+      const unitTxt = tiered ? ` (${addQty} ${p.escalaUnidad})` : (addQty > 1 ? ` (×${addQty})` : "");
+      showToast(`✓ Agregado: ${p.titulo}${unitTxt}`);
     }
 
     function updateCartQty(key, delta) {
       const idx = carrito.findIndex(item => item.key === key);
       if (idx === -1) return;
-      carrito[idx].qty += delta;
-      if (carrito[idx].qty <= 0) carrito.splice(idx, 1);
+      const allowDec = Boolean(carrito[idx].escalaUnidad);
+      const next = roundQty(carrito[idx].qty + delta, allowDec);
+      if (next <= 0) {
+        carrito.splice(idx, 1);
+      } else {
+        carrito[idx].qty = next;
+        syncCartItemWithCatalog(carrito[idx]);
+      }
       saveState();
       renderCartUI();
+    }
+
+    function updateCartTotalsOnly() {
+      const totalItems = carrito.reduce((acc, it) => acc + (it.escalaUnidad ? 1 : it.qty), 0);
+      const totalPrice = carrito.reduce((acc, it) => {
+        const sub = getCartItemSubtotal(it);
+        return acc + (sub !== null ? sub : 0);
+      }, 0);
+      const hasQuoteOnly = carrito.some(it => it.precio === null);
+
+      document.getElementById("cartCountBadge").textContent = String(totalItems);
+      document.getElementById("drawerCartCount").textContent = String(totalItems);
+      const floatingTotal = totalPrice > 0
+        ? `${fmtSoles(totalPrice)}${hasQuoteOnly ? "+" : ""}`
+        : "A cotizar";
+      document.getElementById("floatingCartLabel").textContent = totalItems > 0
+        ? `Mi Pedido (${totalItems}) · ${floatingTotal}`
+        : "Mi Pedido (0)";
+      document.getElementById("cartTotalValue").textContent = totalPrice > 0
+        ? `${fmtSoles(totalPrice)}${hasQuoteOnly ? " +" : ""}`
+        : (hasQuoteOnly ? "A cotizar" : "S/ 0.00");
+      document.getElementById("cartSendWaBtn").href = buildWhatsAppOrderUrl();
+    }
+
+    function setCartQtyLive(key, rawValue, inputEl) {
+      const item = carrito.find(it => it.key === key);
+      if (!item) return;
+      const allowDec = Boolean(item.escalaUnidad);
+      const parsed = parseQtyInput(rawValue, allowDec);
+      if (parsed === null) return;
+      item.qty = parsed;
+      syncCartItemWithCatalog(item);
+      saveState();
+      const card = inputEl.closest(".cart-item");
+      if (card) {
+        const varEl = card.querySelector(".cart-item-var");
+        const priceEl = card.querySelector(".cart-item-price");
+        const sub = getCartItemSubtotal(item);
+        if (varEl) varEl.textContent = getCartItemVarMeta(item);
+        if (priceEl) priceEl.textContent = sub !== null ? fmtSoles(sub) : "A cotizar";
+      }
+      updateCartTotalsOnly();
     }
 
     function removeFromCart(key) {
@@ -4717,13 +5164,14 @@
         ""
       ];
       carrito.forEach((item, i) => {
-        if (item.precio !== null) {
-          const sub = item.precio * item.qty;
+        const sub = getCartItemSubtotal(item);
+        const qtyTxt = item.escalaUnidad ? `${item.qty} ${item.escalaUnidad}` : `×${item.qty}`;
+        if (sub !== null) {
           total += sub;
-          lines.push(`${i + 1}. *${item.titulo}* (${item.variante}) ×${item.qty} — ${fmtSoles(sub)}`);
+          lines.push(`${i + 1}. *${item.titulo}* (${item.variante}) · ${qtyTxt} — ${fmtSoles(sub)}`);
         } else {
           hasQuoteOnly = true;
-          lines.push(`${i + 1}. *${item.titulo}* (${item.variante}) ×${item.qty} — A cotizar`);
+          lines.push(`${i + 1}. *${item.titulo}* (${item.variante}) · ${qtyTxt} — A cotizar`);
         }
       });
       lines.push("");
@@ -4734,21 +5182,7 @@
     }
 
     function renderCartUI() {
-      const totalItems = carrito.reduce((acc, it) => acc + it.qty, 0);
-      const totalPrice = carrito.reduce((acc, it) => acc + (it.precio !== null ? it.precio * it.qty : 0), 0);
-      const hasQuoteOnly = carrito.some(it => it.precio === null);
-
-      document.getElementById("cartCountBadge").textContent = String(totalItems);
-      document.getElementById("drawerCartCount").textContent = String(totalItems);
-      const floatingTotal = totalPrice > 0
-        ? `${fmtSoles(totalPrice)}${hasQuoteOnly ? "+" : ""}`
-        : "A cotizar";
-      document.getElementById("floatingCartLabel").textContent = totalItems > 0
-        ? `Mi Pedido (${totalItems}) · ${floatingTotal}`
-        : "Mi Pedido (0)";
-      document.getElementById("cartTotalValue").textContent = totalPrice > 0
-        ? `${fmtSoles(totalPrice)}${hasQuoteOnly ? " +" : ""}`
-        : (hasQuoteOnly ? "A cotizar" : "S/ 0.00");
+      updateCartTotalsOnly();
 
       const wrap = document.getElementById("cartItemsWrap");
       if (carrito.length === 0) {
@@ -4760,7 +5194,14 @@
           </div>
         `;
       } else {
-        wrap.innerHTML = carrito.map(item => `
+        wrap.innerHTML = carrito.map(item => {
+          const sub = getCartItemSubtotal(item);
+          const varMeta = getCartItemVarMeta(item);
+          const inputMode = item.escalaUnidad ? "decimal" : "numeric";
+          const unitHtml = item.escalaUnidad
+            ? `<span class="qty-mini-unit">${escapeHtml(item.escalaUnidad)}</span>`
+            : "";
+          return `
           <div class="cart-item">
             <div class="cart-item-img ${item.encuadre === "studio" ? "is-studio" : ""}">
               <img src="${escapeHtml(item.imagen)}" alt="${escapeHtml(item.titulo)}" />
@@ -4770,21 +5211,21 @@
                 <div class="cart-item-title">${escapeHtml(item.titulo)}</div>
                 <button type="button" class="cart-item-remove" data-remove-key="${escapeHtml(item.key)}" aria-label="Quitar">×</button>
               </div>
-              <div class="cart-item-var">${escapeHtml(item.variante)}</div>
+              <div class="cart-item-var">${escapeHtml(varMeta)}</div>
               <div class="cart-item-bottom">
                 <div class="qty-mini">
                   <button type="button" data-qty-key="${escapeHtml(item.key)}" data-qty-delta="-1" aria-label="Restar">−</button>
-                  <span>${item.qty}</span>
+                  <input type="text" inputmode="${inputMode}" class="qty-mini-input" data-qty-input="${escapeHtml(item.key)}" value="${escapeHtml(String(item.qty))}" aria-label="Escribir cantidad" />
+                  ${unitHtml}
                   <button type="button" data-qty-key="${escapeHtml(item.key)}" data-qty-delta="1" aria-label="Sumar">+</button>
                 </div>
-                <div class="cart-item-price">${item.precio !== null ? fmtSoles(item.precio * item.qty) : "A cotizar"}</div>
+                <div class="cart-item-price">${sub !== null ? fmtSoles(sub) : "A cotizar"}</div>
               </div>
             </div>
           </div>
-        `).join("");
+        `;
+        }).join("");
       }
-
-      document.getElementById("cartSendWaBtn").href = buildWhatsAppOrderUrl();
     }
 
     // =========================================================================
@@ -4940,17 +5381,34 @@
       }
     }
 
-    function updateLightboxSummary() {
+    function updateLightboxSummary(skipInputSync = false) {
       const p = PRODUCTOS.find(x => x.id === lbProductId);
       if (!p) return;
+      const tiered = isTieredProduct(p);
+      if (tiered) {
+        lbVariantIdx = getTierForQty(p, lbQty).idx;
+      }
       const v = p.variantes[lbVariantIdx] || p.variantes[0];
-      document.getElementById("lbQtyVal").textContent = String(lbQty);
-      const totalTxt = v.precio !== null ? fmtSoles(v.precio * lbQty) : "A cotizar";
+      const qtyLabelEl = document.getElementById("lbQtyLabel");
+      if (qtyLabelEl) qtyLabelEl.textContent = tiered ? `Cantidad (${p.escalaUnidad}):` : "Cantidad:";
+      const qtyInput = document.getElementById("lbQtyVal");
+      const qtyUnit = document.getElementById("lbQtyUnit");
+      if (qtyInput) {
+        qtyInput.inputMode = tiered ? "decimal" : "numeric";
+        if (!skipInputSync) qtyInput.value = String(lbQty);
+      }
+      if (qtyUnit) {
+        qtyUnit.textContent = tiered ? p.escalaUnidad : "";
+        qtyUnit.style.display = tiered ? "" : "none";
+      }
+      const sub = calcVariantSubtotal(v, lbQty, p);
+      const totalTxt = sub !== null ? fmtSoles(sub) : "A cotizar";
       document.getElementById("lbTotal").textContent = totalTxt;
 
-      const waMsg = v.precio !== null
-        ? `Hola ${CONFIG.nombre} 👋, deseo cotizar:\n• *${p.titulo}*\n• Opción: ${v.label}\n• Cantidad: ${lbQty}\n• Total estimado: ${totalTxt}`
-        : `Hola ${CONFIG.nombre} 👋, deseo cotizar:\n• *${p.titulo}*\n• Opción: ${v.label}\n• Cantidad: ${lbQty}`;
+      const qtyWa = tiered ? `${lbQty} ${p.escalaUnidad}` : String(lbQty);
+      const waMsg = sub !== null
+        ? `Hola ${CONFIG.nombre} 👋, deseo cotizar:\n• *${p.titulo}*\n• Opción: ${v.label}\n• Cantidad: ${qtyWa}\n• Total estimado: ${totalTxt}`
+        : `Hola ${CONFIG.nombre} 👋, deseo cotizar:\n• *${p.titulo}*\n• Opción: ${v.label}\n• Cantidad: ${qtyWa}`;
       document.getElementById("lbWaBtn").href = waUrl(waMsg);
 
       document.querySelectorAll("#lbVariantsList .lb-opt").forEach((btn, idx) => {
@@ -4963,7 +5421,8 @@
       if (!p) return;
       lbProductId = p.id;
       lbVariantIdx = Math.min(Math.max(0, Number(initialVariantIdx) || 0), p.variantes.length - 1);
-      lbQty = 1;
+      const initVar = p.variantes[lbVariantIdx] || p.variantes[0];
+      lbQty = isTieredProduct(p) ? (initVar.minQty || 1) : 1;
       lbImgIdx = Number(initialImgIdx) || 0;
 
       document.getElementById("lbCat").textContent = p.categoria;
@@ -5453,13 +5912,75 @@
         const opt = e.target.closest("[data-lb-var]");
         if (!opt) return;
         lbVariantIdx = Number(opt.dataset.lbVar);
+        const p = PRODUCTOS.find(x => x.id === lbProductId);
+        if (p && isTieredProduct(p)) {
+          const v = p.variantes[lbVariantIdx] || p.variantes[0];
+          const min = v.minQty ?? 1;
+          const max = v.maxQty ?? Infinity;
+          if (lbQty < min || lbQty > max) lbQty = min;
+        }
         updateLightboxSummary();
       });
       document.getElementById("lbQtyMinus").addEventListener("click", () => {
-        if (lbQty > 1) { lbQty -= 1; updateLightboxSummary(); }
+        const p = PRODUCTOS.find(x => x.id === lbProductId);
+        const allowDec = Boolean(p && isTieredProduct(p));
+        const next = roundQty(lbQty - 1, allowDec);
+        lbQty = Math.max(1, next);
+        updateLightboxSummary();
       });
       document.getElementById("lbQtyPlus").addEventListener("click", () => {
-        lbQty += 1; updateLightboxSummary();
+        const p = PRODUCTOS.find(x => x.id === lbProductId);
+        const allowDec = Boolean(p && isTieredProduct(p));
+        lbQty = roundQty(lbQty + 1, allowDec);
+        updateLightboxSummary();
+      });
+      const lbQtyInput = document.getElementById("lbQtyVal");
+      lbQtyInput.addEventListener("focus", () => lbQtyInput.select());
+      lbQtyInput.addEventListener("input", () => {
+        const p = PRODUCTOS.find(x => x.id === lbProductId);
+        const allowDec = Boolean(p && isTieredProduct(p));
+        const parsed = parseQtyInput(lbQtyInput.value, allowDec);
+        if (parsed !== null) {
+          lbQty = parsed;
+          updateLightboxSummary(true);
+        }
+      });
+      lbQtyInput.addEventListener("blur", () => {
+        const p = PRODUCTOS.find(x => x.id === lbProductId);
+        const allowDec = Boolean(p && isTieredProduct(p));
+        const parsed = parseQtyInput(lbQtyInput.value, allowDec);
+        lbQty = parsed !== null ? Math.max(allowDec ? 0.1 : 1, parsed) : 1;
+        updateLightboxSummary();
+      });
+      lbQtyInput.addEventListener("keydown", e => {
+        if (e.key === "Enter") { e.preventDefault(); lbQtyInput.blur(); }
+      });
+
+      const cartItemsWrap = document.getElementById("cartItemsWrap");
+      cartItemsWrap.addEventListener("focusin", e => {
+        const inp = e.target.closest("[data-qty-input]");
+        if (inp) inp.select();
+      });
+      cartItemsWrap.addEventListener("input", e => {
+        const inp = e.target.closest("[data-qty-input]");
+        if (!inp) return;
+        setCartQtyLive(inp.dataset.qtyInput, inp.value, inp);
+      });
+      cartItemsWrap.addEventListener("focusout", e => {
+        const inp = e.target.closest("[data-qty-input]");
+        if (!inp) return;
+        const item = carrito.find(it => it.key === inp.dataset.qtyInput);
+        if (!item) return;
+        const allowDec = Boolean(item.escalaUnidad);
+        const parsed = parseQtyInput(inp.value, allowDec);
+        item.qty = parsed !== null ? Math.max(allowDec ? 0.1 : 1, parsed) : item.qty;
+        syncCartItemWithCatalog(item);
+        saveState();
+        renderCartUI();
+      });
+      cartItemsWrap.addEventListener("keydown", e => {
+        const inp = e.target.closest("[data-qty-input]");
+        if (inp && e.key === "Enter") { e.preventDefault(); inp.blur(); }
       });
       document.getElementById("lbAddBtn").addEventListener("click", () => {
         if (lbProductId !== null) addToCart(lbProductId, lbVariantIdx, lbQty);
@@ -5475,6 +5996,8 @@
         const v = p.variantes[Number(sel.value)] || p.variantes[0];
         const priceEl = document.getElementById(sel.dataset.priceTarget);
         if (priceEl) priceEl.textContent = fmtSoles(v.precio);
+        const unitEl = document.getElementById(`${sel.dataset.priceTarget}-unit`);
+        if (unitEl && p.unidad) unitEl.textContent = v.fijo ? "mín. hasta 2 m²" : p.unidad;
       });
 
       document.addEventListener("click", e => {
